@@ -1,0 +1,20 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 019 - 136 BPM - Eb Major.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 020 - 136 BPM - Eb Major.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 021 - 136 BPM - Eb Major.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 022 - 136 BPM - Eb Major.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 023 - 136 BPM - Eb Major.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 024 - 136 BPM - Eb Major.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 025 - 136 BPM - Eb Major.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 026 - 136 BPM - Eb Major.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 027 - 136 BPM - Eb Major.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_adlib/ETV Adlib - 028 - 136 BPM - Eb Major.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_phrase/ETV Phrase - 009 - Lay Me Down - 136 BPM - Eb Major.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_phrase/ETV Phrase - 010 - On The Shore - 136 BPM - Eb Major.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_phrase/ETV Phrase - 011 - The Waves - 136 BPM - Eb Major.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_phrase/ETV Phrase - 012 - Crashing Over Me - 136 BPM - Eb Major.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_phrase/ETV Phrase - 013 - Lay Me Down - 136 BPM - Eb Major.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_phrase/ETV Phrase - 014 - Crashing 1 - 136 BPM - Eb Major.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_phrase/ETV Phrase - 015 - Crashing 2 - 136 BPM - Eb Major.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_ebj_136_vocal/Dry Vocal.wav

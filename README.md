@@ -10,7 +10,13 @@ Start with a quiet upright, a brushed snare and a cello. Or build a choir out of
 
 | Packs | Sample files | Distinct file hashes | SFZ files | License |
 | ---: | ---: | ---: | ---: | :--- |
-| 94 | 49,285 | 49,205 | 2,606 | [CC0 1.0](LICENSE) |
+| 113 | 53,578 | 53,498 | 2,795 | [CC0 1.0](LICENSE) |
+
+## Second collection · 4,293 new sounds
+
+Play the same phrase on a [Steinway B](previews/vcsl.mp3) and a [Kawai grand](previews/vcsl-kawai.mp3), then hear a [Mustel celesta](previews/mustel.mp3), [sung legato](previews/legato-vocal.mp3) or a [Roland SH-2](previews/sh2.mp3). Select **New** in the listening room for the 19 additions. Select a pack title to see its extra auditions and source notes.
+
+[What's covered and what's still missing](GAPS.md) · [How we checked each source](PROVENANCE.md)
 
 ## Take a listen
 
@@ -20,7 +26,7 @@ Start with a quiet upright, a brushed snare and a cello. Or build a choir out of
 python3 library.py browse
 ```
 
-The listening room opens in your browser. Play a preview, filter by family, then click a title to see the source, download size and install command. All 95 previews play offline. No account, API key, analytics or audio plug-in required to listen.
+The listening room opens in your browser. Play a preview, filter by family, then click a title to see the source, download size and install command. All 126 previews play offline. No account, API key, analytics or audio plug-in required to listen.
 
 ## Play something now
 
@@ -37,7 +43,7 @@ The four instruments below ship in the repository. Open an SFZ in a sampler such
 
 ## Expand the studio
 
-The other 90 packs come straight from their publishers. Pick a few or install the [entire catalog](CATALOG.md). The full download is 15.98 GB before extraction. Leave extra room for the installed files and one temporary archive.
+The other 109 packs use verified external downloads. Pick a few or install the [entire catalog](CATALOG.md). The full download is 22.87 GB before extraction. Leave extra room for the installed files and one temporary archive.
 
 ```sh
 python3 library.py list cello
@@ -45,7 +51,7 @@ python3 library.py get bigcat-cello meta-piano
 python3 library.py verify
 ```
 
-ZIP and tar packs work with the Python standard library. For the 42 packs in 7z archives, install the reader in a virtual environment.
+ZIP, tar, direct-file and Mustel SoundFont packs work with the Python standard library. For the 42 packs in 7z archives, install the reader in a virtual environment.
 
 ```sh
 python3 -m venv .venv
@@ -64,6 +70,19 @@ In Windows PowerShell, activate with `.\.venv\Scripts\Activate.ps1`. You can use
 | A game town at dusk | `freepats-tenor-ukulele freepats-accordion freepats-water-glasses` | Plucked strings and reeds carry the tune. Glass doubles the last note. |
 
 `get all` installs everything. Repeating a command verifies existing packs and continues with missing ones. Use `python3 library.py --root "/path/to/Samples" get meta-piano` for a different destination. Otherwise, look under `Library/<pack-id>/`. Already have the exact download? Pass `--archive path/to/pack.zip` after a single pack ID.
+
+### New sessions
+
+| Start here | Install with `python3 library.py get` | What to listen for |
+| --- | --- | --- |
+| [Keys and mallets](previews/vcsl-harpsichord.mp3) | `vcsl mustel` | Four harpsichords, two grands, a Renaissance organ, celesta and bowed or struck vibraphone. |
+| [Voices](previews/producer-voices.mp3) | `legato-vocal producer-voices xsxb` | Sung transitions, tempo-sorted phrases, vowels and beatbox. |
+| [Electronic rhythm](previews/stargate-originals.mp3) | `stargate-originals clipabay-kit libre-sample-pack body-percussion` | Five synthetic kits, alternate claps, vinyl noise and sweeps. |
+| [Strings and reeds](previews/sitar-and-strings.mp3) | `sitar-and-strings ganjo aliexpress-erhu panflute` | Sitar, erhu, six-string banjo, bamboo panpipes, pizzicato and tremolo. |
+| [Analog synth](previews/sh2.mp3) | `sh2` | Switch patches with MIDI 24 through 27. The fourth patch has four dynamics. |
+| [Field recordings](previews/storm-arwen.mp3) | `storm-arwen window-rain the-shop black-lodge-metal cherry-presses` | Rain, wind, fridge hum, metal impacts and keypresses. |
+
+New maps from this project appear in the installed pack's top folder. Original publisher maps keep their original paths. All selected audio remains available separately.
 
 ## Where did this sound come from?
 
@@ -95,6 +114,8 @@ The receipt records file hashes, every matching source, license evidence, the ca
 | [FreePats and contributors](https://freepats.zenvoid.org/) | 52 | 2,087 |
 | [Meta Creative Audio](https://github.com/facebookincubator/Meta-open-sound) | 3 | 1,075 |
 | [Music Library Originals](instruments) | 4 | 272 |
+
+The table covers the first collection. See [the second collection](GAPS.md) for the next 19 sources, including Neil Bickford, Versilian, Karoryfer, Producer Space, Richard Taylor and independent field recordists. The [complete list](CATALOG.md) links every pack to its licensing evidence.
 
 The recordings, editing and mapping behind these instruments took real work. Credit is welcome. The [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/) allows commercial use, modification and redistribution without a required credit line, to the extent the rights holder can waive those rights. Other rights such as trademarks and publicity can still apply.
 

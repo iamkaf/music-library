@@ -1,0 +1,21 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 080 - 136 BPM - C minor.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 081 - 136 BPM - C minor.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 082 - 136 BPM - C minor.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 083 - 136 BPM - C minor.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 084 - 136 BPM - C minor.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 085 - 136 BPM - C minor.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 086 - 136 BPM - C minor.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 087 - 136 BPM - C minor.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_adlib/ETV Adlib - 088 - 136 BPM - C minor.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 052 - Catch A Falling Star - 136 BPM - C minor.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 053 - If You Can - 136 BPM - C minor.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 054 - Once In A Lifetime - 136 BPM - C minor.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 055 - Its Your Chance - 136 BPM - C minor.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 056 - Stars Are Falling 1 - 136 BPM - C minor.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 057 - Across The Sky 1 - 136 BPM - C minor.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 058 - Across The Sky 2 - 136 BPM - C minor.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 059 - Stars Are Falling 2 - 136 BPM - C minor.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_phrase/ETV Phrase - 060 - Once In A Lifetime - 136 BPM - C minor.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_cm_136_vocal/Dry Vocal.wav

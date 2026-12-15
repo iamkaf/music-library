@@ -1,0 +1,43 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Baby.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Come On.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Crazy.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Driving Me Crazy.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Ey Ey.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Faster Faster.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Faster and Faster.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Faster.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Feels So Right.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Freedom.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Got to Be.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Hey Baby.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Hey.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Hoo.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - I Cant Hold it Back.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - I Feel Alive.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - If You Wanna Be With Me.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - In Your Mind.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Its Got to Be.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Money.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - No No No No No.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - No No No No.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - No No.wav
+<region> key=47 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Oh.wav
+<region> key=48 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Satisfaction.wav
+<region> key=49 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Scat 1.wav
+<region> key=50 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Scat 2.wav
+<region> key=51 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Scat 3.wav
+<region> key=52 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Scat 4.wav
+<region> key=53 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Scat 5.wav
+<region> key=54 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - To Be Free 1.wav
+<region> key=55 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - To Be Free 2.wav
+<region> key=56 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Uh Huh 1.wav
+<region> key=57 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Uh Huh 2.wav
+<region> key=58 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - What You Do.wav
+<region> key=59 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Wont You Step into My World.wav
+<region> key=60 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Yeah Yeah.wav
+<region> key=61 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Yeah.wav
+<region> key=62 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - You Make Me Crazy.wav
+<region> key=63 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Youve Got to Lose Your Mind.wav
+<region> key=64 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_f_124/SHV - F minor - 124 BPM - Youve Got to Show Your Love.wav

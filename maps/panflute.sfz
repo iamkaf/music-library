@@ -1,0 +1,24 @@
+// Bamboo pan flute, B3 to E6. Music Library CC0 1.0. Original WAVs by SamsterBirdies.
+<global> loop_mode=no_loop ampeg_attack=0.008 ampeg_release=0.20 amp_veltrack=65
+<region> lokey=59 hikey=59 pitch_keycenter=59 tune=-5 lovel=83 hivel=127 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/B3-1.wav
+<region> lokey=59 hikey=59 pitch_keycenter=59 tune=2 lovel=1 hivel=82 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/B3.wav
+<region> lokey=60 hikey=61 pitch_keycenter=60 tune=-5 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/C4.wav
+<region> lokey=62 hikey=63 pitch_keycenter=62 tune=-17 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/D4.wav
+<region> lokey=64 hikey=65 pitch_keycenter=64 tune=-13 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/E4.wav
+<region> lokey=66 hikey=66 pitch_keycenter=66 tune=15 lovel=1 hivel=82 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/F#4-2.wav
+<region> lokey=66 hikey=66 pitch_keycenter=66 tune=1 lovel=83 hivel=127 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/F#4.wav
+<region> lokey=67 hikey=68 pitch_keycenter=67 tune=10 lovel=1 hivel=82 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/G4-1.wav
+<region> lokey=67 hikey=68 pitch_keycenter=67 tune=9 lovel=83 hivel=127 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/G4.wav
+<region> lokey=69 hikey=70 pitch_keycenter=69 tune=-2 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/A4.wav
+<region> lokey=71 hikey=71 pitch_keycenter=71 tune=8 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/B4.wav
+<region> lokey=72 hikey=73 pitch_keycenter=72 tune=9 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/C5.wav
+<region> lokey=74 hikey=75 pitch_keycenter=74 tune=13 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/D5.wav
+<region> lokey=76 hikey=77 pitch_keycenter=76 tune=2 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/E5.wav
+<region> lokey=78 hikey=78 pitch_keycenter=78 tune=6 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/F#5.wav
+<region> lokey=79 hikey=80 pitch_keycenter=79 tune=-5 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/G5.wav
+<region> lokey=81 hikey=82 pitch_keycenter=81 tune=7 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/A5.wav
+<region> lokey=83 hikey=83 pitch_keycenter=83 tune=-3 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/B5.wav
+<region> lokey=84 hikey=85 pitch_keycenter=84 tune=8 lovel=1 hivel=82 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/C6-1.wav
+<region> lokey=84 hikey=85 pitch_keycenter=84 tune=-5 lovel=83 hivel=127 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/C6.wav
+<region> lokey=86 hikey=87 pitch_keycenter=86 tune=1 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/D6.wav
+<region> lokey=88 hikey=88 pitch_keycenter=88 tune=-21 sample=panflute-60d4974a977d77cd2c910e6482bb263b3a9a7197/samples/E6.wav

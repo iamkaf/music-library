@@ -1,0 +1,63 @@
+// Ganjo, concert pitch edition. A4 = 440 Hz. CC0 1.0.
+// Recordings and original map by itsclipping.
+// Music Library: measured cents per take, preserving the original ranges and round robins.
+// Offsets center the early sustain. Individual plucks still bend and decay naturally.
+<global> ampeg_release=0.25
+<region> lokey=38 hikey=39 pitch_keycenter=39 tune=-37 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - D#3.wav
+<region> lokey=40 hikey=40 pitch_keycenter=40 tune=-44 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - E3.wav
+<region> lokey=41 hikey=41 pitch_keycenter=41 tune=-49 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F3.wav
+<region> lokey=42 hikey=42 seq_length=2 pitch_keycenter=42 seq_position=1 tune=-50 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F#3.wav
+<region> lokey=42 hikey=42 seq_length=2 seq_position=2 pitch_keycenter=42 tune=-50 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F#3_2.wav
+<region> lokey=43 hikey=43 pitch_keycenter=43 tune=-49 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G3.wav
+<region> lokey=44 hikey=44 seq_length=2 pitch_keycenter=44 seq_position=1 tune=-41 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#3.wav
+<region> lokey=44 hikey=44 seq_length=2 seq_position=2 pitch_keycenter=44 tune=-47 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#3_2.wav
+<region> lokey=45 hikey=45 seq_length=2 pitch_keycenter=45 seq_position=1 tune=-54 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A3.wav
+<region> lokey=45 hikey=45 seq_length=2 seq_position=2 pitch_keycenter=45 tune=-37 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A3_2.wav
+<region> lokey=46 hikey=46 pitch_keycenter=46 tune=-48 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#3.wav
+<region> lokey=47 hikey=47 pitch_keycenter=47 tune=-51 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - B3.wav
+<region> lokey=48 hikey=49 seq_length=2 pitch_keycenter=49 seq_position=1 tune=-42 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - C#4.wav
+<region> lokey=48 hikey=49 seq_length=2 seq_position=2 pitch_keycenter=49 tune=-42 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - C#4_2.wav
+<region> lokey=50 hikey=50 pitch_keycenter=50 tune=-55 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - D4.wav
+<region> lokey=51 hikey=51 pitch_keycenter=51 tune=-48 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - D#4.wav
+<region> lokey=52 hikey=52 pitch_keycenter=52 tune=-48 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - E4.wav
+<region> lokey=53 hikey=53 pitch_keycenter=53 tune=-46 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F4.wav
+<region> lokey=54 hikey=54 seq_length=5 pitch_keycenter=54 seq_position=1 tune=-40 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F#4_2.wav
+<region> lokey=54 hikey=54 seq_length=5 seq_position=2 pitch_keycenter=54 tune=-31 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F#4_3.wav
+<region> lokey=54 hikey=54 seq_length=5 seq_position=3 pitch_keycenter=54 tune=-34 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F#4_5.wav
+<region> lokey=54 hikey=54 seq_length=5 seq_position=4 pitch_keycenter=54 tune=-45 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F#4_6.wav
+<region> lokey=54 hikey=54 seq_length=5 seq_position=5 pitch_keycenter=54 tune=-33 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - F#4_7.wav
+<region> lokey=55 hikey=55 seq_length=2 pitch_keycenter=55 seq_position=1 tune=-55 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G4.wav
+<region> lokey=55 hikey=55 seq_length=2 seq_position=2 pitch_keycenter=55 tune=-19 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G4_2.wav
+<region> lokey=56 hikey=56 seq_length=6 pitch_keycenter=56 seq_position=1 tune=-51 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#4.wav
+<region> lokey=56 hikey=56 seq_length=6 seq_position=2 pitch_keycenter=56 tune=-25 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#4_2.wav
+<region> lokey=56 hikey=56 seq_length=6 seq_position=3 pitch_keycenter=56 tune=-55 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#4_3.wav
+<region> lokey=56 hikey=56 seq_length=6 seq_position=4 pitch_keycenter=56 tune=-51 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#4_4.wav
+<region> lokey=56 hikey=56 seq_length=6 seq_position=5 pitch_keycenter=56 tune=-51 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#4_5.wav
+<region> lokey=56 hikey=56 seq_length=6 seq_position=6 pitch_keycenter=56 tune=-51 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#4_6.wav
+<region> lokey=57 hikey=57 seq_length=3 pitch_keycenter=57 seq_position=1 tune=-16 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A4.wav
+<region> lokey=57 hikey=57 seq_length=3 seq_position=2 pitch_keycenter=57 tune=-47 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A4_2.wav
+<region> lokey=57 hikey=57 seq_length=3 seq_position=3 pitch_keycenter=57 tune=-45 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A4_3.wav
+<region> lokey=58 hikey=58 seq_length=11 pitch_keycenter=58 seq_position=1 tune=-25 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=2 pitch_keycenter=58 tune=-34 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_2.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=3 pitch_keycenter=58 tune=-17 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_3.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=4 pitch_keycenter=58 tune=-42 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_4.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=5 pitch_keycenter=58 tune=-48 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_5.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=6 pitch_keycenter=58 tune=-42 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_6.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=7 pitch_keycenter=58 tune=-40 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_7.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=8 pitch_keycenter=58 tune=-40 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_8.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=9 pitch_keycenter=58 tune=-44 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_9.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=10 pitch_keycenter=58 tune=-39 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_10.wav
+<region> lokey=58 hikey=58 seq_length=11 seq_position=11 pitch_keycenter=58 tune=-43 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#4_11.wav
+<region> lokey=59 hikey=59 seq_length=5 pitch_keycenter=59 seq_position=1 tune=-37 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - B4.wav
+<region> lokey=59 hikey=59 seq_length=5 seq_position=2 pitch_keycenter=59 tune=-2 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - B4_2.wav
+<region> lokey=59 hikey=59 seq_length=5 seq_position=3 pitch_keycenter=59 tune=-46 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - B4_3.wav
+<region> lokey=59 hikey=59 seq_length=5 seq_position=4 pitch_keycenter=59 tune=-37 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - B4_4.wav
+<region> lokey=59 hikey=59 seq_length=5 seq_position=5 pitch_keycenter=59 tune=-37 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - B4_5.wav
+<region> lokey=60 hikey=60 pitch_keycenter=60 tune=-37 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - C5.wav
+<region> lokey=61 hikey=62 pitch_keycenter=61 tune=-36 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - C#5.wav
+<region> lokey=63 hikey=65 pitch_keycenter=63 tune=-13 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - D#5_2.wav
+<region> lokey=66 hikey=67 pitch_keycenter=67 tune=-9 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G5.wav
+<region> lokey=68 hikey=69 seq_length=2 pitch_keycenter=68 seq_position=1 tune=-23 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#5.wav
+<region> lokey=68 hikey=69 seq_length=2 seq_position=2 pitch_keycenter=68 tune=-44 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - G#5_2.wav
+<region> lokey=70 hikey=70 pitch_keycenter=70 tune=-57 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - A#5.wav
+<region> lokey=71 hikey=72 pitch_keycenter=71 tune=-6 sample=ganjo-ccff5cd5cd3b513873a48994c07724d9d3c39e1c/Common/Banjo_Common - B5.wav

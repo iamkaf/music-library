@@ -1,0 +1,34 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - All Night Long 1.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - All Night Long 2.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Body.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Champagne.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Come On and Set Me Free.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Drink it Up.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Give it to Me.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Ha.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Hey Hey Hey.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Hey Yeah.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Huh.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - I Cant Stop No.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - In Your Eyes.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Last Night (Monologue).wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Lets Go.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Mmm Hmm.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Move That Body.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - My Body.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - My Boyfriend.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Oh.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Ohh.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - On Fire Im Burnin Up.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - On Fire.wav
+<region> key=47 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Ride Wit Me.wav
+<region> key=48 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Uh 1.wav
+<region> key=49 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Uh 2.wav
+<region> key=50 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Uh 3.wav
+<region> key=51 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Uh Huh Huh 1.wav
+<region> key=52 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Uh Huh Huh 2.wav
+<region> key=53 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - Uh Huh.wav
+<region> key=54 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - What You Do to Me 1.wav
+<region> key=55 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_125/SHV - E minor - 125 BPM - What You Do to Me 2.wav

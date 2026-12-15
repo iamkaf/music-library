@@ -1,0 +1,60 @@
+<global> sw_lokey=24 sw_hikey=27 sw_default=24 ampeg_release=0.23 ampeg_attack=0.003
+<group> sw_last=24 sw_label=Open ENV PWM volume=-10
+<region> lokey=36 hikey=41 pitch_keycenter=39 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/39D#1-3MLC.wav
+<region> lokey=42 hikey=46 pitch_keycenter=44 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/44G#1-PYYR.wav
+<region> lokey=47 hikey=51 pitch_keycenter=49 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/49C#2-PBCU.wav
+<region> lokey=52 hikey=56 pitch_keycenter=54 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/54F#2-NLEB.wav
+<region> lokey=57 hikey=61 pitch_keycenter=59 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/59B2-A7X3.wav
+<region> lokey=62 hikey=66 pitch_keycenter=64 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/64E3-DAL7.wav
+<region> lokey=67 hikey=71 pitch_keycenter=69 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/69A3-UQJQ.wav
+<region> lokey=72 hikey=76 pitch_keycenter=74 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/74D4-FT4X.wav
+<region> lokey=77 hikey=81 pitch_keycenter=79 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/79G4-L0OF.wav
+<region> lokey=82 hikey=84 pitch_keycenter=84 lovel=1 hivel=127 sample=sh2/Audio/processed samples/open env pwm/(20131012 17231)/84C5-UTZJ.wav
+<group> sw_last=25 sw_label=Little LFO volume=6
+<region> lokey=36 hikey=41 pitch_keycenter=39 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/39D#1-R5KD.wav
+<region> lokey=42 hikey=46 pitch_keycenter=44 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/44G#1-ONGF.wav
+<region> lokey=47 hikey=51 pitch_keycenter=49 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/49C#2-63HO.wav
+<region> lokey=52 hikey=56 pitch_keycenter=54 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/54F#2-Q1RX.wav
+<region> lokey=57 hikey=61 pitch_keycenter=59 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/59B2-6OHB.wav
+<region> lokey=62 hikey=66 pitch_keycenter=64 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/64E3-C495.wav
+<region> lokey=67 hikey=71 pitch_keycenter=69 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/69A3-90N5.wav
+<region> lokey=72 hikey=76 pitch_keycenter=74 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/74D4-XPJA.wav
+<region> lokey=77 hikey=81 pitch_keycenter=79 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/79G4-TLWD.wav
+<region> lokey=82 hikey=84 pitch_keycenter=84 lovel=1 hivel=127 sample=sh2/Audio/Little LFO/84C5-YFCK.wav
+<group> sw_last=26 sw_label=Plastics volume=2
+<region> lokey=36 hikey=39 pitch_keycenter=37 lovel=1 hivel=127 sample=sh2/Audio/processed samples/Plastics/(20131014 201714)/37C#1-X95I.wav
+<region> lokey=40 hikey=44 pitch_keycenter=42 lovel=1 hivel=127 sample=sh2/Audio/processed samples/Plastics/(20131014 201714)/42F#1-TNL2.wav
+<region> lokey=45 hikey=49 pitch_keycenter=47 lovel=1 hivel=127 sample=sh2/Audio/processed samples/Plastics/(20131014 201714)/47B1-HZ7C.wav
+<region> lokey=50 hikey=54 pitch_keycenter=52 lovel=1 hivel=127 sample=sh2/Audio/processed samples/Plastics/(20131014 201714)/52E2-QBLI.wav
+<region> lokey=55 hikey=59 pitch_keycenter=57 lovel=1 hivel=127 sample=sh2/Audio/processed samples/Plastics/(20131014 201714)/57A2-WIA1.wav
+<region> lokey=60 hikey=64 pitch_keycenter=62 lovel=1 hivel=127 sample=sh2/Audio/processed samples/Plastics/(20131014 201714)/62D3-16EL.wav
+<region> lokey=65 hikey=69 pitch_keycenter=67 lovel=1 hivel=127 sample=sh2/Audio/processed samples/Plastics/(20131014 201714)/67G3-Z6PK.wav
+<region> lokey=70 hikey=84 pitch_keycenter=72 lovel=1 hivel=127 sample=sh2/Audio/processed samples/Plastics/(20131014 201714)/72C4-UGE5.wav
+<group> sw_last=27 sw_label=Filter Vel Bass volume=-5
+<region> lokey=36 hikey=38 pitch_keycenter=36 lovel=1 hivel=32 sample=sh2/Audio/Filter Vel Bass/36C1-TWPF.wav
+<region> lokey=36 hikey=38 pitch_keycenter=36 lovel=33 hivel=64 sample=sh2/Audio/Filter Vel Bass/36C1-JLRO.wav
+<region> lokey=36 hikey=38 pitch_keycenter=36 lovel=65 hivel=95 sample=sh2/Audio/Filter Vel Bass/36C1-SBQP.wav
+<region> lokey=36 hikey=38 pitch_keycenter=36 lovel=96 hivel=127 sample=sh2/Audio/Filter Vel Bass/36C1-M93I.wav
+<region> lokey=39 hikey=42 pitch_keycenter=40 lovel=1 hivel=32 sample=sh2/Audio/Filter Vel Bass/40E1-7H4O.wav
+<region> lokey=39 hikey=42 pitch_keycenter=40 lovel=33 hivel=64 sample=sh2/Audio/Filter Vel Bass/40E1-JNV3.wav
+<region> lokey=39 hikey=42 pitch_keycenter=40 lovel=65 hivel=95 sample=sh2/Audio/Filter Vel Bass/40E1-G1PA.wav
+<region> lokey=39 hikey=42 pitch_keycenter=40 lovel=96 hivel=127 sample=sh2/Audio/Filter Vel Bass/40E1-DE64.wav
+<region> lokey=43 hikey=46 pitch_keycenter=44 lovel=1 hivel=32 sample=sh2/Audio/Filter Vel Bass/44G#1-PJP0.wav
+<region> lokey=43 hikey=46 pitch_keycenter=44 lovel=33 hivel=64 sample=sh2/Audio/Filter Vel Bass/44G#1-8LVX.wav
+<region> lokey=43 hikey=46 pitch_keycenter=44 lovel=65 hivel=95 sample=sh2/Audio/Filter Vel Bass/44G#1-CDJH.wav
+<region> lokey=43 hikey=48 pitch_keycenter=44 lovel=96 hivel=127 sample=sh2/Audio/Filter Vel Bass/44G#1-BLWK.wav
+<region> lokey=47 hikey=50 pitch_keycenter=48 lovel=1 hivel=32 sample=sh2/Audio/Filter Vel Bass/48C2-N01X.wav
+<region> lokey=47 hikey=50 pitch_keycenter=48 lovel=33 hivel=64 sample=sh2/Audio/Filter Vel Bass/48C2-Q7QA.wav
+<region> lokey=47 hikey=50 pitch_keycenter=48 lovel=65 hivel=95 sample=sh2/Audio/Filter Vel Bass/48C2-QJ7Y.wav
+<region> lokey=51 hikey=54 pitch_keycenter=52 lovel=1 hivel=32 sample=sh2/Audio/Filter Vel Bass/52E2-21S1.wav
+<region> lokey=51 hikey=54 pitch_keycenter=52 lovel=33 hivel=64 sample=sh2/Audio/Filter Vel Bass/52E2-BBFN.wav
+<region> lokey=51 hikey=54 pitch_keycenter=52 lovel=65 hivel=95 sample=sh2/Audio/Filter Vel Bass/52E2-MF64.wav
+<region> lokey=49 hikey=54 pitch_keycenter=52 lovel=96 hivel=127 sample=sh2/Audio/Filter Vel Bass/52E2-U1M1.wav
+<region> lokey=55 hikey=58 pitch_keycenter=56 lovel=1 hivel=32 sample=sh2/Audio/Filter Vel Bass/56G#2-T4CB.wav
+<region> lokey=55 hikey=58 pitch_keycenter=56 lovel=33 hivel=64 sample=sh2/Audio/Filter Vel Bass/56G#2-7TLD.wav
+<region> lokey=55 hikey=58 pitch_keycenter=56 lovel=65 hivel=95 sample=sh2/Audio/Filter Vel Bass/56G#2-GDD7.wav
+<region> lokey=55 hikey=58 pitch_keycenter=56 lovel=96 hivel=127 sample=sh2/Audio/Filter Vel Bass/56G#2-9GRD.wav
+<region> lokey=59 hikey=60 pitch_keycenter=60 lovel=1 hivel=32 sample=sh2/Audio/Filter Vel Bass/60C3-4E0E.wav
+<region> lokey=59 hikey=60 pitch_keycenter=60 lovel=33 hivel=64 sample=sh2/Audio/Filter Vel Bass/60C3-I1HX.wav
+<region> lokey=59 hikey=60 pitch_keycenter=60 lovel=65 hivel=95 sample=sh2/Audio/Filter Vel Bass/60C3-LPTR.wav
+<region> lokey=59 hikey=60 pitch_keycenter=60 lovel=96 hivel=127 sample=sh2/Audio/Filter Vel Bass/60C3-IVTB.wav

@@ -1,0 +1,86 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Alright 1.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Alright 2.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Alright 3.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Alright 4.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Alright 5.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Alright 6.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Bass 1.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Bass 2.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Bass 3.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Bass 4.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Bass 5.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Bass 6.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Break 1.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Break 2.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Break 3.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Break it Down 1.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Break it Down 2.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Break it Down 3.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Break it Down 4.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Bring The Beat In.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It 1.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It 2.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It 3.wav
+<region> key=47 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It 4.wav
+<region> key=48 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It 5.wav
+<region> key=49 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It 6.wav
+<region> key=50 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It 7.wav
+<region> key=51 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It Out 1.wav
+<region> key=52 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It Out 2.wav
+<region> key=53 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It Out 3.wav
+<region> key=54 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It Out 4.wav
+<region> key=55 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It Out 5.wav
+<region> key=56 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Check It Out 6.wav
+<region> key=57 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Come On 1.wav
+<region> key=58 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Come On 2.wav
+<region> key=59 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Come On 3.wav
+<region> key=60 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Come On 4.wav
+<region> key=61 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Come On 5.wav
+<region> key=62 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Damn 1.wav
+<region> key=63 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Damn 2.wav
+<region> key=64 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Damn 3.wav
+<region> key=65 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Damn 4.wav
+<region> key=66 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Damn 5.wav
+<region> key=67 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Damn 6.wav
+<region> key=68 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Disco 1.wav
+<region> key=69 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Disco 2.wav
+<region> key=70 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Do it Again 1.wav
+<region> key=71 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Do it Again 2.wav
+<region> key=72 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Do it Again 3.wav
+<region> key=73 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drop 1.wav
+<region> key=74 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drop 2.wav
+<region> key=75 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drop 3.wav
+<region> key=76 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drop The Beat 1.wav
+<region> key=77 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drop The Beat 2.wav
+<region> key=78 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drums 1.wav
+<region> key=79 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drums 2.wav
+<region> key=80 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drums 3.wav
+<region> key=81 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Drums 4.wav
+<region> key=82 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Eight 1.wav
+<region> key=83 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Eight 2.wav
+<region> key=84 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Everybody 1.wav
+<region> key=85 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Everybody 2.wav
+<region> key=86 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Everybody 3.wav
+<region> key=87 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Everybody 4.wav
+<region> key=88 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Everybody 5.wav
+<region> key=89 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Fire 1.wav
+<region> key=90 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Fire 2.wav
+<region> key=91 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Fire 3.wav
+<region> key=92 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Five 1.wav
+<region> key=93 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Five 2.wav
+<region> key=94 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Four 1.wav
+<region> key=95 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Four 2.wav
+<region> key=96 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Freak 1.wav
+<region> key=97 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Freak 2.wav
+<region> key=98 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Freak 3.wav
+<region> key=99 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Freak 4.wav
+<region> key=100 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Freaky 1.wav
+<region> key=101 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Freaky 2.wav
+<region> key=102 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Freaky 3.wav
+<region> key=103 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Fresh 1.wav
+<region> key=104 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Fresh 2.wav
+<region> key=105 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Fresh 3.wav
+<region> key=106 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Go 1.wav
+<region> key=107 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs1/DVS - Go 2.wav

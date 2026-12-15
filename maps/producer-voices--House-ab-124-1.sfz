@@ -1,0 +1,86 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Ahh.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - All Night Long.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - And Higher 1.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - And Higher 2.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Another Like Me.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Can You Feel The Rhythm.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Cant You Try To Understand Me.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Clap Your Hands.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Come On.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Do You Want Me.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Downtown.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Ey-Ey.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Feel It.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Feelin.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Feels So Good to Me.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Get Low.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Get On Down.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Girlfriend.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Give It Up For Me.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Give It Up To Me.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Groovin 1.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Groovin 2.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Hee-Hee 1.wav
+<region> key=47 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Hey-Hey 1.wav
+<region> key=48 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Hey-Hey 2.wav
+<region> key=49 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Hey.wav
+<region> key=50 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - I Want You.wav
+<region> key=51 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - If You Want Me 1.wav
+<region> key=52 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - If You Want Me 2.wav
+<region> key=53 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Left And Right.wav
+<region> key=54 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Lets See You Move 1.wav
+<region> key=55 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Lets See You Move 2.wav
+<region> key=56 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Mmm.wav
+<region> key=57 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Move With Me.wav
+<region> key=58 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - My Body 1.wav
+<region> key=59 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - My Body 2.wav
+<region> key=60 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - My Boyfriend.wav
+<region> key=61 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - No 1.wav
+<region> key=62 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - No 2.wav
+<region> key=63 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Nobody Like Me 1.wav
+<region> key=64 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Nobody Like Me 2.wav
+<region> key=65 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Nobody-body.wav
+<region> key=66 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Oh Yeah.wav
+<region> key=67 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Ooh 1.wav
+<region> key=68 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Ooh 2.wav
+<region> key=69 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Put it On Me.wav
+<region> key=70 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Scat 1.wav
+<region> key=71 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Scat 2.wav
+<region> key=72 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - See You Move.wav
+<region> key=73 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Shake It 1.wav
+<region> key=74 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Shake It 2.wav
+<region> key=75 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Shake It On Down.wav
+<region> key=76 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Show Me 1.wav
+<region> key=77 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Show Me 2.wav
+<region> key=78 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Take Me Higher.wav
+<region> key=79 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Turn Me Out.wav
+<region> key=80 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Uh 1.wav
+<region> key=81 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Uh 2.wav
+<region> key=82 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Uh Huh 1.wav
+<region> key=83 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Uh Huh 2.wav
+<region> key=84 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Understand Me.wav
+<region> key=85 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Up All Night.wav
+<region> key=86 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Walk My Way.wav
+<region> key=87 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - We Came to Party 1.wav
+<region> key=88 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - We Came to Party 2.wav
+<region> key=89 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Were Goin Downtown.wav
+<region> key=90 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - What I Got.wav
+<region> key=91 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - What Youve Got 1.wav
+<region> key=92 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - What Youve Got 2.wav
+<region> key=93 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - What Youve Got 3.wav
+<region> key=94 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Whoa.wav
+<region> key=95 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - With You.wav
+<region> key=96 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Woo 1.wav
+<region> key=97 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Woo 2.wav
+<region> key=98 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Woo 3.wav
+<region> key=99 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Woo-Hoo 1.wav
+<region> key=100 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Woo-Hoo 2.wav
+<region> key=101 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Yeah 1.wav
+<region> key=102 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Yeah 2.wav
+<region> key=103 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Yeah 3.wav
+<region> key=104 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Yeah 4.wav
+<region> key=105 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Yeah 5.wav
+<region> key=106 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - Yeah Yeah Yeah.wav
+<region> key=107 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_ab_124/SHV - Ab minor - 124 BPM - You.wav

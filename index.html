@@ -366,6 +366,27 @@
         font-size: 11px;
       }
     }
+    #takes[hidden] {
+      display: none;
+    }
+    #takes {
+      padding: 15px 0 0;
+      gap: 7px;
+    }
+    #takes button[aria-pressed='true'] {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+    #filters button:nth-child(2) {
+      border-color: #b54a2c;
+    }
+    #filters button:nth-child(2)[aria-pressed='false'] {
+      color: #a33717;
+    }
+    #takes button {
+      font-size: 13px;
+    }
   </style>
   <main>
     <header>
@@ -399,6 +420,12 @@
         </div>
       </div>
     </section>
+    <div
+      id="takes"
+      class="item-actions"
+      hidden
+      aria-label="More auditions"
+    ></div>
     <audio id="audio" preload="metadata"></audio>
     <div class="search">
       <input
@@ -446,6 +473,9 @@
       '<svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="' +
       (pause ? 'M4 3h4v14H4zM12 3h4v14h-4z' : 'M5 2L18 10L5 18Z') +
       '"/></svg>'
+    const packFor = (id) => clips[id].pack ?? id
+    const auditions = (id) =>
+      Object.keys(clips).filter((k) => packFor(k) === id)
     function draw() {
       if (!clips) return
       const wave = $('wave'),
@@ -465,7 +495,7 @@
     function sync() {
       $('toggle').textContent = audio.paused ? 'Play' : 'Pause'
       for (const row of document.querySelectorAll('.track')) {
-        const on = row.dataset.id === active,
+        const on = row.dataset.id === packFor(active),
           pause = on && !audio.paused
         row.dataset.active = on
         row.querySelector('.play').innerHTML = icon(pause)
@@ -480,13 +510,27 @@
     function select(id, play = true) {
       if (id !== active || !audio.getAttribute('src')) {
         active = id
-        const p = find(id)
-        $('name').textContent = p?.title || 'Afterglow'
+        const p = find(packFor(id))
+        $('name').textContent = clips[id].title || p?.title || 'Afterglow'
         $('kicker').textContent = p ? p.family.join(' / ') : 'Original session'
         $('artist').textContent =
           p?.creator || 'Four original instruments · 94 BPM'
         $('info').textContent = p ? 'Pack details' : 'Track notes'
         $('mix').hidden = !p
+        const options = auditions(packFor(id))
+        $('takes').hidden = options.length < 2
+        $('takes').innerHTML = options
+          .map(
+            (k) =>
+              '<button class="pill" data-take="' +
+              k +
+              '" aria-pressed="' +
+              (k === id) +
+              '">' +
+              clean(clips[k].title) +
+              '</button>',
+          )
+          .join('')
         audio.src = asset(clips[id].file)
         seek.value = 0
         draw()
@@ -502,9 +546,10 @@
       if (active === id && !audio.paused) audio.pause()
       else select(id)
     }
-    function details(id) {
+    function details(clipId) {
+      const id = packFor(clipId)
       const p = find(id),
-        c = clips[id],
+        c = clips[clipId],
         local = p?.format === 'bundled'
       const receipt =
         '<details><summary>Preview sources (' +
@@ -526,10 +571,27 @@
       $('body').innerHTML = p
         ? `<h2>${clean(p.title)}</h2><strong>${clean(p.creator)}</strong><p>${clean(p.notes)}</p>
  <p>${num(p.wavCount + p.flacCount)} sample files · ${num(p.sfzCount)} SFZ files · ${size(p)}</p>
+ ${p.quality ? '<p>' + clean(p.quality) + '</p>' : ''}
+ ${
+   auditions(id).length > 1
+     ? '<div class="item-actions">' +
+       auditions(id)
+         .map(
+           (k) =>
+             '<button class="pill" data-demo="' +
+             k +
+             '">Play ' +
+             clean(clips[k].title) +
+             '</button>',
+         )
+         .join('') +
+       '</div><br>'
+     : ''
+ }
  <div id="install"><code id="cmd">${local ? 'instruments/' + id + '/' + id + '.sfz' : 'python3 library.py get ' + id}</code><button id="copy">Copy</button></div>
  <p class="detail">${local ? 'Open the included SFZ in a sampler.' : 'Run this command from the repository folder.'}${p.format === '7z' ? ' Requires py7zr.' : ''}</p>
  <div class="item-actions"><a class="pill" href="${clean(asset(p.evidence))}" target="_blank" rel="noopener">License evidence</a><a class="pill" href="${asset('origins/' + id + '.json')}" download="${id}.json">File hashes</a>${local ? '' : '<a class="pill" href="' + clean(p.homepage) + '" target="_blank" rel="noopener">Publisher</a>'}</div>
- <details><summary>Source record</summary><p>Reviewed ${p.reviewed}. ${clean(p.rightsNote || p.recipe || 'Original archive paths preserved.')}</p><div class="file">${clean(p.generator || p.url)}</div><code>SHA-256 · ${p.generatorSha256 || p.sha256}</code></details>${receipt}`
+ <details><summary>Source record</summary><p>Reviewed ${p.reviewed}. ${clean(p.rightsNote || p.recipe || 'Original archive paths preserved.')}</p><div class="file">${clean(p.generator || p.url || Object.values(p.downloads).join(' • '))}</div><code>SHA-256 · ${p.generatorSha256 || p.sha256 || 'inventory ' + p.inventorySha256}</code></details>${receipt}`
         : '<h2>Afterglow</h2><p>' +
           clean(c.process) +
           '</p><div class="item-actions">' +
@@ -558,6 +620,14 @@
       document
         .querySelectorAll('[data-go]')
         .forEach((b) => (b.onclick = () => details(b.dataset.go)))
+      document.querySelectorAll('[data-demo]').forEach(
+        (b) =>
+          (b.onclick = () => {
+            $('drawer').close()
+            select(b.dataset.demo)
+            window.scrollTo(0, 0)
+          }),
+      )
       if (!$('drawer').open) $('drawer').showModal()
       $('drawer').scrollTop = 0
     }
@@ -565,7 +635,9 @@
       const q = $('search').value.toLocaleLowerCase().trim().split(/\s+/)
       const matches = packs.filter(
         (p) =>
-          (family === 'All' || p.family.includes(family)) &&
+          (family === 'All' ||
+            (family === 'New' && p.edition === '02') ||
+            p.family.includes(family)) &&
           q.every((t) =>
             [p.id, p.title, p.creator, ...p.instruments, ...p.family, p.notes]
               .join(' ')
@@ -596,6 +668,7 @@
       )
       for (const label of [
         'All',
+        'New',
         ...new Set(packs.flatMap((p) => p.family).sort()),
       ]) {
         const b = document.createElement('button')
@@ -614,7 +687,15 @@
         const b = e.target.closest('button')
         if (!b) return
         const id = b.closest('.track').dataset.id
-        b.classList.contains('play') ? toggle(id) : details(id)
+        const selected = packFor(active) === id ? active : id
+        if (b.classList.contains('play')) {
+          toggle(selected)
+          if (auditions(id).length > 1) window.scrollTo(0, 0)
+        } else details(selected)
+      }
+      $('takes').onclick = (ev) => {
+        const k = ev.target.dataset.take
+        if (k) toggle(k)
       }
       $('info').onclick = () => details(active)
       $('close').onclick = () => $('drawer').close()
@@ -633,7 +714,8 @@
         draw()
       }
       window.onresize = draw
-      select('afterglow', false)
+      select('vcsl', false)
+      packs.sort((a, b) => Number(!!b.edition) - Number(!!a.edition))
       render()
     }
     init().catch(() => {

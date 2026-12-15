@@ -1,0 +1,86 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Ah.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Come On 1.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Come On 2.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Come On 3.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Come On Come On.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Dance for Me.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Do You Feel It.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Dont You Feel It.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Ee-Ee.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Everybody.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Freedom 1.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Freedom 2.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Get Down 1.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Get Down 2.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Get On Down.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Get Up.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Give it to Me 1.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Give it to Me 2.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hey 1.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hey 2.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hey Hey 1.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hey Hey 2.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hey Hey 3.wav
+<region> key=47 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hoh-Hoh-Oh.wav
+<region> key=48 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hold On.wav
+<region> key=49 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hold on to My Love.wav
+<region> key=50 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hoo 1.wav
+<region> key=51 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hoo 2.wav
+<region> key=52 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hoo-Hoo-Hoo.wav
+<region> key=53 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Hoo-Hoo.wav
+<region> key=54 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Can Feel It 1.wav
+<region> key=55 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Can Feel It 2.wav
+<region> key=56 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Can Feel It 3.wav
+<region> key=57 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Can Feel.wav
+<region> key=58 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Cant Walk Away.wav
+<region> key=59 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Lose My Mind.wav
+<region> key=60 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Need Your Love.wav
+<region> key=61 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Wanna Feel.wav
+<region> key=62 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Want You 1.wav
+<region> key=63 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Want You 2.wav
+<region> key=64 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - I Want You 3.wav
+<region> key=65 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Im Free 1.wav
+<region> key=66 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Im Free 2.wav
+<region> key=67 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Im Ready Im Ready to Go.wav
+<region> key=68 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Im Ready Ready Ready Ready to Go.wav
+<region> key=69 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Im With You.wav
+<region> key=70 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Im on Top of the World.wav
+<region> key=71 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - International Love.wav
+<region> key=72 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Its On.wav
+<region> key=73 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Lets Get High.wav
+<region> key=74 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - My Love.wav
+<region> key=75 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - No No No No.wav
+<region> key=76 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Nobody Like Me 1.wav
+<region> key=77 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Nobody Like Me 2.wav
+<region> key=78 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Save Me.wav
+<region> key=79 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - To Me.wav
+<region> key=80 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - To My Love 1.wav
+<region> key=81 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - To My Love 2.wav
+<region> key=82 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Tonight.wav
+<region> key=83 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Uh-Huh 1.wav
+<region> key=84 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Uh-Huh 2.wav
+<region> key=85 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Uh-Huh 3.wav
+<region> key=86 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Uh-Huh Uh-Huh.wav
+<region> key=87 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Uh-Huh-Huh.wav
+<region> key=88 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Uh.wav
+<region> key=89 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Up All Night.wav
+<region> key=90 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Want To Want To Feel.wav
+<region> key=91 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - What You Do to Me 1.wav
+<region> key=92 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - What You Do to Me 2.wav
+<region> key=93 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - With You.wav
+<region> key=94 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Woo 1.wav
+<region> key=95 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Woo 2.wav
+<region> key=96 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Woo-Hoo 1.wav
+<region> key=97 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Woo-Hoo 2.wav
+<region> key=98 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Woo-Hoo 3.wav
+<region> key=99 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Woo-Hoo 4.wav
+<region> key=100 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Woo-Hoo 5.wav
+<region> key=101 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Yeah 1.wav
+<region> key=102 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Yeah 2.wav
+<region> key=103 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Yeah 3.wav
+<region> key=104 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - Yeah 4.wav
+<region> key=105 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - You Cant Save Me.wav
+<region> key=106 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - You Dont Know What I Know.wav
+<region> key=107 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_fs_122/SHV - Fsharp minor - 122 BPM - You and Me.wav

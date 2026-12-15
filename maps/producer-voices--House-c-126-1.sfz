@@ -1,0 +1,34 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - 1-2-3-4.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Ah.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Baila.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Besame.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Come With Me.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Emergency (Monologue).wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Ey.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Hey.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Its Madness.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Just Watch Me.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Madness 1.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Madness 2.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Mi Amor.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Never Thought Id Be With You.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - No No No.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - No No.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Oh Oh Oh Oh.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Percussion 1.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Percussion 2.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Percussion 3.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Percussion 4.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Percussion 5.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Percussion 6.wav
+<region> key=47 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Percussion 7.wav
+<region> key=48 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Percussion 8.wav
+<region> key=49 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Te Gustaria Bailar.wav
+<region> key=50 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Uh.wav
+<region> key=51 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Uno Dos Tres Cuatro.wav
+<region> key=52 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Watch Me.wav
+<region> key=53 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - What You Want From Me.wav
+<region> key=54 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Would You Like to Dance.wav
+<region> key=55 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_c_126/SHV - C minor - 126 BPM - Yeah Yeah.wav

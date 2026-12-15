@@ -1,0 +1,19 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_adlib/ETV Adlib - 053 - 136 BPM - A minor.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_adlib/ETV Adlib - 054 - 136 BPM - A minor.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_adlib/ETV Adlib - 055 - 136 BPM - A minor.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_adlib/ETV Adlib - 056 - 136 BPM - A minor.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_adlib/ETV Adlib - 057 - 136 BPM - A minor.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_adlib/ETV Adlib - 058 - 136 BPM - A minor.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_adlib/ETV Adlib - 059 - 136 BPM - A minor.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_adlib/ETV Adlib - 060 - 136 BPM - A minor.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_phrase/ETV Phrase - 031 - Tonight - 136 BPM - A minor.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_phrase/ETV Phrase - 032 - Tonight Im Yours - 136 BPM - A minor.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_phrase/ETV Phrase - 033 - The Pulse - 136 BPM - A minor.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_phrase/ETV Phrase - 034 - Of The City - 136 BPM - A minor.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_phrase/ETV Phrase - 035 - Beating In Our Hearts - 136 BPM - A minor.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_phrase/ETV Phrase - 036 - When You Find - 136 BPM - A minor.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_phrase/ETV Phrase - 037 - What Makes You Feel Alive - 136 BPM - A minor.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_phrase/ETV Phrase - 038 - Youll Know - 136 BPM - A minor.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_am_136_vocal/Dry Vocal.wav

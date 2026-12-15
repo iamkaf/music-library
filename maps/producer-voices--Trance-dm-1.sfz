@@ -1,0 +1,20 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 042 - 136 BPM - D minor.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 043 - 136 BPM - D minor.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 044 - 136 BPM - D minor.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 045 - 136 BPM - D minor.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 046 - 136 BPM - D minor.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 047 - 136 BPM - D minor.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 048 - 136 BPM - D minor.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 049 - 136 BPM - D minor.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 050 - 136 BPM - D minor.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 051 - 136 BPM - D minor.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_adlib/ETV Adlib - 052 - 136 BPM - D minor.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_phrase/ETV Phrase - 025 - We Drive Into The Night - 136 BPM - D minor.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_phrase/ETV Phrase - 026 - So Fast So Far From Home - 136 BPM - D minor.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_phrase/ETV Phrase - 027 - Don't Look Behind - 136 BPM - D minor.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_phrase/ETV Phrase - 028 - Keep Straight Until Youre - 136 BPM - D minor.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_phrase/ETV Phrase - 029 - Gone - 136 BPM - D minor.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_phrase/ETV Phrase - 030 - Faster - 136 BPM - D minor.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_dm_136_vocal/Dry Vocal.wav

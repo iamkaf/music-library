@@ -1,0 +1,18 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 069 - 136 BPM - F minor.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 070 - 136 BPM - F minor.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 071 - 136 BPM - F minor.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 072 - 136 BPM - F minor.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 073 - 136 BPM - F minor.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 074 - 136 BPM - F minor.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 075 - 136 BPM - F minor.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 076 - 136 BPM - F minor.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 077 - 136 BPM - F minor.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 078 - 136 BPM - F minor.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_adlib/ETV Adlib - 079 - 136 BPM - F minor.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_phrase/ETV Phrase - 048 - You Can Follow Me Down to the Ocean - 136 BPM - F minor.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_phrase/ETV Phrase - 049 - I Will Show You The Place I Belong - 136 BPM - F minor.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_phrase/ETV Phrase - 050 - Alone Here The Darkness Surrounds Us - 136 BPM - F minor.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_phrase/ETV Phrase - 051 - In The Water Reflections Of The Moon - 136 BPM - F minor.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_fm_136_vocal/Dry Vocal.wav

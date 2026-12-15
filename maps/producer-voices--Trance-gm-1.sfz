@@ -1,0 +1,20 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_adlib/ETV Adlib - 061 - 136 BPM - G minor.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_adlib/ETV Adlib - 062 - 136 BPM - G minor.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_adlib/ETV Adlib - 063 - 136 BPM - G minor.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_adlib/ETV Adlib - 064 - 136 BPM - G minor.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_adlib/ETV Adlib - 065 - 136 BPM - G minor.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_adlib/ETV Adlib - 066 - 136 BPM - G minor.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_adlib/ETV Adlib - 067 - 136 BPM - G minor.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_adlib/ETV Adlib - 068 - 136 BPM - G minor.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 039 - Is It Just A Dream - 136 BPM - G minor.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 040 - Imagination - 136 BPM - G minor.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 041 - Is It Real - 136 BPM - G minor.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 042 - I Dont Know Whats Real Anymore - 136 BPM - G minor.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 043 - Dont Wake Me 1 - 136 BPM - G minor.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 044 - Dont Wake Me 2 - 136 BPM - G minor.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 045 - Dream - 136 BPM - G minor.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 046 - Imagination - 136 BPM - G minor.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_phrase/ETV Phrase - 047 - Dream - 136 BPM - G minor.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_gm_136_vocal/Dry Vocal.wav

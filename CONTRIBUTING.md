@@ -1,6 +1,6 @@
 # Record something we cannot find anywhere else
 
-A great first contribution could be a single quiet snare hit, the release noise of an old upright, or an instrument from your part of the world. A small, carefully documented set is welcome.
+See [the most wanted instruments](GAPS.md). A great first contribution could be a set of choir vowels, a few dynamics from a Rhodes, or an instrument from your part of the world. A small, carefully documented set is welcome.
 
 ## Send a recording
 
@@ -28,7 +28,9 @@ For your own work, confirm that you control the rights, have the performers' per
 
 ## Add a complete pack
 
-1. Choose a stable lowercase ID and a versioned HTTPS archive. Keep large upstream archives out of Git. Record the archive size and SHA-256, the author, the notice paths, the license URL and review date in [catalog.json](catalog.json).
+For individual downloads, extracted SoundFont audio or supplemental maps, follow the [provenance examples](PROVENANCE.md#second-collection--special-cases). Record every transformation and hash both inputs and outputs.
+
+1. Choose a stable lowercase ID and a versioned HTTPS archive or direct download. Keep large upstream archives out of Git. Record the archive size and SHA-256, the author, the notice paths, the license URL and review date in [catalog.json](catalog.json).
 2. Inventory the selected WAV, FLAC and SFZ files in `origins/<id>.json`, mapping exact archive paths to SHA-256 hashes of the file bytes. Record the final inventory file hash in the catalog. Keep duplicate names in their original directories. Confirm case-sensitive SFZ references work.
 3. Render a short original audition from those files. Include `previews/<id>.mp3` and a [preview record](previews.json) with its process, exact inputs, output hash, duration and 144 waveform levels from 0 to 100. Keep the performance and arrangement CC0 too.
 4. Run the checks below. Install the pack into a fresh folder, load the SFZ and check dynamics, releases and round robins. Describe what you actually tested and any sampler-specific behavior. Update the README totals if they changed.

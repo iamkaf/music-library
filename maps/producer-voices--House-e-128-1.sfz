@@ -1,0 +1,53 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - And Here We Are Together.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Baby.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Constellations.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Dont Leave Me This Way.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Dont Walk Away From Me.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Dont Walk Away.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Forever.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - I Can See Everything.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - I Can See.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - I Feel Something.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - I Feel.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Im Losing My Mind 1.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Im Losing My Mind 2.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - In the City.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - In the Sky.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Its Magic the Way I Feel.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Its Real.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Just Try.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Lose My Mind.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Lose Yourself 1.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Lose Yourself 2.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Lost My Mind With You.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Make Up Your Mind 1.wav
+<region> key=47 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Make Up Your Mind 2.wav
+<region> key=48 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - No No.wav
+<region> key=49 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Nobody Like You.wav
+<region> key=50 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Oh Baby.wav
+<region> key=51 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Oh-Hoh.wav
+<region> key=52 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - On the Beach.wav
+<region> key=53 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Right Here With You.wav
+<region> key=54 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Take Me Higher.wav
+<region> key=55 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - The Sun Goes Down.wav
+<region> key=56 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - The Sun Sets.wav
+<region> key=57 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - The Sun is Going Down.wav
+<region> key=58 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - The Top of the World.wav
+<region> key=59 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Uh-Huh.wav
+<region> key=60 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - We Cant Go On.wav
+<region> key=61 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Were on the Top of the World.wav
+<region> key=62 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Weve Got to Slow it Down.wav
+<region> key=63 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - When Im With You.wav
+<region> key=64 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - With You 1.wav
+<region> key=65 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - With You 2.wav
+<region> key=66 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - With You 3.wav
+<region> key=67 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - You Cant Catch Me Now 1.wav
+<region> key=68 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - You Cant Catch Me Now 2.wav
+<region> key=69 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - You Got Me Goin Crazy.wav
+<region> key=70 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - You and I 1.wav
+<region> key=71 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - You and I 2.wav
+<region> key=72 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - You and I 3.wav
+<region> key=73 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Your Love.wav
+<region> key=74 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/shv_e_128/SHV - E Major - 128 BPM - Youve Got to Make Up Your Mind.wav

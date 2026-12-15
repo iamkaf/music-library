@@ -1,0 +1,77 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Are You Ready for This 1.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Are You Ready for This 2.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Are You Ready for This 3.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Are You Serious.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Are You Talkin to Me.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Badder.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Bigger and Badder.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Bigger.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Body Language.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Bring it Back Now 1.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Bring it Back Now 2.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Can You Dig It 1.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Can You Dig It 2.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Can You Handle It 1.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Can You Handle It 2.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Can You Handle This.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Chop It and Screw It.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Chopped and Screwed.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Do You Know Who I Am.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Droppin in Four 1.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Droppin in Four 2.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Dynamite 1.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Dynamite 2.wav
+<region> key=47 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Get Fucked Up.wav
+<region> key=48 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Go On and Make My Day.wav
+<region> key=49 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Here Comes the Drop 1.wav
+<region> key=50 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Here Comes the Drop 2.wav
+<region> key=51 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Here Comes the Drop 3.wav
+<region> key=52 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Here it Comes.wav
+<region> key=53 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - I Dont Give a Damn.wav
+<region> key=54 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - I Like It.wav
+<region> key=55 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - I Think I Like It.wav
+<region> key=56 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - I Want Your Money.wav
+<region> key=57 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Im Back 1.wav
+<region> key=58 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Im Back 2.wav
+<region> key=59 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Im Bad.wav
+<region> key=60 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Im Gonna Explode.wav
+<region> key=61 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Its Gonna Get Real 1.wav
+<region> key=62 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Its Gonna Get Real 2.wav
+<region> key=63 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Ive Got the Need for Speed 1.wav
+<region> key=64 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Ive Got the Need for Speed 2.wav
+<region> key=65 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Just How I Like It 1.wav
+<region> key=66 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Just How I Like It 2.wav
+<region> key=67 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Lets Get Dirty.wav
+<region> key=68 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Lets Hear It Again.wav
+<region> key=69 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Make My Day.wav
+<region> key=70 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Now I Have Your Attention.wav
+<region> key=71 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - One 1.wav
+<region> key=72 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - One 2.wav
+<region> key=73 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Pay Attention.wav
+<region> key=74 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Rewind.wav
+<region> key=75 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Risky Business.wav
+<region> key=76 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Rock and Roll.wav
+<region> key=77 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Show Me the Money.wav
+<region> key=78 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Smokin 1.wav
+<region> key=79 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Smokin 2.wav
+<region> key=80 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - The Baddest Shit.wav
+<region> key=81 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - This Shit is Real 1.wav
+<region> key=82 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - This Shit is Real 2.wav
+<region> key=83 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Three 1.wav
+<region> key=84 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Three 2.wav
+<region> key=85 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Two 1.wav
+<region> key=86 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Two 2.wav
+<region> key=87 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Very Nice 1.wav
+<region> key=88 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Very Nice 2.wav
+<region> key=89 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Vibe This.wav
+<region> key=90 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Vibe Wit Me.wav
+<region> key=91 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - What Is This.wav
+<region> key=92 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Who Do You Think You Are.wav
+<region> key=93 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Yeah Baby 1.wav
+<region> key=94 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Yeah Baby 2.wav
+<region> key=95 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - You Cant Be Serious.wav
+<region> key=96 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Youre Gonna Love This 1.wav
+<region> key=97 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Youre Gonna Love This 2.wav
+<region> key=98 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/dvs2/DVSV2 - Youre Gonna Love This 3.wav

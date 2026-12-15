@@ -1,0 +1,70 @@
+// CC0-1.0 | Music Library | clipabay-kit
+// GM core plus additional one-shots on nearby keys.
+<global> loop_mode=one_shot pitch_keytrack=0 amp_veltrack=70 volume=-5
+<region> key=17 sample=Clipabay Free Drum Kit/808s/808 - F1.wav
+<region> key=18 sample=Clipabay Free Drum Kit/808s/808 - F#1.wav
+<region> key=19 sample=Clipabay Free Drum Kit/808s/808 - G1.wav
+<region> key=20 sample=Clipabay Free Drum Kit/808s/808 - G#1.wav
+<region> key=21 sample=Clipabay Free Drum Kit/808s/808 - A1.wav
+<region> key=22 sample=Clipabay Free Drum Kit/808s/808 - A#1.wav
+<region> key=23 sample=Clipabay Free Drum Kit/808s/808 - B1.wav
+<region> key=24 sample=Clipabay Free Drum Kit/808s/808 - C2.wav
+<region> key=25 sample=Clipabay Free Drum Kit/808s/808 - C#2.wav
+<region> key=26 sample=Clipabay Free Drum Kit/808s/808 - D2.wav
+<region> key=27 sample=Clipabay Free Drum Kit/808s/808 - D#2.wav
+<region> key=28 sample=Clipabay Free Drum Kit/808s/808 - E2.wav
+<region> key=29 sample=Clipabay Free Drum Kit/Claps/Clap 01 - Classic.wav
+<region> key=30 sample=Clipabay Free Drum Kit/Claps/Clap 02 - Tight.wav
+<region> key=31 sample=Clipabay Free Drum Kit/Claps/Clap 04 - Verb.wav
+<region> key=32 sample=Clipabay Free Drum Kit/Claps/Clap 05 - Low.wav
+<region> key=33 sample=Clipabay Free Drum Kit/Claps/Clap 06 - Snap.wav
+<region> key=34 sample=Clipabay Free Drum Kit/Cymbals/Reverse Cymbal.wav
+<region> key=35 sample=Clipabay Free Drum Kit/Kicks/Kick 08 - Trap.wav
+<region> key=36 sample=Clipabay Free Drum Kit/Kicks/Kick 01 - Punchy.wav
+<region> key=37 sample=Clipabay Free Drum Kit/Percussion/Rim.wav
+<region> key=38 sample=Clipabay Free Drum Kit/Snares/Snare 01 - Tight.wav
+<region> key=39 sample=Clipabay Free Drum Kit/Claps/Clap 03 - Wide.wav
+<region> key=40 sample=Clipabay Free Drum Kit/Snares/Snare 07 - Rim Snare.wav
+<region> key=41 sample=Clipabay Free Drum Kit/Percussion/Tom Low.wav
+<region> key=42 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Hat 01 - Closed Tight.wav
+<region> key=43 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Hat 03 - Closed Loose.wav
+<region> key=44 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Hat 02 - Closed.wav
+<region> key=45 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Hat 04 - Closed Tick.wav
+<region> key=46 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Open Hat 01 - Open.wav
+<region> key=47 sample=Clipabay Free Drum Kit/Percussion/Tom Mid.wav
+<region> key=48 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Hat 05 - Closed Dark.wav
+<region> key=49 sample=Clipabay Free Drum Kit/Cymbals/Crash.wav
+<region> key=50 sample=Clipabay Free Drum Kit/Percussion/Tom High.wav
+<region> key=51 sample=Clipabay Free Drum Kit/Cymbals/Ride.wav
+<region> key=52 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Hat 06 - Closed Bright.wav
+<region> key=53 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Hat 07 - Closed Noisy.wav
+<region> key=54 sample=Clipabay Free Drum Kit/Percussion/Tambourine.wav
+<region> key=55 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Hat 08 - Closed Trap.wav
+<region> key=56 sample=Clipabay Free Drum Kit/Percussion/Cowbell.wav
+<region> key=57 sample=Clipabay Free Drum Kit/Cymbals/Crash Wide.wav
+<region> key=58 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Open Hat 02 - Open Long.wav
+<region> key=59 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Open Hat 03 - Open Short.wav
+<region> key=60 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Open Hat 04 - Open Dark.wav
+<region> key=61 group=1 off_by=1 off_mode=fast sample=Clipabay Free Drum Kit/Hats/Open Hat 05 - Open Bright.wav
+<region> key=62 sample=Clipabay Free Drum Kit/Percussion/Conga High.wav
+<region> key=63 sample=Clipabay Free Drum Kit/Kicks/Kick 02 - Deep.wav
+<region> key=64 sample=Clipabay Free Drum Kit/Percussion/Conga Low.wav
+<region> key=65 sample=Clipabay Free Drum Kit/Kicks/Kick 03 - Short.wav
+<region> key=66 sample=Clipabay Free Drum Kit/Kicks/Kick 04 - Distorted.wav
+<region> key=67 sample=Clipabay Free Drum Kit/Kicks/Kick 05 - Round.wav
+<region> key=68 sample=Clipabay Free Drum Kit/Kicks/Kick 06 - Clicky.wav
+<region> key=69 sample=Clipabay Free Drum Kit/Kicks/Kick 07 - Boom Bap.wav
+<region> key=70 sample=Clipabay Free Drum Kit/Kicks/Kick 09 - Soft.wav
+<region> key=71 sample=Clipabay Free Drum Kit/Kicks/Kick 10 - Hard.wav
+<region> key=72 sample=Clipabay Free Drum Kit/Percussion/Snap.wav
+<region> key=73 sample=Clipabay Free Drum Kit/Snares/Snare 02 - Fat.wav
+<region> key=74 sample=Clipabay Free Drum Kit/Snares/Snare 03 - Crack.wav
+<region> key=75 sample=Clipabay Free Drum Kit/Percussion/Clave.wav
+<region> key=76 sample=Clipabay Free Drum Kit/Percussion/Woodblock.wav
+<region> key=77 sample=Clipabay Free Drum Kit/Snares/Snare 04 - Roomy.wav
+<region> key=78 sample=Clipabay Free Drum Kit/Snares/Snare 05 - Trap.wav
+<region> key=79 sample=Clipabay Free Drum Kit/Snares/Snare 06 - Lofi.wav
+<region> key=80 sample=Clipabay Free Drum Kit/Snares/Snare 08 - Big.wav
+<region> key=81 sample=Clipabay Free Drum Kit/Snares/Snare 09 - Verb.wav
+<region> key=82 sample=Clipabay Free Drum Kit/Percussion/Shaker.wav
+<region> key=83 sample=Clipabay Free Drum Kit/Snares/Snare 10 - Snappy.wav

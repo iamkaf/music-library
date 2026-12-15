@@ -1,0 +1,25 @@
+// Music Library • CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_release=0.06
+<region> key=24 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 029 - 136 BPM - E minor.wav
+<region> key=25 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 030 - 136 BPM - E minor.wav
+<region> key=26 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 031 - 136 BPM - E minor.wav
+<region> key=27 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 032 - 136 BPM - E minor.wav
+<region> key=28 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 033 - 136 BPM - E minor.wav
+<region> key=29 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 034 - 136 BPM - E minor.wav
+<region> key=30 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 035 - 136 BPM - E minor.wav
+<region> key=31 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 036 - 136 BPM - E minor.wav
+<region> key=32 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 037 - 136 BPM - E minor.wav
+<region> key=33 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 038 - 136 BPM - E minor.wav
+<region> key=34 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 039 - 136 BPM - E minor.wav
+<region> key=35 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 040 - 136 BPM - E minor.wav
+<region> key=36 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_adlib/ETV Adlib - 041 - 136 BPM - E minor.wav
+<region> key=37 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 016 - I'm Free - 136 BPM - E minor.wav
+<region> key=38 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 017 - Free From The Old - 136 BPM - E minor.wav
+<region> key=39 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 018 - Distractions 1 - 136 BPM - E minor.wav
+<region> key=40 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 019 - I'm Free 1 - 136 BPM - E minor.wav
+<region> key=41 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 020 - I Was A Prisoner - 136 BPM - E minor.wav
+<region> key=42 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 021 - Of My Own - 136 BPM - E minor.wav
+<region> key=43 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 022 - I'm Free 2 - 136 BPM - E minor.wav
+<region> key=44 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 023 - I'm Free 3 - 136 BPM - E minor.wav
+<region> key=45 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_phrase/ETV Phrase - 024 - Distractions 2 - 136 BPM - E minor.wav
+<region> key=46 sample=strudel-producer-space-samples-a117eab0fb5d52872a158ae28dbc23544d664f0f/etv_em_136_vocal/Dry Vocal.wav

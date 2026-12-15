@@ -1,0 +1,87 @@
+// CC0-1.0 | Music Library | stargate-originals
+// GM core plus additional one-shots on nearby keys.
+<global> loop_mode=one_shot pitch_keytrack=0 amp_veltrack=70 volume=-5
+<region> key=24 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/claps/distkit-clap.wav
+<region> key=25 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/claps/sdbkit-clap.wav
+<region> key=26 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/claps/x0xproc1-clap.wav
+<region> key=27 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/claps/x0xproc2-clap.wav
+<region> key=28 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/cymbals/distkit-ride.wav
+<region> key=29 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/cymbals/x0xproc1-crash.wav
+<region> key=30 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/cymbals/x0xproc1-ride.wav
+<region> key=31 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/cymbals/x0xproc2-cymbal.wav
+<region> key=32 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/distkit-hatclsd.wav
+<region> key=33 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/distkit-hatopen.wav
+<region> key=34 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/sdbkit-hatclsd.wav
+<region> key=35 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/kicks/sdbkit-kick.wav
+<region> key=36 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/kicks/synthkit-kick.wav
+<region> key=37 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/x0xproc1-rimshot.wav
+<region> key=38 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/snares/synthkit-snare.wav
+<region> key=39 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/claps/synthkit-clap.wav
+<region> key=40 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/snares/x0xproc1-snare.wav
+<region> key=41 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/synthkit-lotom.wav
+<region> key=42 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/synthkit-hatclsd.wav
+<region> key=43 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/sdbkit-hatopen.wav
+<region> key=44 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/x0xproc1-hatclsd.wav
+<region> key=45 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/x0xproc1-hatopen.wav
+<region> key=46 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/synthkit-hatopen.wav
+<region> key=47 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/synthkit-midtom.wav
+<region> key=48 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/x0xproc2-hatclsd.wav
+<region> key=49 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/cymbals/synthkit-crash.wav
+<region> key=50 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/synthkit-hitom.wav
+<region> key=51 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/cymbals/synthkit-ride.wav
+<region> key=52 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/hihats/x0xproc2-hatopen.wav
+<region> key=53 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/kicks/distkit-kick.wav
+<region> key=54 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/kicks/sdbkit-sub-a.wav
+<region> key=55 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/kicks/x0xproc1-kick.wav
+<region> key=56 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/x0xproc2-cowbell.wav
+<region> key=57 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/cymbals/distkit-crash.wav
+<region> key=58 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/kicks/x0xproc2-kick.wav
+<region> key=59 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/distkit-claves.wav
+<region> key=60 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/distkit-cowbell.wav
+<region> key=61 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/distkit-zap.wav
+<region> key=62 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/sdbkit-fmperc.wav
+<region> key=63 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/synthkit-8bit.wav
+<region> key=64 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/x0xproc2-rimshot.wav
+<region> key=65 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/snares/distkit-snare.wav
+<region> key=66 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/snares/sdbkit-snare.wav
+<region> key=67 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/snares/x0xproc2-snare.wav
+<region> key=68 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/distkit-hitom.wav
+<region> key=69 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/distkit-lotom.wav
+<region> key=70 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/x0xproc2-maracas.wav
+<region> key=71 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/distkit-midtom.wav
+<region> key=72 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/sdbkit-hitom.wav
+<region> key=73 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/sdbkit-lotom.wav
+<region> key=74 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/sdbkit-midtom.wav
+<region> key=75 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/percussion/x0xproc2-claves.wav
+<region> key=76 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/x0xproc1-hitom.wav
+<region> key=77 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/x0xproc1-lotom.wav
+<region> key=78 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/x0xproc1-midtom.wav
+<region> key=79 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/x0xproc2-hitom.wav
+<region> key=80 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/x0xproc2-lotom.wav
+<region> key=81 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/drums/toms/x0xproc2-midtom.wav
+<region> key=82 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/found-sounds/bowlhit.wav
+<region> key=83 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/found-sounds/coinshake1.wav
+<region> key=84 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/found-sounds/coinshake2.wav
+<region> key=85 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/found-sounds/glass-hit.wav
+<region> key=86 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/found-sounds/lid-swirl.wav
+<region> key=87 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/found-sounds/thunder.wav
+<region> key=88 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/synth-fx/cyborganic.wav
+<region> key=89 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/synth-fx/spookscape.wav
+<region> key=90 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/fugue-state-audio/synth-fx/whatsinthere.wav
+<region> key=91 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/microlag/One-Shots/Drums/Clap1.wav
+<region> key=92 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/microlag/One-Shots/Drums/Hihat1.wav
+<region> key=93 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/microlag/One-Shots/Drums/Hihat2.wav
+<region> key=94 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/microlag/One-Shots/Drums/Kick1.wav
+<region> key=95 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/microlag/One-Shots/Drums/Kick2.wav
+<region> key=96 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/microlag/One-Shots/Drums/Snare1.wav
+<region> key=97 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/hats/hat-1.wav
+<region> key=98 group=1 off_by=1 off_mode=fast sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/hats/hat-2.wav
+<region> key=99 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/kicks/kick-1-A.wav
+<region> key=100 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/kicks/kick-1-B.wav
+<region> key=101 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/kicks/kick-1-C.wav
+<region> key=102 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/kicks/kick-2-A.wav
+<region> key=103 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/kicks/kick-2-B.wav
+<region> key=104 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/noise/pink-plain.wav
+<region> key=105 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/noise/pink-stereo.wav
+<region> key=106 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/noise/white-plain.wav
+<region> key=107 sample=stargate-sample-pack-dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/stargate-sample-pack/stargate/noise/white-stereo.wav

@@ -1,0 +1,99 @@
+// CC0-1.0 | Music Library | libre-sample-pack
+// GM core plus additional one-shots on nearby keys.
+<global> loop_mode=one_shot pitch_keytrack=0 amp_veltrack=70 volume=-5
+<region> key=24 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Kick 1 @Lifeline.wav
+<region> key=25 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/clean 808 c 1 @TeaBoi.wav
+<region> key=26 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/claps/trap clap 4 @TeaBoi.wav
+<region> key=27 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 1 @TeaBoi.wav
+<region> key=28 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Couch Kick 23 @TeaBoi.wav
+<region> key=29 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 10 @TeaBoi.wav
+<region> key=30 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/Snare 1 @Klassic.wav
+<region> key=31 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/impact 1 @TeaBoi.wav
+<region> key=32 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Kick 2 @Lifeline.wav
+<region> key=33 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/clean 808 c 2 @TeaBoi.wav
+<region> key=34 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 10 @TeaBoi.wav
+<region> key=35 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Kick 1 @Klassic.wav
+<region> key=36 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/punchy kick 2 @TeaBoi.wav
+<region> key=37 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 7 @TeaBoi.wav
+<region> key=38 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/Snare 2 @Klassic.wav
+<region> key=39 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/claps/trap clap 2 @TeaBoi.wav
+<region> key=40 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/Snare 4 @Klassic.wav
+<region> key=41 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 5 @TeaBoi.wav
+<region> key=42 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 6 @TeaBoi.wav
+<region> key=43 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Couch Kick 24 @TeaBoi.wav
+<region> key=44 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 3 @TeaBoi.wav
+<region> key=45 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 13 @TeaBoi.wav
+<region> key=46 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/Open Hat 1 @TeaBoi.wav
+<region> key=47 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 2 @TeaBoi.wav
+<region> key=48 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/Snare 1 but sparklier @Klassic.wav
+<region> key=49 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/Metal-Crash@Pixus.wav
+<region> key=50 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 4 @TeaBoi.wav
+<region> key=51 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/Ringing Hat @TeaBoi.wav
+<region> key=52 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/impact 2 @TeaBoi.wav
+<region> key=53 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Kick 3 @Lifeline.wav
+<region> key=54 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/clean 808 c 4 @TeaBoi.wav
+<region> key=55 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 2 @TeaBoi.wav
+<region> key=56 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Deep Kick 2 @TeaBoi.wav
+<region> key=57 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 14 @TeaBoi.wav
+<region> key=58 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/Snare 3 @Klassic.wav
+<region> key=59 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/impact 3 @TeaBoi.wav
+<region> key=60 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 1 @Lifeline.wav
+<region> key=61 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/fat 808 c 1 @TeaBoi.wav
+<region> key=62 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 4 @TeaBoi.wav
+<region> key=63 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Deep Kick 3 @TeaBoi.wav
+<region> key=64 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 3 @TeaBoi.wav
+<region> key=65 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/Snare 5 @Klassic.wav
+<region> key=66 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/impact 4 @TeaBoi.wav
+<region> key=67 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 10 @Lifeline.wav
+<region> key=68 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/fat 808 c 10 @TeaBoi.wav
+<region> key=69 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 5 @TeaBoi.wav
+<region> key=70 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Deep Kick 4 @TeaBoi.wav
+<region> key=71 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 6 @TeaBoi.wav
+<region> key=72 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/minisnare @unikub.flac
+<region> key=73 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/impact 5 @TeaBoi.wav
+<region> key=74 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 11 @Lifeline.wav
+<region> key=75 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/fat 808 c 12 @TeaBoi.wav
+<region> key=76 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 7 @TeaBoi.wav
+<region> key=77 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Deep Kick 5 @TeaBoi.wav
+<region> key=78 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 8 @TeaBoi.wav
+<region> key=79 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 12 @TeaBoi.wav
+<region> key=80 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/sub drop c @TeaBoi.wav
+<region> key=81 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 12 @Lifeline.wav
+<region> key=82 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/fat 808 c 3 @TeaBoi.wav
+<region> key=83 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 8 @TeaBoi.wav
+<region> key=84 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Deep Kick 6 @TeaBoi.wav
+<region> key=85 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/perc/perc 9 @TeaBoi.wav
+<region> key=86 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 13 @TeaBoi.wav
+<region> key=87 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/sub drop d @TeaBoi.wav
+<region> key=88 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 2 @Lifeline.wav
+<region> key=89 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/fat 808 c 4 @TeaBoi.wav
+<region> key=90 group=1 off_by=1 off_mode=fast sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/hi hats/ch 9 @TeaBoi.wav
+<region> key=91 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Deep Kick @TeaBoi.wav
+<region> key=92 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 14 @TeaBoi.wav
+<region> key=93 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/tonalimpact - B @unikub.wav
+<region> key=94 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 3 @Lifeline.wav
+<region> key=95 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/fat 808 c 6 @TeaBoi.wav
+<region> key=96 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Kick 2 @Klassic.wav
+<region> key=97 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 15 @TeaBoi.wav
+<region> key=98 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/weird hit @TeaBoi.wav
+<region> key=99 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 4 @Lifeline.wav
+<region> key=100 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/808/fat 808 c 9 @TeaBoi.wav
+<region> key=101 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Kick 3 @Klassic.wav
+<region> key=102 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 21 @TeaBoi.wav
+<region> key=103 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/white noise 1 @TeaBoi.wav
+<region> key=104 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 5 @Lifeline.wav
+<region> key=105 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Kick 4 @DJ_PIXEL.wav
+<region> key=106 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 25 @TeaBoi.wav
+<region> key=107 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/white noise 2 @TeaBoi.wav
+<region> key=108 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 6 @Lifeline.wav
+<region> key=109 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Kick 4 @Klassic.wav
+<region> key=110 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 26 @TeaBoi.wav
+<region> key=111 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/downlifters/white noise 3 @TeaBoi.wav
+<region> key=112 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 7 @Lifeline.wav
+<region> key=113 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Kick 5 @DJ_PIXEL.wav
+<region> key=114 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 28 @TeaBoi.wav
+<region> key=115 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/others/Half-Dvd-Wobble@Pixus.wav
+<region> key=116 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/Moderncat 0.1/Snare 8 @Lifeline.wav
+<region> key=117 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/kicks/Kick 5 @Klassic.wav
+<region> key=118 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/drums/one shot/snares/snare 29 @TeaBoi.wav
+<region> key=119 sample=the-libre-sample-pack-23c02341707128162fc875e622f41b6af921fed3/fx/others/asmr crack 1 @TeaBoi.wav

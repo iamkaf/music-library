@@ -55,6 +55,17 @@ def inventory(pack):
     entries = read(path)
     for name in entries:
         member(name)
+    for name, sha in pack.get("localMaps", {}).items():
+        if name in entries or member(name).name != name or not name.endswith(".sfz"):
+            raise ValueError(f"Invalid local mapping: {name}")
+        if digest(BASE / "maps" / name) != sha:
+            raise ValueError(f"Changed local mapping: {name}")
+        entries[name] = sha
+    if (
+        pack.get("format") == "files"
+        and set(pack["downloads"]) != entries.keys() - pack.get("localMaps", {}).keys()
+    ):
+        raise ValueError("File list differs from pinned inventory")
     return entries
 
 
@@ -69,6 +80,8 @@ def download(pack, path):
     print(
         f"Downloading {pack['title']} ({pack['bytes'] / 1e6:.1f} MB)", file=sys.stderr
     )
+    if not pack["url"].startswith("https://"):
+        raise ValueError("Expected an HTTPS download")
     req = Request(pack["url"], headers={"User-Agent": "iamkaf-music-library/1"})
     with urlopen(req, timeout=120) as response, path.open("xb") as f:
         if not response.geturl().startswith("https://"):
@@ -106,7 +119,7 @@ def unpack(archive, fmt, entries, dest):
         with zipfile.ZipFile(archive) as z:
             for name, path in paths.items():
                 copy_member(z.open(name), path)
-    elif fmt.startswith("tar."):
+    elif fmt == "tar" or fmt.startswith("tar."):
         with tarfile.open(archive, "r|*") as t:
             for info in t:
                 if info.name in paths and info.isfile():
@@ -131,6 +144,8 @@ def location(pack, root):
 def install(pack, root, archive=None):
     dest = location(pack, root)
     entries = inventory(pack)
+    if archive is not None and pack["format"] in ("bundled", "files"):
+        raise ValueError("This pack does not use an archive")
     if dest.exists() or pack["format"] == "bundled":
         check_files(dest, entries)
         return dest
@@ -140,15 +155,50 @@ def install(pack, root, archive=None):
     with tempfile.TemporaryDirectory(dir=root) as tmp:
         out = Path(tmp) / "instrument"
         out.mkdir()
-        if archive is None:
-            archive = Path(tmp) / "download"
-            download(pack, archive)
-        if archive.stat().st_size != pack["bytes"] or digest(archive) != pack["sha256"]:
-            raise ValueError(
-                "Archive differs from the pinned release. No files installed."
-            )
-        unpack(archive, pack["format"], entries, out)
+        maps = pack.get("localMaps", {})
+        upstream = {name: sha for name, sha in entries.items() if name not in maps}
+        if pack["format"] == "files":
+            remaining = pack["bytes"]
+            for name, url in pack["downloads"].items():
+                path = out / member(name)
+                path.parent.mkdir(parents=True, exist_ok=True)
+                download(dict(title=name, url=url, bytes=remaining), path)
+                remaining -= path.stat().st_size
+                if digest(path) != upstream[name]:
+                    raise ValueError(f"Unexpected bytes for {name}")
+            if remaining:
+                raise ValueError("Download size differs from the catalog")
+        else:
+            if archive is None:
+                archive = Path(tmp) / "download"
+                download(pack, archive)
+            if (
+                archive.stat().st_size != pack["bytes"]
+                or digest(archive) != pack["sha256"]
+            ):
+                raise ValueError(
+                    "Archive differs from the pinned release. No files installed."
+                )
+            if pack["format"] == "sf2":
+                from soundfont import render_pairs
+
+                if set(pack["stereoPairs"]) != set(upstream):
+                    raise ValueError("Unexpected SoundFont inputs")
+                render_pairs(archive, pack["stereoPairs"], out)
+                check_files(out, upstream)
+            else:
+                unpack(archive, pack["format"], upstream, out)
+        for name in maps:
+            copy_member((BASE / "maps" / name).open("rb"), out / name)
+        if maps:
+            check_files(out, maps)
         record = {"source": pack, "files": entries, "transformation": "verbatim"}
+        if pack["format"] == "sf2":
+            record["transformation"] = pack["conversion"]
+        if maps:
+            record["mappingNote"] = (
+                "The localMaps entries are original CC0 mappings by Music Library."
+            )
         (out / "provenance.json").write_text(
             json.dumps(record, indent=2) + "\n", encoding="utf8"
         )
@@ -161,7 +211,22 @@ def trace(files, packs):
     by_hash = {}
     for pack in packs.values():
         for name, sha in inventory(pack).items():
-            by_hash.setdefault(sha, []).append({"pack": pack["id"], "path": name})
+            origin = {"pack": pack["id"], "path": name}
+            if name in pack.get("localMaps", {}):
+                origin.update(
+                    creator="Music Library",
+                    license="CC0-1.0",
+                    evidence="LICENSE",
+                    repositoryPath="maps/" + name,
+                )
+            if name in pack.get("stereoPairs", {}):
+                origin["soundFontPair"] = pack["stereoPairs"][name]
+                origin["conversion"] = pack["conversion"]
+            if name in pack.get("originalPaths", {}):
+                origin["originalPath"] = pack["originalPaths"][name]
+            if name in pack.get("evidenceByFile", {}):
+                origin["evidence"] = pack["evidenceByFile"][name]
+            by_hash.setdefault(sha, []).append(origin)
     clips = read("previews.json")
     previews = {v["sha256"]: v for v in clips.values()}
     sources, records, missing = {}, [], False
@@ -185,7 +250,10 @@ def trace(files, packs):
 def audit(packs, root, selected):
     clips = read("previews.json")
     indexes = {p["id"]: inventory(p) for p in packs.values()}
-    if set(clips) != set(packs) | {"afterglow"}:
+    extras = set(clips) - set(packs) - {"afterglow"}
+    if not set(packs).union({"afterglow"}).issubset(clips) or any(
+        clips[k].get("pack") not in packs or not clips[k].get("title") for k in extras
+    ):
         raise ValueError("Preview list differs from catalog")
     for key, clip in clips.items():
         if (
@@ -195,6 +263,8 @@ def audit(packs, root, selected):
         ):
             raise ValueError(f"Preview failed: {key}")
         for src in clip["inputs"]:
+            if key != "afterglow" and src["pack"] != clip.get("pack", key):
+                raise ValueError(f"Preview pack mismatch: {key}")
             if indexes[src["pack"]].get(src["path"]) != src["sha256"]:
                 raise ValueError(f"Preview input differs: {src}")
     count = 0

@@ -32,10 +32,23 @@ class CatalogTests(unittest.TestCase):
                     self.assertEqual(counts["." + fmt], pack[fmt + "Count"])
                 self.assertGreater(counts[".wav"] + counts[".flac"], 0)
                 if pack["format"] != "bundled":
-                    for url in ["url", "homepage", "evidence"]:
+                    for url in ["homepage", "evidence"]:
                         self.assertTrue(pack[url].startswith("https://"))
-                    self.assertRegex(pack["sha256"], "^[0-9a-f]{64}$")
-                    self.assertTrue(pack["licenseFiles"])
+                    if pack["format"] == "files":
+                        for url in pack["downloads"].values():
+                            self.assertTrue(url.startswith("https://"))
+                    else:
+                        self.assertTrue(pack["url"].startswith("https://"))
+                        self.assertRegex(pack["sha256"], "^[0-9a-f]{64}$")
+                    if not pack.get("licenseFiles"):
+                        self.assertRegex(pack["evidencePageSha256"], "^[0-9a-f]{64}$")
+                        self.assertTrue(pack["rightsNote"])
+                    for f in pack.get("localMaps", {}):
+                        sfz = (lib.BASE / "maps" / f).read_text()
+                        samples = re.findall(r"\bsample=([^\r\n]+)", sfz)
+                        self.assertTrue(samples)
+                        for name in samples:
+                            self.assertIn(name.strip(), entries)
                     self.assertGreater(pack["bytes"], 0)
 
     def test_previews_and_offline_audio(self):
@@ -103,6 +116,28 @@ class CatalogTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     lib.install(pack, root, archive)
                 self.assertEqual((dest / "kit/1.wav").read_bytes(), b"edit")
+
+    def test_per_file_rejection(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            pack = dict(
+                id="direct",
+                format="files",
+                bytes=4,
+                downloads={"a.wav": "https://example.org/a.wav"},
+            )
+            files = {"a.wav": hashlib.sha256(b"good").hexdigest()}
+            with (
+                patch.object(lib, "inventory", return_value=files),
+                patch.object(
+                    lib,
+                    "download",
+                    side_effect=lambda rec, path: path.write_bytes(b"fake"),
+                ),
+            ):
+                with self.assertRaises(ValueError):
+                    lib.install(pack, root)
+                self.assertFalse((root / "direct").exists())
 
     def test_reject_invalid_paths(self):
         for name in [
