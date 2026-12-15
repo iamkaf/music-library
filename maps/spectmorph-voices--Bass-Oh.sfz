@@ -1,0 +1,19 @@
+// Music Library, CC0 1.0. Sven / Bass Oh
+// Tuned at A4 = 440 Hz. FLAC and WAV samples are unchanged.
+<global> ampeg_attack=0.065 ampeg_release=0.28 amp_veltrack=73 loop_mode=loop_continuous
+<group> pan=0
+<region> lokey=41 hikey=41 pitch_keycenter=41 tune=-6 volume=-1.89 offset=14111 loop_start=78319 loop_end=90397 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-41.flac
+<region> lokey=42 hikey=42 pitch_keycenter=42 tune=-3 volume=-1.12 offset=26239 loop_start=77227 loop_end=92930 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-42.flac
+<region> lokey=43 hikey=43 pitch_keycenter=43 tune=22 volume=-7.41 offset=15214 loop_start=56715 loop_end=71750 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-43.flac
+<region> lokey=44 hikey=44 pitch_keycenter=44 tune=3 volume=-5.34 offset=41674 loop_start=86885 loop_end=96240 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-44.flac
+<region> lokey=45 hikey=45 pitch_keycenter=45 tune=5 volume=-10.72 offset=22932 loop_start=76143 loop_end=84987 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-45.flac
+<region> lokey=46 hikey=46 pitch_keycenter=46 tune=23 volume=-4.13 offset=20727 loop_start=78060 loop_end=88797 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-46.flac
+<region> lokey=47 hikey=47 pitch_keycenter=47 tune=7 volume=-6.34 offset=14111 loop_start=60803 loop_end=71560 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-47.flac
+<region> lokey=48 hikey=48 pitch_keycenter=48 tune=10 volume=-8.32 offset=17419 loop_start=52828 loop_end=73176 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-48.flac
+<region> lokey=49 hikey=49 pitch_keycenter=49 tune=21 volume=-13.07 offset=20727 loop_start=63295 loop_end=79395 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-49.flac
+<region> lokey=50 hikey=51 pitch_keycenter=50 tune=1 volume=-4.29 offset=13009 loop_start=53701 loop_end=75038 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-50.flac
+<region> lokey=52 hikey=52 pitch_keycenter=52 tune=5 volume=-12.14 offset=20727 loop_start=55928 loop_end=72833 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-52.flac
+<region> lokey=53 hikey=53 pitch_keycenter=53 tune=26 volume=-7.76 offset=25137 loop_start=67144 loop_end=77653 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-53.flac
+<region> lokey=54 hikey=54 pitch_keycenter=54 tune=-1 volume=-16.47 offset=19624 loop_start=58581 loop_end=68349 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-54.flac
+<region> lokey=55 hikey=57 pitch_keycenter=55 tune=-1 volume=-12.70 offset=28444 loop_start=73900 loop_end=87166 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-55.flac
+<region> lokey=58 hikey=59 pitch_keycenter=59 tune=-15 volume=-10.05 offset=31752 loop_start=71844 loop_end=86364 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/sven-oh/Sven-o-59.flac

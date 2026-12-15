@@ -1,0 +1,10 @@
+// Chinese dagu, sazanami12. Mapping by Music Library, CC0 1.0.
+<group> loop_mode=one_shot ampeg_attack=0.001 offset=10920
+<region> key=36 lovel=1 hivel=79 sample=dagu-856550.wav
+<region> key=36 lovel=80 hivel=127 sample=dagu-856549.wav
+<region> key=37 lovel=1 hivel=79 sample=dagu-856552.wav
+<region> key=37 lovel=80 hivel=127 sample=dagu-856551.wav
+<region> key=38 lovel=1 hivel=79 sample=dagu-856560.wav
+<region> key=38 lovel=80 hivel=127 sample=dagu-856559.wav
+<region> key=39 lovel=1 hivel=127 sample=dagu-856558.wav
+<region> key=40 lovel=1 hivel=127 sample=dagu-856557.wav

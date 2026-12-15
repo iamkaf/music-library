@@ -1,0 +1,37 @@
+// Music Library, CC0 1.0. Mirko / Tenor Ah
+// Tuned at A4 = 440 Hz. FLAC and WAV samples are unchanged.
+<global> ampeg_attack=0.065 ampeg_release=0.28 amp_veltrack=73 loop_mode=loop_continuous
+<group> pan=0
+<region> lokey=48 hikey=48 pitch_keycenter=48 tune=23 volume=-0.06 offset=0 loop_start=14746 loop_end=22261 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-48.flac
+<region> lokey=49 hikey=49 pitch_keycenter=49 tune=16 volume=-4.16 offset=0 loop_start=17655 loop_end=25042 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-49.flac
+<region> lokey=50 hikey=50 pitch_keycenter=50 tune=48 volume=2.27 offset=882 loop_start=12520 loop_end=36295 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-50.flac
+<region> lokey=51 hikey=51 pitch_keycenter=51 tune=47 volume=2.02 offset=0 loop_start=13408 loop_end=32044 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-51.flac
+<region> lokey=52 hikey=52 pitch_keycenter=52 tune=47 volume=1.74 offset=0 loop_start=11678 loop_end=21848 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-52.flac
+<region> lokey=53 hikey=53 pitch_keycenter=53 tune=28 volume=1.07 offset=0 loop_start=21745 loop_end=31498 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-53.flac
+<region> lokey=54 hikey=54 pitch_keycenter=54 tune=49 volume=2.10 offset=882 loop_start=14063 loop_end=22889 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-54.flac
+<region> lokey=55 hikey=55 pitch_keycenter=55 tune=41 volume=1.99 offset=882 loop_start=23573 loop_end=32098 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-55.flac
+<region> lokey=56 hikey=56 pitch_keycenter=56 tune=39 volume=1.93 offset=1984 loop_start=19751 loop_end=36907 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-56.flac
+<region> lokey=57 hikey=57 pitch_keycenter=57 tune=49 volume=-0.44 offset=882 loop_start=18934 loop_end=32539 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-57.flac
+<region> lokey=58 hikey=58 pitch_keycenter=58 tune=42 volume=-2.49 offset=0 loop_start=17797 loop_end=35439 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-58.flac
+<region> lokey=59 hikey=59 pitch_keycenter=59 tune=2 volume=1.24 offset=1984 loop_start=33046 loop_end=50213 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-61.flac
+<region> lokey=60 hikey=60 pitch_keycenter=60 tune=25 volume=-1.04 offset=1984 loop_start=35131 loop_end=43337 seq_length=2 seq_position=1 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-60.flac
+<region> lokey=60 hikey=60 pitch_keycenter=60 tune=-2 volume=0.10 offset=1984 loop_start=42751 loop_end=63970 seq_length=2 seq_position=2 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-62.flac
+<region> lokey=61 hikey=61 pitch_keycenter=61 tune=-10 volume=-1.06 offset=1984 loop_start=30042 loop_end=41750 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-63.flac
+<region> lokey=62 hikey=62 pitch_keycenter=62 tune=-11 volume=-1.59 offset=3087 loop_start=25369 loop_end=44022 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-64.flac
+<region> lokey=63 hikey=63 pitch_keycenter=63 tune=-12 volume=-0.36 offset=882 loop_start=38543 loop_end=51777 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-65.flac
+<region> lokey=64 hikey=64 pitch_keycenter=64 tune=-19 volume=0.27 offset=0 loop_start=33347 loop_end=59549 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-66.flac
+<region> lokey=65 hikey=65 pitch_keycenter=65 tune=-37 volume=0.78 offset=0 loop_start=32632 loop_end=63903 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-67.flac
+<region> lokey=66 hikey=66 pitch_keycenter=66 tune=-43 volume=1.65 offset=882 loop_start=37071 loop_end=47653 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-68.flac
+<region> lokey=67 hikey=67 pitch_keycenter=67 tune=-22 volume=1.32 offset=0 loop_start=40126 loop_end=58231 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-69.flac
+<region> lokey=68 hikey=68 pitch_keycenter=68 tune=-14 volume=0.20 offset=0 loop_start=41996 loop_end=67167 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-70.flac
+<region> lokey=69 hikey=69 pitch_keycenter=69 tune=-19 volume=1.50 offset=0 loop_start=40768 loop_end=59800 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-71.flac
+<region> lokey=70 hikey=70 pitch_keycenter=70 tune=-14 volume=2.19 offset=0 loop_start=39051 loop_end=62234 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-72.flac
+<region> lokey=71 hikey=71 pitch_keycenter=71 tune=-15 volume=-3.34 offset=882 loop_start=29661 loop_end=54006 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-73.flac
+<region> lokey=72 hikey=72 pitch_keycenter=72 tune=2 volume=-2.15 offset=882 loop_start=36532 loop_end=59816 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-74.flac
+<region> lokey=73 hikey=73 pitch_keycenter=73 tune=-1 volume=-1.50 offset=4189 loop_start=37148 loop_end=50266 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-75.flac
+<region> lokey=74 hikey=74 pitch_keycenter=74 tune=-9 volume=-1.13 offset=882 loop_start=27649 loop_end=55439 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-76.flac
+<region> lokey=75 hikey=75 pitch_keycenter=75 tune=-13 volume=-2.37 offset=882 loop_start=25769 loop_end=50949 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-77.flac
+<region> lokey=76 hikey=76 pitch_keycenter=76 tune=-37 volume=-1.13 offset=1984 loop_start=30368 loop_end=46605 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-78.flac
+<region> lokey=77 hikey=77 pitch_keycenter=77 tune=-24 volume=-2.06 offset=1984 loop_start=18825 loop_end=67467 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-79.flac
+<region> lokey=78 hikey=78 pitch_keycenter=78 tune=-25 volume=-0.87 offset=1984 loop_start=18495 loop_end=56447 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-80.flac
+<region> lokey=79 hikey=79 pitch_keycenter=79 tune=-35 volume=-2.45 offset=1984 loop_start=39203 loop_end=59980 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/mirko-ah/mirko-ah-81.flac

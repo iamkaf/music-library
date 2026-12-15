@@ -32,6 +32,31 @@ The [CC0 deed](https://creativecommons.org/publicdomain/zero/1.0/) explains what
 - **Direct downloads.** Window rain and Storm Arwen are individual lossless files. The installer checks the aggregate length and each file digest. The evidence page is separate from the audio file.
 - **Local mapping.** [Supplementary maps](maps) carry this project's CC0 dedication and are hashed separately from publisher content. They are copied only after the audio passes verification. The optional Ganjo map compensates tuning on 58 mapped plucks without changing any audio. Its audition uses the original tuning. The pan flute map replaces invalid source ranges and loops. The Libre starter map exposes 96 of 224 selected sounds. A map can leave raw takes unmapped.
 
+## Third collection · recordings and conversions
+
+The 12 additions have 940 audio hashes absent from the first two collections. [Coverage and exclusions](GAPS.md) lists the remaining requests. A different hash proves that two files differ. It cannot prove that they capture different performances.
+
+- **Rhodes.** [Jeff Learman’s confirmation](https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/issues/10#issuecomment-3347388146) applies specifically to the GM subset. Its 15 mono WAVs match the [contributor’s revision](https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/commit/05d5ed8befa042fd9d99a6d159dfc3673d3f8edc) byte for byte. The installer uses the same pinned Discord GM archive as the sitar pack, with a separate selection and inventory.
+- **Voices.** [SpectMorph](https://github.com/swesterfeld/spectmorph-instruments/tree/08eba76eadfdc16ded3209f65d3890bf1a2b8c0c#origin-of-the-samples--copyrights) identifies the eight CC0 vowel sets by singer. The blends use individual recordings with mapped tuning, levels, onsets and loops. [Voice Oohs](https://github.com/NeoSoundFonts/SimonePiervergili-VoiceOohs/tree/19f6734cd4b10a767d3cd463d9517eb797dcabff) provides three takes on each of B2, G3, D4 and A4. The sampler map limits transposition and loops the sustained vowels before their abrupt ends.
+- **Vocal cuts.** Each of the 60 Spanish calls and 119 mouth sounds comes directly from [Producer Space’s original upload](https://archive.org/details/producer-space-cc0-sample-library). Length, MD5 and SHA-1 matched the uploader’s index. The catalog pins SHA-256 separately for every WAV. We skipped the air, breath and shushing sets and a take with a strong discontinuity at its start. The installer uses four parallel transfers where per-file sizes are available.
+- **DrumBrute.** [BREADMACHINE](https://breadmachine.itch.io/samples-drumbrute-impact) identifies the hardware recording and license on the asset page. The publisher uses temporary download links, so the [unaltered 2.54 MB ZIP](archives/drumbrute.zip) is included. The source URL leads to that page. The installer validates the local archive and all 44 extracted files. The two SFZ maps have their own hashes.
+- **Steel pan.** The [first edition](https://github.com/jlearman/jSteelDrum1/blob/8f37bc7472d89ce3f7ca53265794466ab0cbf23e/LICENSE) explicitly specifies CC0. Selection excludes the high extension, four weak or unstable strikes and 33 near-duplicates. We aligned same-pitch pairs by left-channel correlation. We filtered pairs above 0.997 in the left channel, aligned right channel and first 1,000 aligned stereo frames, preserving the sparsest zones first. Some strong strikes reach full scale briefly. The map balances levels and tunes each attack without rewriting the FLACs.
+- **Music box.** [Joseph Sardin](https://bigsoundbank.com/licenses.html) supplies individual CC0 listings and embedded CC0 metadata on 15 original 48 kHz Broadcast WAVs. The mapping starts at MIDI 68, corrects tuning and fills the chromatic gaps between tines.
+- **Dagu.** The [Valeria Dagu release](https://github.com/funtasiaaudio/Valeria-Dagu/releases/tag/v1.0.0) documents the raw patch and its eight [Freesound originals](https://freesound.org/people/sazanami12/packs/45781/). The [reader](fantasia.py) validates zone names and frame counts, interleaves planar stereo and verifies exact 16-bit representation before writing PCM WAVs. The SFZ skips the first 10,920 frames of room tone. Each restored recording matches both channels of its Freesound preview at zero lag, with correlation above 0.9992.
+- **Analog pads.** The [Yamaha](https://github.com/publicsamples/Yamaha-CS30L) and [Elektron](https://github.com/publicsamples/Elektron-Analog-4) releases are split archives. Each catalog record contains the part URL, complete part size, starting byte, selected byte count and SHA-256 of that exact range. The server must honor HTTPS range requests. The [reader](zip_range.py) checks each entry name, length and CRC before the installer verifies its SHA-256. All 110 WAVs matched the creator’s individual CC0 listings and corresponding preview signals at zero lag above 0.9995 correlation. Yamaha’s Freesound listings describe AIFF. Freesound requires a login for original files, so these and the dagu comparisons establish waveform correspondence only. The SHA-256 values apply to the actual release inputs and installed files.
+
+### Recreate Porch Light
+
+Install NumPy, SciPy, SoundFile and FFmpeg for this optional render. Run from the repository root.
+
+```sh
+python3 library.py get jrhodes-gm sardin-music-box spectmorph-voices drumbrute
+python3 tools/porch_light.py Library porch-light.mp3 > inputs.json
+python3 library.py trace previews/porch-light.mp3
+```
+
+The [score](tools/porch_light.py) checks each of its 45 input hashes before rendering. [The preview record](previews.json) binds those files, the score and the released MP3. Encoder and numerical library versions can affect independent renders.
+
 ## What verification means
 
 ```sh

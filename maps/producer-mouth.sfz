@@ -1,0 +1,136 @@
+// Music Library · CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_attack=0.001 ampeg_release=0.005
+<group> key=60 seq_length=8
+<region> seq_position=1 offset=330 sample=VPFX - Ah 1.wav
+<region> seq_position=2 offset=232 sample=VPFX - Ah 2.wav
+<region> seq_position=3 offset=236 sample=VPFX - Ah 3.wav
+<region> seq_position=4 offset=1227 sample=VPFX - Ah 4.wav
+<region> seq_position=5 offset=231 sample=VPFX - Ah 5.wav
+<region> seq_position=6 offset=233 sample=VPFX - Ah 6.wav
+<region> seq_position=7 offset=235 sample=VPFX - Ah 7.wav
+<region> seq_position=8 offset=241 sample=VPFX - Ah 8.wav
+<group> key=69 seq_length=3
+<region> seq_position=1 offset=800 sample=VPFX - Cabasa 1.wav
+<region> seq_position=2 offset=586 sample=VPFX - Cabasa 2.wav
+<region> seq_position=3 offset=373 sample=VPFX - Cabasa 3.wav
+<group> key=37 seq_length=7
+<region> seq_position=1 offset=233 sample=VPFX - Click 1.wav
+<region> seq_position=2 offset=232 sample=VPFX - Click 2.wav
+<region> seq_position=3 offset=233 sample=VPFX - Click 3.wav
+<region> seq_position=4 offset=908 sample=VPFX - Click 4.wav
+<region> seq_position=5 offset=1657 sample=VPFX - Click 5.wav
+<region> seq_position=6 offset=2783 sample=VPFX - Click 8.wav
+<region> seq_position=7 offset=1632 sample=VPFX - Click 9.wav
+<group> key=49 seq_length=2
+<region> seq_position=1 offset=257 sample=VPFX - Crash 1.wav
+<region> seq_position=2 offset=240 sample=VPFX - Crash 2.wav
+<group> key=78 seq_length=5
+<region> seq_position=1 offset=542 sample=VPFX - Cuica 1.wav
+<region> seq_position=2 offset=231 sample=VPFX - Cuica 2.wav
+<region> seq_position=3 offset=231 sample=VPFX - Cuica 3.wav
+<region> seq_position=4 offset=235 sample=VPFX - Cuica 4.wav
+<region> seq_position=5 offset=235 sample=VPFX - Cuica 5.wav
+<group> key=64 seq_length=5
+<region> seq_position=1 offset=489 sample=VPFX - Ha 1.wav
+<region> seq_position=2 offset=743 sample=VPFX - Ha 12.wav
+<region> seq_position=3 offset=633 sample=VPFX - Ha 2.wav
+<region> seq_position=4 offset=543 sample=VPFX - Ha 3.wav
+<region> seq_position=5 offset=722 sample=VPFX - Ha 6.wav
+<group> key=42 seq_length=14
+<region> seq_position=1 offset=1089 sample=VPFX - High Hat 1.wav
+<region> seq_position=2 offset=1312 sample=VPFX - High Hat 10.wav
+<region> seq_position=3 offset=231 sample=VPFX - High Hat 11.wav
+<region> seq_position=4 offset=809 sample=VPFX - High Hat 13.wav
+<region> seq_position=5 offset=231 sample=VPFX - High Hat 15.wav
+<region> seq_position=6 offset=1133 sample=VPFX - High Hat 16.wav
+<region> seq_position=7 offset=236 sample=VPFX - High Hat 2.wav
+<region> seq_position=8 offset=233 sample=VPFX - High Hat 20.wav
+<region> seq_position=9 offset=260 sample=VPFX - High Hat 24.wav
+<region> seq_position=10 offset=234 sample=VPFX - High Hat 3.wav
+<region> seq_position=11 offset=233 sample=VPFX - High Hat 5.wav
+<region> seq_position=12 offset=232 sample=VPFX - High Hat 7.wav
+<region> seq_position=13 offset=234 sample=VPFX - High Hat 8.wav
+<region> seq_position=14 offset=453 sample=VPFX - High Hat 9.wav
+<group> key=40 seq_length=6
+<region> seq_position=1 offset=236 sample=VPFX - Hit 1.wav
+<region> seq_position=2 offset=233 sample=VPFX - Hit 3.wav
+<region> seq_position=3 offset=233 sample=VPFX - Hit 4.wav
+<region> seq_position=4 offset=230 sample=VPFX - Hit 5.wav
+<region> seq_position=5 offset=231 sample=VPFX - Hit 6.wav
+<region> seq_position=6 offset=231 sample=VPFX - Hit 7.wav
+<group> key=62 seq_length=9
+<region> seq_position=1 offset=0 sample=VPFX - Huh 1.wav
+<region> seq_position=2 offset=619 sample=VPFX - Huh 12.wav
+<region> seq_position=3 offset=406 sample=VPFX - Huh 13.wav
+<region> seq_position=4 offset=0 sample=VPFX - Huh 2.wav
+<region> seq_position=5 offset=0 sample=VPFX - Huh 4.wav
+<region> seq_position=6 offset=823 sample=VPFX - Huh 5.wav
+<region> seq_position=7 offset=619 sample=VPFX - Huh 6.wav
+<region> seq_position=8 offset=595 sample=VPFX - Huh 7.wav
+<region> seq_position=9 offset=635 sample=VPFX - Huh 8.wav
+<group> key=36 seq_length=10
+<region> seq_position=1 offset=233 sample=VPFX - Kick 11.wav
+<region> seq_position=2 offset=233 sample=VPFX - Kick 12.wav
+<region> seq_position=3 offset=265 sample=VPFX - Kick 13.wav
+<region> seq_position=4 offset=293 sample=VPFX - Kick 14.wav
+<region> seq_position=5 offset=246 sample=VPFX - Kick 15.wav
+<region> seq_position=6 offset=563 sample=VPFX - Kick 2.wav
+<region> seq_position=7 offset=1068 sample=VPFX - Kick 21.wav
+<region> seq_position=8 offset=233 sample=VPFX - Kick 26.wav
+<region> seq_position=9 offset=234 sample=VPFX - Kick 5.wav
+<region> seq_position=10 offset=234 sample=VPFX - Kick 9.wav
+<group> key=39 seq_length=7
+<region> seq_position=1 offset=0 sample=VPFX - Pop 1.wav
+<region> seq_position=2 offset=233 sample=VPFX - Pop 2.wav
+<region> seq_position=3 offset=232 sample=VPFX - Pop 3.wav
+<region> seq_position=4 offset=242 sample=VPFX - Pop 4.wav
+<region> seq_position=5 offset=416 sample=VPFX - Pop 6.wav
+<region> seq_position=6 offset=234 sample=VPFX - Pop 7.wav
+<region> seq_position=7 offset=233 sample=VPFX - Pop 8.wav
+<group> key=70 seq_length=18
+<region> seq_position=1 offset=233 sample=VPFX - Shaker 1.wav
+<region> seq_position=2 offset=235 sample=VPFX - Shaker 10.wav
+<region> seq_position=3 offset=491 sample=VPFX - Shaker 11.wav
+<region> seq_position=4 offset=230 sample=VPFX - Shaker 12.wav
+<region> seq_position=5 offset=230 sample=VPFX - Shaker 13.wav
+<region> seq_position=6 offset=3200 sample=VPFX - Shaker 14.wav
+<region> seq_position=7 offset=231 sample=VPFX - Shaker 2.wav
+<region> seq_position=8 offset=388 sample=VPFX - Shaker 20.wav
+<region> seq_position=9 offset=230 sample=VPFX - Shaker 21.wav
+<region> seq_position=10 offset=1265 sample=VPFX - Shaker 22.wav
+<region> seq_position=11 offset=463 sample=VPFX - Shaker 23.wav
+<region> seq_position=12 offset=231 sample=VPFX - Shaker 24.wav
+<region> seq_position=13 offset=235 sample=VPFX - Shaker 26.wav
+<region> seq_position=14 offset=232 sample=VPFX - Shaker 3.wav
+<region> seq_position=15 offset=233 sample=VPFX - Shaker 4.wav
+<region> seq_position=16 offset=232 sample=VPFX - Shaker 5.wav
+<region> seq_position=17 offset=466 sample=VPFX - Shaker 6.wav
+<region> seq_position=18 offset=865 sample=VPFX - Shaker 9.wav
+<group> key=38 seq_length=14
+<region> seq_position=1 offset=234 sample=VPFX - Snare 1.wav
+<region> seq_position=2 offset=231 sample=VPFX - Snare 10.wav
+<region> seq_position=3 offset=1074 sample=VPFX - Snare 11.wav
+<region> seq_position=4 offset=233 sample=VPFX - Snare 12.wav
+<region> seq_position=5 offset=233 sample=VPFX - Snare 13.wav
+<region> seq_position=6 offset=2330 sample=VPFX - Snare 14.wav
+<region> seq_position=7 offset=1385 sample=VPFX - Snare 15.wav
+<region> seq_position=8 offset=3700 sample=VPFX - Snare 16.wav
+<region> seq_position=9 offset=233 sample=VPFX - Snare 2.wav
+<region> seq_position=10 offset=233 sample=VPFX - Snare 3.wav
+<region> seq_position=11 offset=232 sample=VPFX - Snare 4.wav
+<region> seq_position=12 offset=237 sample=VPFX - Snare 5.wav
+<region> seq_position=13 offset=245 sample=VPFX - Snare 6.wav
+<region> seq_position=14 offset=1937 sample=VPFX - Snare 7.wav
+<group> key=45 seq_length=8
+<region> seq_position=1 offset=235 sample=VPFX - Tom 1.wav
+<region> seq_position=2 offset=234 sample=VPFX - Tom 2.wav
+<region> seq_position=3 offset=236 sample=VPFX - Tom 3.wav
+<region> seq_position=4 offset=237 sample=VPFX - Tom 4.wav
+<region> seq_position=5 offset=234 sample=VPFX - Tom 5.wav
+<region> seq_position=6 offset=234 sample=VPFX - Tom 6.wav
+<region> seq_position=7 offset=234 sample=VPFX - Tom 7.wav
+<region> seq_position=8 offset=235 sample=VPFX - Tom 8.wav
+<group> key=65 seq_length=3
+<region> seq_position=1 offset=472 sample=VPFX - Uh 1.wav
+<region> seq_position=2 offset=270 sample=VPFX - Uh 2.wav
+<region> seq_position=3 offset=236 sample=VPFX - Uh 3.wav

@@ -1,0 +1,62 @@
+// Music Library · CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_attack=0.001 ampeg_release=0.005
+<region> key=36 offset=0 sample=SDV - Amor.wav
+<region> key=37 offset=0 sample=SDV - Ay 1.wav
+<region> key=38 offset=0 sample=SDV - Ay 2.wav
+<region> key=39 offset=0 sample=SDV - Ay 3.wav
+<region> key=40 offset=2188 sample=SDV - Ay 4.wav
+<region> key=41 offset=0 sample=SDV - Ay Mami.wav
+<region> key=42 offset=0 sample=SDV - Ay Papi.wav
+<region> key=43 offset=0 sample=SDV - Azucar.wav
+<region> key=44 offset=1509 sample=SDV - Baila Conmigo.wav
+<region> key=45 offset=0 sample=SDV - Baila.wav
+<region> key=46 offset=0 sample=SDV - Bonita.wav
+<region> key=47 offset=0 sample=SDV - Caliente.wav
+<region> key=48 offset=0 sample=SDV - Canta 1.wav
+<region> key=49 offset=0 sample=SDV - Canta 2.wav
+<region> key=50 offset=0 sample=SDV - Canta 3.wav
+<region> key=51 offset=0 sample=SDV - Carino.wav
+<region> key=52 offset=1503 sample=SDV - Como Angel.wav
+<region> key=53 offset=2079 sample=SDV - Diamantes.wav
+<region> key=54 offset=0 sample=SDV - Dime 1.wav
+<region> key=55 offset=2281 sample=SDV - Dime 2.wav
+<region> key=56 offset=0 sample=SDV - Dime Porque.wav
+<region> key=57 offset=0 sample=SDV - En Fuego.wav
+<region> key=58 offset=0 sample=SDV - En Mi Corazon.wav
+<region> key=59 offset=0 sample=SDV - Eres Mi Todo.wav
+<region> key=60 offset=0 sample=SDV - Eres Tu.wav
+<region> key=61 offset=0 sample=SDV - Esta Noche.wav
+<region> key=62 offset=0 sample=SDV - Estrellas en el Cielo.wav
+<region> key=63 offset=807 sample=SDV - Estrellas.wav
+<region> key=64 offset=4 sample=SDV - Fantasia.wav
+<region> key=65 offset=0 sample=SDV - Fuego.wav
+<region> key=66 offset=0 sample=SDV - Hola 1.wav
+<region> key=67 offset=0 sample=SDV - Hola 2.wav
+<region> key=68 offset=0 sample=SDV - Inspiracion.wav
+<region> key=69 offset=0 sample=SDV - La Lluvia.wav
+<region> key=70 offset=0 sample=SDV - Mamacita.wav
+<region> key=71 offset=0 sample=SDV - Me Encanta.wav
+<region> key=72 offset=0 sample=SDV - Mi Alma.wav
+<region> key=73 offset=0 sample=SDV - Mi Amor.wav
+<region> key=74 offset=0 sample=SDV - Mi Corazon.wav
+<region> key=75 offset=0 sample=SDV - Milagro.wav
+<region> key=76 offset=0 sample=SDV - Mira 1.wav
+<region> key=77 offset=0 sample=SDV - Mira 2.wav
+<region> key=78 offset=0 sample=SDV - Oye 1.wav
+<region> key=79 offset=0 sample=SDV - Oye 2.wav
+<region> key=80 offset=0 sample=SDV - Pienso en Ti.wav
+<region> key=81 offset=0 sample=SDV - Que Linda.wav
+<region> key=82 offset=0 sample=SDV - Que Rico 1.wav
+<region> key=83 offset=0 sample=SDV - Que Rico 2.wav
+<region> key=84 offset=0 sample=SDV - Sangre.wav
+<region> key=85 offset=0 sample=SDV - Serenidad.wav
+<region> key=86 offset=0 sample=SDV - Siempre.wav
+<region> key=87 offset=0 sample=SDV - Soy Yo.wav
+<region> key=88 offset=0 sample=SDV - Te Adoro.wav
+<region> key=89 offset=0 sample=SDV - Te Amo.wav
+<region> key=90 offset=0 sample=SDV - Te Quiero.wav
+<region> key=91 offset=0 sample=SDV - Tesoro.wav
+<region> key=92 offset=0 sample=SDV - Tu Alma.wav
+<region> key=93 offset=4847 sample=SDV - Tus Ojos.wav
+<region> key=94 offset=0 sample=SDV - Vamos.wav
+<region> key=95 offset=0 sample=SDV - Viva 1.wav

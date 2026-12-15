@@ -416,7 +416,7 @@
           />
         </div>
         <div class="line">
-          <small id="clock"></small><button id="mix">Play Afterglow</button>
+          <small id="clock"></small><button id="mix">Play Porch Light</button>
         </div>
       </div>
     </section>
@@ -461,7 +461,7 @@
         .replaceAll('"', '&quot;')
     const num = (n) => n.toLocaleString('en-US')
     const size = (p) =>
-      p.format === 'bundled'
+      p.format === 'bundled' || p.includedArchive
         ? 'Included'
         : p.bytes >= 1e9
           ? (p.bytes / 1e9).toFixed(2) + ' GB'
@@ -514,10 +514,10 @@
         $('name').textContent = clips[id].title || p?.title || 'Afterglow'
         $('kicker').textContent = p ? p.family.join(' / ') : 'Original session'
         $('artist').textContent =
-          p?.creator || 'Four original instruments · 94 BPM'
+          p?.creator || (id === 'porch-light' ? 'Rhodes, music box, voices & DrumBrute · 6/8' : 'Four original instruments · 94 BPM')
         $('info').textContent = p ? 'Pack details' : 'Track notes'
         $('mix').hidden = !p
-        const options = auditions(packFor(id))
+        const options = p ? auditions(packFor(id)) : ['porch-light', 'afterglow']
         $('takes').hidden = options.length < 2
         $('takes').innerHTML = options
           .map(
@@ -589,14 +589,14 @@
      : ''
  }
  <div id="install"><code id="cmd">${local ? 'instruments/' + id + '/' + id + '.sfz' : 'python3 library.py get ' + id}</code><button id="copy">Copy</button></div>
- <p class="detail">${local ? 'Open the included SFZ in a sampler.' : 'Run this command from the repository folder.'}${p.format === '7z' ? ' Requires py7zr.' : ''}</p>
+ <p class="detail">${local ? 'Open the included SFZ in a sampler.' : p.includedArchive ? 'Unpack the included archive offline from the repository folder.' : 'Run this command from the repository folder.'}${p.format === '7z' ? ' Requires py7zr.' : ''}</p>
  <div class="item-actions"><a class="pill" href="${clean(asset(p.evidence))}" target="_blank" rel="noopener">License evidence</a><a class="pill" href="${asset('origins/' + id + '.json')}" download="${id}.json">File hashes</a>${local ? '' : '<a class="pill" href="' + clean(p.homepage) + '" target="_blank" rel="noopener">Publisher</a>'}</div>
  <details><summary>Source record</summary><p>Reviewed ${p.reviewed}. ${clean(p.rightsNote || p.recipe || 'Original archive paths preserved.')}</p><div class="file">${clean(p.generator || p.url || Object.values(p.downloads).join(' • '))}</div><code>SHA-256 · ${p.generatorSha256 || p.sha256 || 'inventory ' + p.inventorySha256}</code></details>${receipt}`
-        : '<h2>Afterglow</h2><p>' +
+        : '<h2>' + clean(c.title) + '</h2><p>' +
           clean(c.process) +
           '</p><div class="item-actions">' +
           packs
-            .filter((p) => p.format === 'bundled')
+            .filter((p) => c.inputs.some((input) => input.pack === p.id))
             .map(
               (p) =>
                 '<button class="pill" data-go="' +
@@ -636,7 +636,7 @@
       const matches = packs.filter(
         (p) =>
           (family === 'All' ||
-            (family === 'New' && p.edition === '02') ||
+            (family === 'New' && p.edition === '03') ||
             p.family.includes(family)) &&
           q.every((t) =>
             [p.id, p.title, p.creator, ...p.instruments, ...p.family, p.notes]
@@ -701,7 +701,7 @@
       $('close').onclick = () => $('drawer').close()
       $('search').oninput = render
       $('toggle').onclick = () => toggle(active)
-      $('mix').onclick = () => select('afterglow')
+      $('mix').onclick = () => select('porch-light')
       audio.onplay = audio.onpause = sync
       audio.ontimeupdate = () => {
         seek.value =
@@ -714,8 +714,8 @@
         draw()
       }
       window.onresize = draw
-      select('vcsl', false)
-      packs.sort((a, b) => Number(!!b.edition) - Number(!!a.edition))
+      select('porch-light', false)
+      packs.sort((a, b) => Number(b.edition || 1) - Number(a.edition || 1))
       render()
     }
     init().catch(() => {

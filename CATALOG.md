@@ -88,7 +88,9 @@ Select a title for its MP3 or a source for license evidence. Run `python3 librar
 | [Old Piano FB](previews/freepats-old-piano.mp3) | `freepats-old-piano` | 78 | 35.7 MB | [Piotr Barcz & FreePats](https://freepats.zenvoid.org/Piano/honky-tonk-piano.html#PianoFB) |
 | [Osiris Piano](previews/osiris-piano.mp3) | `osiris-piano` | 1,242 | 458.7 MB | [Karoryfer Samples and Versilian Studios](https://shop.karoryfer.com/pages/free-samples) |
 | [Percussive organ emulation](previews/freepats-percussive-organ.mp3) | `freepats-percussive-organ` | 32 | 12.4 MB | [Strix SoundFont Team & FreePats](https://freepats.zenvoid.org/Organ/electric-organ.html#PercussiveOrganEmulation) |
+| [Rhodes Mark I · Stage 73](previews/jrhodes-gm.mp3) | `jrhodes-gm` | 15 | 183.7 MB | [Jeff Learman](https://github.com/sfzinstruments/Discord-SFZ-GM-Bank/blob/7a9c478fe331f94f246d33332f0adedb25bbbe27/Discord%20GM/Melodic/005-Electric%20Piano%201.sfz) |
 | [Rock organ emulation](previews/freepats-rock-organ.mp3) | `freepats-rock-organ` | 32 | 12.6 MB | [Strix SoundFont Team & FreePats](https://freepats.zenvoid.org/Organ/electric-organ.html#RockOrganEmulation) |
+| [Sardin Music Box](previews/sardin-music-box.mp3) | `sardin-music-box` | 15 | 4.8 MB | [Joseph Sardin](https://bigsoundbank.com/licenses.html) |
 | [Scarypiano](previews/scarypiano.mp3) | `scarypiano` | 430 | 359.1 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
 | [Upright Piano KW](previews/freepats-upright-kw.mp3) | `freepats-upright-kw` | 66 | 33.3 MB | [Gonzalo & Roberto (FreePats)](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW) |
 | [Versilian Community Sample Library · Selected instruments](previews/vcsl.mp3) | `vcsl` | 1,845 | 4,053.0 MB | [Versilian Studios and VCSL contributors](https://github.com/sgossner/VCSL/blob/dfcf4a4918771eee884b96ad4493de82ef84daf6/README.md) |
@@ -101,8 +103,10 @@ Select a title for its MP3 or a source for license evidence. Run `python3 librar
 | [Big Rusty Drums](previews/big-rusty-drums.mp3) | `big-rusty-drums` | 4,466 | 619.6 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
 | [Black Lodge Metal](previews/black-lodge-metal.mp3) | `black-lodge-metal` | 27 | 2.8 MB | [Black Lodge Games, LLC](https://opengameart.org/content/27-metal-audio-samples-sfx) |
 | [Body Percussion](previews/body-percussion.mp3) | `body-percussion` | 202 | 39.1 MB | [D. Smolken](https://github.com/sfzinstruments/body_percussion/blob/4ac9d8966679c648b62fa10a188179e186b97f24/LICENSE) |
+| [Chinese Dagu](previews/dagu.mp3) | `dagu` | 8 | 71.9 MB | [sazanami12](https://github.com/funtasiaaudio/Valeria-Dagu/releases/tag/v1.0.0) |
 | [Clipabay Drum Kit](previews/clipabay-kit.mp3) | `clipabay-kit` | 67 | 16.0 MB | [Clipabay (Black Ribbon Studios)](https://clipabay.com/free-drum-kit) |
 | [Daybreak](previews/daybreak.mp3) | `daybreak` | 198 | Included | [Music Library Originals](LICENSE) |
+| [DrumBrute Impact](previews/drumbrute.mp3) | `drumbrute` | 44 | Included | [BREADMACHINE](https://breadmachine.itch.io/samples-drumbrute-impact) |
 | [Frankensnare](previews/frankensnare.mp3) | `frankensnare` | 3,580 | 365.6 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
 | [Glasses of water](previews/freepats-water-glasses.mp3) | `freepats-water-glasses` | 152 | 11.0 MB | [FreePats](https://freepats.zenvoid.org/ChromaticPercussion/glass.html#Glass1) |
 | [Gogodze Phu Vol I](previews/gogodze-phu-vol-i.mp3) | `gogodze-phu-vol-i` | 544 | 31.2 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
@@ -111,12 +115,15 @@ Select a title for its MP3 or a source for license evidence. Run `python3 librar
 | [Jaw Harp](previews/freepats-jaw-harp.mp3) | `freepats-jaw-harp` | 48 | 1.9 MB | [Michail Chayka, Eugene Vlaskin & FreePats](https://freepats.zenvoid.org/Ethnic/jaw-harp.html#JawHarp1) |
 | [Kalimba](previews/freepats-kalimba.mp3) | `freepats-kalimba` | 45 | 10.8 MB | [Xavimart, Gonzalo & Roberto (FreePats)](https://freepats.zenvoid.org/Ethnic/kalimba.html#Kalimba1) |
 | [Mustel Celesta](previews/mustel.mp3) | `mustel` | 52 | 66.3 MB | [Neil Bickford, Patrick Gardner, Grant Huang and Samuel Neubuerger](https://gitlab.com/echoparallax/a-sampled-celesta/-/blob/934c7fd6ab414668dcb7acf391745337bc6c426a/README.md) |
+| [Producer Space · Mouth Percussion](previews/producer-mouth.mp3) | `producer-mouth` | 119 | 9.7 MB | [Producer Space / Creative Nevada Limited](https://producerspace.com/license) |
+| [Sardin Music Box](previews/sardin-music-box.mp3) | `sardin-music-box` | 15 | 4.8 MB | [Joseph Sardin](https://bigsoundbank.com/licenses.html) |
 | [Stargate Originals](previews/stargate-originals.mp3) | `stargate-originals` | 84 | 197.5 MB | [Fugue State Audio (Kevin B.), microlag and the Stargate DAW team](https://github.com/stargatedaw/stargate-sample-pack/blob/dbfd6ec52d4ed53b60bdbea5fc6adf295127c027/LICENSE) |
 | [Swirly Drums](previews/swirly-drums.mp3) | `swirly-drums` | 4,796 | 868.6 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
 | [Synthesizer Percussion](previews/freepats-synth-percussion.mp3) | `freepats-synth-percussion` | 21 | 1.9 MB | [FreePats](https://freepats.zenvoid.org/Percussion/electric-percussion.html) |
 | [The Hat With The Phat](previews/the-hat-with-the-phat.mp3) | `the-hat-with-the-phat` | 712 | 666.1 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
 | [The Libre Sample Pack · One-Shots](previews/libre-sample-pack.mp3) | `libre-sample-pack` | 224 | 378.9 MB | [TeaBoi, Lifeline, Klassic, DJ_PIXEL, unikub and Pixus](https://github.com/TheSmallTeaBoi/the-libre-sample-pack/blob/23c02341707128162fc875e622f41b6af921fed3/README.md) |
 | [Timpani](previews/freepats-timpani.mp3) | `freepats-timpani` | 21 | 15.7 MB | [FreePats and Versilian Studios](https://freepats.zenvoid.org/Percussion/orchestral-percussion.html) |
+| [Trinidad · Tenor Steel Pan](previews/jsteel.mp3) | `jsteel` | 378 | 56.7 MB | [Jeff Learman](https://github.com/jlearman/jSteelDrum1/blob/8f37bc7472d89ce3f7ca53265794466ab0cbf23e/LICENSE) |
 | [Tubular Bells](previews/freepats-tubular-bells.mp3) | `freepats-tubular-bells` | 19 | 14.0 MB | [Versilian Studios & FreePats](https://freepats.zenvoid.org/ChromaticPercussion/tubular-bells.html#TB1) |
 | [Unruly Drums](previews/unruly-drums.mp3) | `unruly-drums` | 5,865 | 676.3 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
 | [Versilian Community Sample Library · Selected instruments](previews/vcsl.mp3) | `vcsl` | 1,845 | 4,053.0 MB | [Versilian Studios and VCSL contributors](https://github.com/sgossner/VCSL/blob/dfcf4a4918771eee884b96ad4493de82ef84daf6/README.md) |
@@ -152,6 +159,7 @@ Select a title for its MP3 or a source for license evidence. Run `python3 librar
 | --- | --- | ---: | ---: | --- |
 | [Caveman Cosmonaut](previews/caveman-cosmonaut.mp3) | `caveman-cosmonaut` | 370 | 97.5 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
 | [Cowsynth](previews/cowsynth.mp3) | `cowsynth` | 40 | 14.1 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
+| [Elektron Analog Four · Grit Pad](previews/a4-grit.mp3) | `a4-grit` | 31 | 114.7 MB | [Richard Taylor (Modular Samples)](https://freesound.org/people/modularsamples/packs/17269/) |
 | [FM Synthesized Piano #1](previews/freepats-fm-piano-1.mp3) | `freepats-fm-piano-1` | 36 | 24.9 MB | [FreePats](https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html#FM_Piano1) |
 | [FM Synthesized Piano #2](previews/freepats-fm-piano-2.mp3) | `freepats-fm-piano-2` | 12 | 9.1 MB | [FreePats](https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html#FM_Piano2) |
 | [Lately Bass](previews/freepats-lately-bass.mp3) | `freepats-lately-bass` | 11 | 1.2 MB | [Yingchun Soul & FreePats](https://freepats.zenvoid.org/Synthesizer/synth-bass.html#LatelyBass) |
@@ -177,6 +185,8 @@ Select a title for its MP3 or a source for license evidence. Run `python3 librar
 | [Synth Strings #1](previews/freepats-synth-strings-1.mp3) | `freepats-synth-strings-1` | 12 | 3.7 MB | [FreePats](https://freepats.zenvoid.org/Synthesizer/synth-strings.html#SynthStrings1) |
 | [Synth Strings #2](previews/freepats-synth-strings-2.mp3) | `freepats-synth-strings-2` | 18 | 5.7 MB | [FreePats](https://freepats.zenvoid.org/Synthesizer/synth-strings.html#SynthStrings2) |
 | [Weresax](previews/weresax.mp3) | `weresax` | 256 | 197.6 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
+| [Yamaha CS-30L · Big Strings](previews/cs30-strings.mp3) | `cs30-strings` | 35 | 47.2 MB | [Richard Taylor (Modular Samples)](https://freesound.org/people/modularsamples/packs/17623/) |
+| [Yamaha CS-30L · Ominous Pad](previews/cs30-ominous.mp3) | `cs30-ominous` | 44 | 63.1 MB | [Richard Taylor (Modular Samples)](https://freesound.org/people/modularsamples/packs/17652/) |
 
 ## Vocals
 
@@ -184,7 +194,11 @@ Select a title for its MP3 or a source for license evidence. Run `python3 librar
 | --- | --- | ---: | ---: | --- |
 | [272 Merry Orks](previews/272-merry-orks.mp3) | `272-merry-orks` | 272 | 40.4 MB | [Karoryfer Samples](https://shop.karoryfer.com/pages/free-samples) |
 | [Hadzi-Fia · A vowel](previews/legato-vocal.mp3) | `legato-vocal` | 511 | 163.8 MB | [Karoryfer Samples](https://github.com/sfzinstruments/legato_vocal_tutorial/blob/fac6461ee4c7f498b23246eced644616fa58d2ec/LICENSE) |
+| [Producer Space · Mouth Percussion](previews/producer-mouth.mp3) | `producer-mouth` | 119 | 9.7 MB | [Producer Space / Creative Nevada Limited](https://producerspace.com/license) |
+| [Producer Space · Spanish Dance Vocals](previews/producer-spanish.mp3) | `producer-spanish` | 60 | 15.3 MB | [Producer Space / Creative Nevada Limited](https://producerspace.com/license) |
 | [Producer Space · Vocal cuts](previews/producer-voices.mp3) | `producer-voices` | 755 | 476.4 MB | [Producer Space / Creative Nevada Limited](https://producerspace.com/license) |
+| [SpectMorph · Three Voices](previews/spectmorph-voices.mp3) | `spectmorph-voices` | 179 | 97.9 MB | [SpectMorph project · Claudia, Mirko and Sven](https://github.com/swesterfeld/spectmorph-instruments/blob/08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/README.md) |
+| [Voice Oohs · Three Takes](previews/voice-oohs.mp3) | `voice-oohs` | 12 | 7.2 MB | [Simone Piervergili](https://github.com/NeoSoundFonts/SimonePiervergili-VoiceOohs/blob/19f6734cd4b10a767d3cd463d9517eb797dcabff/LICENSE) |
 | [XSXB · Voice and Guzheng](previews/xsxb.mp3) | `xsxb` | 126 | 70.8 MB | [sparklecatta-lang and Pufermufin](https://github.com/sparklecatta-lang/XSXB-Band-Samples/blob/4ce222ecff5f6f1e38470b1e8b22eb31b1a3a040/LICENSE) |
 
 ## Woodwinds

@@ -10,11 +10,26 @@ Start with a quiet upright, a brushed snare and a cello. Or build a choir out of
 
 | Packs | Sample files | Distinct file hashes | SFZ files | License |
 | ---: | ---: | ---: | ---: | :--- |
-| 113 | 53,578 | 53,498 | 2,795 | [CC0 1.0](LICENSE) |
+| 125 | 54,518 | 54,438 | 2,819 | [CC0 1.0](LICENSE) |
 
-## Second collection · 4,293 new sounds
+## Third collection · 940 new sounds
 
-Play the same phrase on a [Steinway B](previews/vcsl.mp3) and a [Kawai grand](previews/vcsl-kawai.mp3), then hear a [Mustel celesta](previews/mustel.mp3), [sung legato](previews/legato-vocal.mp3) or a [Roland SH-2](previews/sh2.mp3). Select **New** in the listening room for the 19 additions. Select a pack title to see its extra auditions and source notes.
+[**Play Porch Light**](previews/porch-light.mp3) · [Read the score](tools/porch_light.py) · [Trace its 45 source files](previews.json)
+
+The Rhodes starts alone. Listen for a mechanical music box answering it, then the DrumBrute and three singers. Open the listening room and select **New** for all 12 additions. Click **Track notes** on either piece to see exactly which files you heard.
+
+| Instrument | Pack IDs | What to try |
+| --- | --- | --- |
+| [Sung vowels](previews/spectmorph-voices.mp3) | `spectmorph-voices voice-oohs` | Choose a solo register or combine soprano, tenor and bass. The [separate Oohs patch](previews/voice-oohs.mp3) rotates three performances per pitch. |
+| [Rhodes Mark I](previews/jrhodes-gm.mp3) | `jrhodes-gm` | A 1977 Stage 73 sampled directly from the harp. One dynamic, with sustain loops. |
+| [Trinidad steel pan](previews/jsteel.mp3) | `jsteel sardin-music-box` | Play a roll on C4, then try the same motif two octaves up on the [music box](previews/sardin-music-box.mp3). |
+| [Analog drums](previews/drumbrute.mp3) | `drumbrute dagu` | Compare the rotating Arturia pads with the [Chinese dagu](previews/dagu.mp3) center and rim strikes. |
+| [Vocal percussion](previews/producer-mouth.mp3) | `producer-mouth producer-spanish` | Play the mouth kit with kick on 36 and snare on 38. Add [Spanish calls](previews/producer-spanish.mp3) from a second channel. |
+| [Analog pads](previews/a4-grit.mp3) | `a4-grit cs30-strings cs30-ominous` | Hold a chord on the Analog Four. Compare the [Yamaha strings](previews/cs30-strings.mp3) and [darker pad](previews/cs30-ominous.mp3). |
+
+## Second collection · 4,293 sounds
+
+Play the same phrase on a [Steinway B](previews/vcsl.mp3) and a [Kawai grand](previews/vcsl-kawai.mp3), then hear a [Mustel celesta](previews/mustel.mp3), [sung legato](previews/legato-vocal.mp3) or a [Roland SH-2](previews/sh2.mp3). Select a pack title to see its extra auditions and source notes.
 
 [What's covered and what's still missing](GAPS.md) · [How we checked each source](PROVENANCE.md)
 
@@ -26,7 +41,7 @@ Play the same phrase on a [Steinway B](previews/vcsl.mp3) and a [Kawai grand](pr
 python3 library.py browse
 ```
 
-The listening room opens in your browser. Play a preview, filter by family, then click a title to see the source, download size and install command. All 126 previews play offline. No account, API key, analytics or audio plug-in required to listen.
+The listening room opens in your browser. Play a preview, filter by family, then click a title to see the source, download size and install command. All 139 previews play offline. No account, API key, analytics or audio plug-in required to listen.
 
 ## Play something now
 
@@ -43,7 +58,7 @@ The four instruments below ship in the repository. Open an SFZ in a sampler such
 
 ## Expand the studio
 
-The other 109 packs use verified external downloads. Pick a few or install the [entire catalog](CATALOG.md). The full download is 22.87 GB before extraction. Leave extra room for the installed files and one temporary archive.
+Another 120 packs use verified external downloads. The [DrumBrute archive](archives/drumbrute.zip) ships in this repository and installs offline with `python3 library.py get drumbrute`. Pick a few or install the [entire catalog](CATALOG.md). The full download is 23.54 GB before extraction. Leave extra room for the installed files and one temporary archive.
 
 ```sh
 python3 library.py list cello
@@ -51,7 +66,7 @@ python3 library.py get bigcat-cello meta-piano
 python3 library.py verify
 ```
 
-ZIP, tar, direct-file and Mustel SoundFont packs work with the Python standard library. For the 42 packs in 7z archives, install the reader in a virtual environment.
+ZIP, split ZIP segments, tar, direct-file and Mustel SoundFont packs work with the Python standard library. For the 42 packs in 7z archives, install the reader in a virtual environment.
 
 ```sh
 python3 -m venv .venv
@@ -115,7 +130,7 @@ The receipt records file hashes, every matching source, license evidence, the ca
 | [Meta Creative Audio](https://github.com/facebookincubator/Meta-open-sound) | 3 | 1,075 |
 | [Music Library Originals](instruments) | 4 | 272 |
 
-The table covers the first collection. See [the second collection](GAPS.md) for the next 19 sources, including Neil Bickford, Versilian, Karoryfer, Producer Space, Richard Taylor and independent field recordists. The [complete list](CATALOG.md) links every pack to its licensing evidence.
+The table covers the first collection. See [the search log](GAPS.md) for the next 31 packs, including Neil Bickford, Versilian, Karoryfer, Producer Space, Richard Taylor and independent field recordists. The [complete list](CATALOG.md) links every pack to its licensing evidence.
 
 The recordings, editing and mapping behind these instruments took real work. Credit is welcome. The [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/) allows commercial use, modification and redistribution without a required credit line, to the extent the rights holder can waive those rights. Other rights such as trademarks and publicity can still apply.
 

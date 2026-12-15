@@ -1,0 +1,16 @@
+// Music Library, CC0 1.0. Simone Piervergili, Voice Oohs, three takes
+// Tuned at A4 = 440 Hz. FLAC and WAV samples are unchanged.
+<global> ampeg_attack=0.065 ampeg_release=0.28 amp_veltrack=73 loop_mode=loop_continuous
+<group> pan=0
+<region> lokey=47 hikey=51 pitch_keycenter=47 tune=-29 volume=-9.82 offset=0 loop_start=55151 loop_end=68527 seq_length=3 seq_position=1 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs b2 rr1.wav
+<region> lokey=47 hikey=51 pitch_keycenter=47 tune=-18 volume=-5.10 offset=0 loop_start=44953 loop_end=104586 seq_length=3 seq_position=2 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs b2 rr2.wav
+<region> lokey=47 hikey=51 pitch_keycenter=47 tune=-24 volume=-11.48 offset=0 loop_start=68490 loop_end=90724 seq_length=3 seq_position=3 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs b2 rr3.wav
+<region> lokey=52 hikey=58 pitch_keycenter=55 tune=-19 volume=-10.98 offset=0 loop_start=68663 loop_end=119058 seq_length=3 seq_position=1 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs g3 rr1.wav
+<region> lokey=52 hikey=58 pitch_keycenter=55 tune=6 volume=-9.64 offset=0 loop_start=97206 loop_end=130876 seq_length=3 seq_position=2 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs g3 rr2.wav
+<region> lokey=52 hikey=58 pitch_keycenter=55 tune=-16 volume=-11.35 offset=0 loop_start=36799 loop_end=123184 seq_length=3 seq_position=3 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs g3 rr3.wav
+<region> lokey=59 hikey=65 pitch_keycenter=62 tune=-8 volume=-9.46 offset=0 loop_start=81091 loop_end=109078 seq_length=3 seq_position=1 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs d4 rr1.wav
+<region> lokey=59 hikey=65 pitch_keycenter=62 tune=-3 volume=-8.60 offset=0 loop_start=80780 loop_end=130863 seq_length=3 seq_position=2 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs d4 rr2.wav
+<region> lokey=59 hikey=65 pitch_keycenter=62 tune=-4 volume=-9.88 offset=0 loop_start=88186 loop_end=115421 seq_length=3 seq_position=3 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs d4 rr3.wav
+<region> lokey=66 hikey=69 pitch_keycenter=69 tune=3 volume=1.79 offset=0 loop_start=59418 loop_end=68814 seq_length=3 seq_position=1 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs a4 rr1.wav
+<region> lokey=66 hikey=69 pitch_keycenter=69 tune=-8 volume=-1.07 offset=0 loop_start=65848 loop_end=95608 seq_length=3 seq_position=2 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs a4 rr2.wav
+<region> lokey=66 hikey=69 pitch_keycenter=69 tune=-9 volume=-3.28 offset=0 loop_start=67582 loop_end=78974 seq_length=3 seq_position=3 sample=SimonePiervergili-VoiceOohs-19f6734cd4b10a767d3cd463d9517eb797dcabff/samples/Voice Oohs a4 rr3.wav

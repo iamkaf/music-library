@@ -1,0 +1,53 @@
+// Music Library · CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0
+<group> key=36 seq_length=4
+<region> seq_position=1 offset=61 sample=DRUMBRUTE IMPACT/0 KICK/DBBD 01.wav
+<region> seq_position=2 offset=21 sample=DRUMBRUTE IMPACT/0 KICK/DBBD 02.wav
+<region> seq_position=3 offset=141 sample=DRUMBRUTE IMPACT/0 KICK/DBBD 03.wav
+<region> seq_position=4 offset=68 sample=DRUMBRUTE IMPACT/0 KICK/DBBD 04.wav
+<group> key=38 seq_length=8
+<region> seq_position=1 offset=30 sample=DRUMBRUTE IMPACT/1 SNARE/DBSD 01.wav
+<region> seq_position=2 offset=20 sample=DRUMBRUTE IMPACT/1 SNARE/DBSD 02.wav
+<region> seq_position=3 offset=372 sample=DRUMBRUTE IMPACT/1 SNARE/DBSD 03.wav
+<region> seq_position=4 offset=1 sample=DRUMBRUTE IMPACT/1 SNARE/DBSD 04.wav
+<region> seq_position=5 offset=366 sample=DRUMBRUTE IMPACT/1 SNARE/DBSD 05.wav
+<region> seq_position=6 offset=99 sample=DRUMBRUTE IMPACT/1 SNARE/DBSD 06.wav
+<region> seq_position=7 offset=159 sample=DRUMBRUTE IMPACT/1 SNARE/DBSD 07.wav
+<region> seq_position=8 offset=207 sample=DRUMBRUTE IMPACT/1 SNARE/DBSD 08.wav
+<group> key=42 seq_length=11
+<region> seq_position=1 offset=60 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 01.wav
+<region> seq_position=2 offset=56 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 02.wav
+<region> seq_position=3 offset=24 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 03.wav
+<region> seq_position=4 offset=245 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 04.wav
+<region> seq_position=5 offset=595 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 05.wav
+<region> seq_position=6 offset=478 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 06.wav
+<region> seq_position=7 offset=1283 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 07.wav
+<region> seq_position=8 offset=26 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 08.wav
+<region> seq_position=9 offset=0 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 09.wav
+<region> seq_position=10 offset=47 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 10.wav
+<region> seq_position=11 offset=863 sample=DRUMBRUTE IMPACT/3 HIGH HAT/DBHH 11.wav
+<group> key=45 seq_length=4
+<region> seq_position=1 offset=135 sample=DRUMBRUTE IMPACT/4 TOM/DBTM 01.wav
+<region> seq_position=2 offset=107 sample=DRUMBRUTE IMPACT/4 TOM/DBTM 02.wav
+<region> seq_position=3 offset=62 sample=DRUMBRUTE IMPACT/4 TOM/DBTM 03.wav
+<region> seq_position=4 offset=56 sample=DRUMBRUTE IMPACT/4 TOM/DBTM 04.wav
+<group> key=49 seq_length=5
+<region> seq_position=1 offset=37 sample=DRUMBRUTE IMPACT/2 CYMBAL/DBCY 01.wav
+<region> seq_position=2 offset=382 sample=DRUMBRUTE IMPACT/2 CYMBAL/DBCY 02.wav
+<region> seq_position=3 offset=1587 sample=DRUMBRUTE IMPACT/2 CYMBAL/DBCY 03.wav
+<region> seq_position=4 offset=28 sample=DRUMBRUTE IMPACT/2 CYMBAL/DBCY 04.wav
+<region> seq_position=5 offset=130 sample=DRUMBRUTE IMPACT/2 CYMBAL/DBCY 05.wav
+<group> key=56 seq_length=2
+<region> seq_position=1 offset=2 sample=DRUMBRUTE IMPACT/5 COWBELL/DBCW 01.wav
+<region> seq_position=2 offset=205 sample=DRUMBRUTE IMPACT/5 COWBELL/DBCW 02.wav
+<group> key=60 seq_length=10
+<region> seq_position=1 offset=59 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 01.wav
+<region> seq_position=2 offset=28 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 02.wav
+<region> seq_position=3 offset=177 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 03.wav
+<region> seq_position=4 offset=68 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 04.wav
+<region> seq_position=5 offset=279 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 05.wav
+<region> seq_position=6 offset=838 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 06.wav
+<region> seq_position=7 offset=22 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 07.wav
+<region> seq_position=8 offset=23 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 08.wav
+<region> seq_position=9 offset=160 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 09.wav
+<region> seq_position=10 offset=54 sample=DRUMBRUTE IMPACT/6 FM DRUM/DBFM 10.wav

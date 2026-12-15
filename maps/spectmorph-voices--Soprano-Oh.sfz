@@ -1,0 +1,26 @@
+// Music Library, CC0 1.0. Claudia / Soprano Oh
+// Tuned at A4 = 440 Hz. FLAC and WAV samples are unchanged.
+<global> ampeg_attack=0.065 ampeg_release=0.28 amp_veltrack=73 loop_mode=loop_continuous
+<group> pan=0
+<region> lokey=52 hikey=52 pitch_keycenter=52 tune=26 volume=24.26 offset=0 loop_start=21117 loop_end=28449 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-2-52.flac
+<region> lokey=53 hikey=54 pitch_keycenter=53 tune=-22 volume=24.58 offset=0 loop_start=12559 loop_end=22286 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-2-53.flac
+<region> lokey=55 hikey=56 pitch_keycenter=55 tune=-18 volume=15.74 offset=882 loop_start=8518 loop_end=17203 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-2-55.flac
+<region> lokey=57 hikey=58 pitch_keycenter=57 tune=10 volume=16.26 offset=0 loop_start=9125 loop_end=16584 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-2-57.flac
+<region> lokey=59 hikey=59 pitch_keycenter=59 tune=40 volume=13.17 offset=0 loop_start=17809 loop_end=28593 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-2-59.flac
+<region> lokey=60 hikey=61 pitch_keycenter=60 tune=3 volume=16.57 offset=0 loop_start=21840 loop_end=29943 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-60.flac
+<region> lokey=62 hikey=63 pitch_keycenter=62 tune=28 volume=16.16 offset=1984 loop_start=22308 loop_end=30091 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1b-62.flac
+<region> lokey=64 hikey=64 pitch_keycenter=64 tune=-3 volume=14.62 offset=0 loop_start=14110 loop_end=22122 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-64.flac
+<region> lokey=65 hikey=66 pitch_keycenter=65 tune=-12 volume=13.70 offset=882 loop_start=13089 loop_end=20737 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-65.flac
+<region> lokey=67 hikey=68 pitch_keycenter=67 tune=-11 volume=13.61 offset=0 loop_start=13570 loop_end=28660 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-67.flac
+<region> lokey=69 hikey=70 pitch_keycenter=69 tune=-4 volume=12.76 offset=0 loop_start=16956 loop_end=25155 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-69.flac
+<region> lokey=71 hikey=71 pitch_keycenter=71 tune=0 volume=7.79 offset=0 loop_start=21223 loop_end=28723 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-71.flac
+<region> lokey=72 hikey=73 pitch_keycenter=72 tune=-7 volume=7.78 offset=0 loop_start=20635 loop_end=28019 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-72.flac
+<region> lokey=74 hikey=75 pitch_keycenter=74 tune=-26 volume=0.63 offset=882 loop_start=16181 loop_end=25132 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-74.flac
+<region> lokey=76 hikey=76 pitch_keycenter=76 tune=-6 volume=1.35 offset=0 loop_start=19716 loop_end=27180 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-76.flac
+<region> lokey=77 hikey=78 pitch_keycenter=77 tune=11 volume=-0.49 offset=1984 loop_start=21723 loop_end=29091 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-77.flac
+<region> lokey=79 hikey=80 pitch_keycenter=79 tune=-11 volume=-4.14 offset=882 loop_start=19374 loop_end=27365 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-79.flac
+<region> lokey=81 hikey=82 pitch_keycenter=81 tune=-7 volume=-8.84 offset=1984 loop_start=18799 loop_end=26084 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-81.flac
+<region> lokey=83 hikey=83 pitch_keycenter=83 tune=-33 volume=-10.15 offset=3087 loop_start=19315 loop_end=26631 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-83.flac
+<region> lokey=84 hikey=85 pitch_keycenter=84 tune=-19 volume=-6.90 offset=0 loop_start=9846 loop_end=23143 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-84.flac
+<region> lokey=86 hikey=87 pitch_keycenter=86 tune=-11 volume=-10.83 offset=882 loop_start=9384 loop_end=26352 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-86.flac
+<region> lokey=88 hikey=88 pitch_keycenter=88 tune=6 volume=-11.89 offset=0 loop_start=16069 loop_end=27145 sample=spectmorph-instruments-08eba76eadfdc16ded3209f65d3890bf1a2b8c0c/claudia-oh/claudia-oh-1-88.flac

@@ -9,6 +9,7 @@ import sys
 import tarfile
 import tempfile
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path, PurePosixPath
 from urllib.request import Request, urlopen
 
@@ -82,10 +83,22 @@ def download(pack, path):
     )
     if not pack["url"].startswith("https://"):
         raise ValueError("Expected an HTTPS download")
-    req = Request(pack["url"], headers={"User-Agent": "iamkaf-music-library/1"})
+    headers = {"User-Agent": "iamkaf-music-library/1"}
+    partial = pack.get("format") == "zip-range"
+    if partial:
+        start = pack["rangeStart"]
+        end = start + pack["bytes"] - 1
+        headers["Range"] = f"bytes={start}-{end}"
+    req = Request(pack["url"], headers=headers)
     with urlopen(req, timeout=120) as response, path.open("xb") as f:
         if not response.geturl().startswith("https://"):
             raise ValueError("Expected an HTTPS download")
+        if partial and (
+            response.status != 206
+            or response.headers.get("Content-Range")
+            != f"bytes {start}-{end}/{pack['partSize']}"
+        ):
+            raise ValueError("Host did not return the requested ZIP segment")
         for block in iter(lambda: response.read(CHUNK), b""):
             f.write(block)
             if f.tell() > pack["bytes"]:
@@ -141,6 +154,51 @@ def location(pack, root):
     return (BASE / "instruments" if pack["format"] == "bundled" else root) / pack["id"]
 
 
+def download_files(pack, upstream, out):
+    """Use bounded parallel downloads only when each file has its own size limit."""
+    sizes = pack.get("fileBytes")
+    if sizes is not None and (
+        sizes.keys() != upstream.keys() or sum(sizes.values()) != pack["bytes"]
+    ):
+        raise ValueError("File sizes differ from inventory")
+
+    def fetch(name, limit):
+        path = out / member(name)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        download({"title": name, "url": pack["downloads"][name], "bytes": limit}, path)
+        size = path.stat().st_size
+        if (sizes is not None and size != limit) or digest(path) != upstream[name]:
+            raise ValueError(f"Unexpected bytes for {name}")
+        return size
+
+    if sizes is not None:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            futures = [pool.submit(fetch, name, size) for name, size in sizes.items()]
+            try:
+                for f in futures:
+                    f.result()
+            finally:
+                for f in futures:
+                    f.cancel()
+    else:
+        remaining = pack["bytes"]
+        for name in upstream:
+            remaining -= fetch(name, remaining)
+        if remaining:
+            raise ValueError("Download size differs from the catalog")
+
+
+def receipt_for(pack, entries):
+    record = {"source": pack, "files": entries, "transformation": "verbatim"}
+    if "conversion" in pack:
+        record["transformation"] = pack["conversion"]
+    if pack.get("localMaps"):
+        record["mappingNote"] = (
+            "The localMaps entries are original CC0 mappings by Music Library."
+        )
+    return record
+
+
 def install(pack, root, archive=None):
     dest = location(pack, root)
     entries = inventory(pack)
@@ -158,17 +216,10 @@ def install(pack, root, archive=None):
         maps = pack.get("localMaps", {})
         upstream = {name: sha for name, sha in entries.items() if name not in maps}
         if pack["format"] == "files":
-            remaining = pack["bytes"]
-            for name, url in pack["downloads"].items():
-                path = out / member(name)
-                path.parent.mkdir(parents=True, exist_ok=True)
-                download(dict(title=name, url=url, bytes=remaining), path)
-                remaining -= path.stat().st_size
-                if digest(path) != upstream[name]:
-                    raise ValueError(f"Unexpected bytes for {name}")
-            if remaining:
-                raise ValueError("Download size differs from the catalog")
+            download_files(pack, upstream, out)
         else:
+            if archive is None and pack.get("includedArchive"):
+                archive = BASE / pack["includedArchive"]
             if archive is None:
                 archive = Path(tmp) / "download"
                 download(pack, archive)
@@ -186,19 +237,25 @@ def install(pack, root, archive=None):
                     raise ValueError("Unexpected SoundFont inputs")
                 render_pairs(archive, pack["stereoPairs"], out)
                 check_files(out, upstream)
+            elif "fantasia" in pack:
+                from fantasia import render_samples
+
+                if set(pack["fantasia"]["samples"]) != set(upstream):
+                    raise ValueError("Unexpected Dagu inputs")
+                render_samples(archive, pack["fantasia"], out)
+                check_files(out, upstream)
+            elif pack["format"] == "zip-range":
+                from zip_range import extract_range
+
+                extract_range(archive, upstream, out)
+                check_files(out, upstream)
             else:
                 unpack(archive, pack["format"], upstream, out)
         for name in maps:
             copy_member((BASE / "maps" / name).open("rb"), out / name)
         if maps:
             check_files(out, maps)
-        record = {"source": pack, "files": entries, "transformation": "verbatim"}
-        if pack["format"] == "sf2":
-            record["transformation"] = pack["conversion"]
-        if maps:
-            record["mappingNote"] = (
-                "The localMaps entries are original CC0 mappings by Music Library."
-            )
+        record = receipt_for(pack, entries)
         (out / "provenance.json").write_text(
             json.dumps(record, indent=2) + "\n", encoding="utf8"
         )
@@ -221,6 +278,9 @@ def trace(files, packs):
                 )
             if name in pack.get("stereoPairs", {}):
                 origin["soundFontPair"] = pack["stereoPairs"][name]
+                origin["conversion"] = pack["conversion"]
+            if name in pack.get("fantasia", {}).get("samples", {}):
+                origin["zone"] = pack["fantasia"]["samples"][name]
                 origin["conversion"] = pack["conversion"]
             if name in pack.get("originalPaths", {}):
                 origin["originalPath"] = pack["originalPaths"][name]
@@ -250,20 +310,22 @@ def trace(files, packs):
 def audit(packs, root, selected):
     clips = read("previews.json")
     indexes = {p["id"]: inventory(p) for p in packs.values()}
-    extras = set(clips) - set(packs) - {"afterglow"}
-    if not set(packs).union({"afterglow"}).issubset(clips) or any(
+    sessions = {"afterglow", "porch-light"}
+    extras = set(clips) - set(packs) - sessions
+    if not set(packs).union(sessions).issubset(clips) or any(
         clips[k].get("pack") not in packs or not clips[k].get("title") for k in extras
     ):
         raise ValueError("Preview list differs from catalog")
     for key, clip in clips.items():
         if (
-            not clip["inputs"]
+            ("score" in clip and digest(BASE / clip["score"]) != clip["scoreSha256"])
+            or not clip["inputs"]
             or not clip["process"]
             or digest(BASE / clip["file"]) != clip["sha256"]
         ):
             raise ValueError(f"Preview failed: {key}")
         for src in clip["inputs"]:
-            if key != "afterglow" and src["pack"] != clip.get("pack", key):
+            if key not in sessions and src["pack"] != clip.get("pack", key):
                 raise ValueError(f"Preview pack mismatch: {key}")
             if indexes[src["pack"]].get(src["path"]) != src["sha256"]:
                 raise ValueError(f"Preview input differs: {src}")
@@ -276,19 +338,22 @@ def audit(packs, root, selected):
             and digest(BASE / pack["generator"]) != pack["generatorSha256"]
         ):
             raise ValueError("Generator changed: " + key)
-        if pack["format"] == "bundled":
-            if (
-                digest(BASE / "instruments" / key / "pack.json")
-                != pack["parametersSha256"]
-                or digest(BASE / "LICENSE") != pack["licenseFileSha256"]
-            ):
-                raise ValueError("Instrument metadata changed: " + key)
+        if pack["format"] == "bundled" and (
+            digest(BASE / "instruments" / key / "pack.json") != pack["parametersSha256"]
+            or digest(BASE / "LICENSE") != pack["licenseFileSha256"]
+        ):
+            raise ValueError("Instrument metadata changed: " + key)
+        if (
+            pack.get("includedArchive")
+            and digest(BASE / pack["includedArchive"]) != pack["sha256"]
+        ):
+            raise ValueError("Included archive changed: " + key)
         folder = location(pack, root)
         if selected or folder.exists() or pack["format"] == "bundled":
             check_files(folder, indexes[key])
             if pack["format"] != "bundled":
                 receipt = read(folder.resolve() / "provenance.json")
-                if receipt["source"] != pack or receipt["files"] != indexes[key]:
+                if receipt != receipt_for(pack, indexes[key]):
                     raise ValueError(f"Local receipt changed: {key}")
             count += 1
     print(f"OK · {len(packs)} inventories, {len(clips)} previews, {count} local packs")
@@ -352,7 +417,7 @@ def main():
         for key, p in packs.items():
             label = (
                 "included"
-                if p["format"] == "bundled"
+                if p["format"] == "bundled" or p.get("includedArchive")
                 else f"{p['bytes'] / 1e6:7.1f} MB"
             )
             hay = " ".join(
@@ -394,7 +459,7 @@ def main():
             for key in ids:
                 try:
                     print(install(packs[key], args.root, args.archive))
-                except Exception as exc:
+                except Exception as exc:  # noqa: BLE001 - isolate failures across independent pack readers
                     failures += 1
                     print(f"{key}: {exc}", file=sys.stderr)
             return int(bool(failures))

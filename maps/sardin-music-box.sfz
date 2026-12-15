@@ -1,0 +1,18 @@
+// Joseph Sardin / BigSoundBank. Original recordings and supplemental map CC0 1.0.
+// Original A-flat major comb, MIDI 68 through 92. One attack per tine.
+<group> loop_mode=one_shot ampeg_attack=0.001 volume=-7
+<region> lokey=68 hikey=69 pitch_keycenter=68 tune=-2 offset=906 sample=Sardin-68-1865.wav
+<region> lokey=70 hikey=71 pitch_keycenter=70 tune=-3 offset=4487 sample=Sardin-70-1866.wav
+<region> lokey=72 hikey=72 pitch_keycenter=72 tune=-1 offset=2891 sample=Sardin-72-1867.wav
+<region> lokey=73 hikey=74 pitch_keycenter=73 tune=-7 offset=3563 sample=Sardin-73-1868.wav
+<region> lokey=75 hikey=76 pitch_keycenter=75 tune=5 offset=1845 sample=Sardin-75-1869.wav
+<region> lokey=77 hikey=78 pitch_keycenter=77 tune=9 offset=1658 sample=Sardin-77-1870.wav
+<region> lokey=79 hikey=79 pitch_keycenter=79 tune=-9 offset=1554 sample=Sardin-79-1871.wav
+<region> lokey=80 hikey=81 pitch_keycenter=80 tune=-3 offset=1104 sample=Sardin-80-1872.wav
+<region> lokey=82 hikey=83 pitch_keycenter=82 tune=-6 offset=3714 sample=Sardin-82-1873.wav
+<region> lokey=84 hikey=84 pitch_keycenter=84 tune=-12 offset=3412 sample=Sardin-84-1874.wav
+<region> lokey=85 hikey=86 pitch_keycenter=85 tune=-8 offset=2190 sample=Sardin-85-1875.wav
+<region> lokey=87 hikey=88 pitch_keycenter=87 tune=-5 offset=3529 sample=Sardin-87-1876.wav
+<region> lokey=89 hikey=90 pitch_keycenter=89 tune=-5 offset=2705 sample=Sardin-89-1877.wav
+<region> lokey=91 hikey=91 pitch_keycenter=91 tune=-12 offset=3804 sample=Sardin-91-1878.wav
+<region> lokey=92 hikey=92 pitch_keycenter=92 tune=-19 offset=3828 sample=Sardin-92-1879.wav

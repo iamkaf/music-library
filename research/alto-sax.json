@@ -1,0 +1,212 @@
+[
+  {
+    "midi": 53,
+    "label": "F3",
+    "id": 584364,
+    "centsFromA440": -25,
+    "percentileSpreadCents": 6,
+    "seconds": 7.88,
+    "listing": "https://freesound.org/people/totalaj/sounds/584364/",
+    "listingSha256": "b3435e4515e1e223e771a6b9d6bd71ca742c21bd809068f0ca5f8acfb6c6a1fd"
+  },
+  {
+    "midi": 54,
+    "label": "F#3",
+    "id": 584373,
+    "centsFromA440": -36,
+    "percentileSpreadCents": 10,
+    "seconds": 6.2,
+    "listing": "https://freesound.org/people/totalaj/sounds/584373/",
+    "listingSha256": "4472cfeac0cc204fa52e20afd052540d4ddb0efc3964c8a7bc86d9059d89d3df"
+  },
+  {
+    "midi": 55,
+    "label": "G3",
+    "id": 584379,
+    "centsFromA440": -18,
+    "percentileSpreadCents": 3,
+    "seconds": 5.83,
+    "listing": "https://freesound.org/people/totalaj/sounds/584379/",
+    "listingSha256": "26fe3e5cae823ccc0185c00780b5d43b702a86f1af4adaaf6c754fc2d9b02c9a"
+  },
+  {
+    "midi": 56,
+    "label": "G#3",
+    "id": 584380,
+    "centsFromA440": -19,
+    "percentileSpreadCents": 4,
+    "seconds": 6.57,
+    "listing": "https://freesound.org/people/totalaj/sounds/584380/",
+    "listingSha256": "4c9e25a00c7355cc6bd7a11a4a43a679d4b9d4c13abaa8aee8200e3b0750b7ef"
+  },
+  {
+    "midi": 57,
+    "label": "A3",
+    "id": 584376,
+    "centsFromA440": -16,
+    "percentileSpreadCents": 3,
+    "seconds": 6.3,
+    "listing": "https://freesound.org/people/totalaj/sounds/584376/",
+    "listingSha256": "bb9d4de33dcf634cf1763c46f36799974ea230bb97385baa62b556b22eaa0b81"
+  },
+  {
+    "midi": 58,
+    "label": "A#3",
+    "id": 584378,
+    "centsFromA440": -11,
+    "percentileSpreadCents": 12,
+    "seconds": 5.96,
+    "listing": "https://freesound.org/people/totalaj/sounds/584378/",
+    "listingSha256": "98d9cd187c6d586e660028b55bc44fa81d874c15307db3e54f3207882ed70d95"
+  },
+  {
+    "midi": 59,
+    "label": "B3",
+    "id": 584374,
+    "centsFromA440": -15,
+    "percentileSpreadCents": 12,
+    "seconds": 5.45,
+    "listing": "https://freesound.org/people/totalaj/sounds/584374/",
+    "listingSha256": "7f33748e11cddb38b7c33ef86e32d3511ce6e19bfd4a547653fe55db906c727d"
+  },
+  {
+    "midi": 60,
+    "label": "C4",
+    "id": 584382,
+    "centsFromA440": -15,
+    "percentileSpreadCents": 10,
+    "seconds": 4.21,
+    "listing": "https://freesound.org/people/totalaj/sounds/584382/",
+    "listingSha256": "b33a269777a3ba20bc4f2e319b746e6f4aec2aa2e4f722f4ac0f01d87f8f5f1f"
+  },
+  {
+    "midi": 61,
+    "label": "C#4",
+    "id": 584381,
+    "centsFromA440": 56,
+    "percentileSpreadCents": 15,
+    "seconds": 4.68,
+    "listing": "https://freesound.org/people/totalaj/sounds/584381/",
+    "listingSha256": "d3127bc865210b3bc6c0b7ad0e19fb840c7b07e80eed0066185c79f97b54a106"
+  },
+  {
+    "midi": 62,
+    "label": "D4",
+    "id": 584363,
+    "centsFromA440": 58,
+    "percentileSpreadCents": 10,
+    "seconds": 5.2,
+    "listing": "https://freesound.org/people/totalaj/sounds/584363/",
+    "listingSha256": "d2e9237d281bf168f93d7ddff7cefacb84d8771fc1b20ac791712aad78fd7e61"
+  },
+  {
+    "midi": 63,
+    "label": "D#4",
+    "id": 584362,
+    "centsFromA440": 46,
+    "percentileSpreadCents": 14,
+    "seconds": 4.45,
+    "listing": "https://freesound.org/people/totalaj/sounds/584362/",
+    "listingSha256": "4dc1aecc06f1302b95a448b05e1d4c65520d17a2bb485b2d19371ff2d3db21a6"
+  },
+  {
+    "midi": 64,
+    "label": "E4",
+    "id": 584360,
+    "centsFromA440": 5,
+    "percentileSpreadCents": 10,
+    "seconds": 5.36,
+    "listing": "https://freesound.org/people/totalaj/sounds/584360/",
+    "listingSha256": "6eabbe9427ba0705713d3a46958929f52edb35c4d1bb358b1d6f343e61aca085"
+  },
+  {
+    "midi": 65,
+    "label": "F4",
+    "id": 584370,
+    "centsFromA440": 28,
+    "percentileSpreadCents": 8,
+    "seconds": 3.97,
+    "listing": "https://freesound.org/people/totalaj/sounds/584370/",
+    "listingSha256": "bdf6cc99be7d2fbe4a7aacf838165284af75f790d9604c6df2d208292c223fbf"
+  },
+  {
+    "midi": 66,
+    "label": "F#4",
+    "id": 584369,
+    "centsFromA440": 21,
+    "percentileSpreadCents": 11,
+    "seconds": 4.43,
+    "listing": "https://freesound.org/people/totalaj/sounds/584369/",
+    "listingSha256": "e79845ff053092f44735dc6be6ebb272eb0945bdb723cae2b04f93e3e35dd08f"
+  },
+  {
+    "midi": 67,
+    "label": "G4",
+    "id": 584367,
+    "centsFromA440": 21,
+    "percentileSpreadCents": 6,
+    "seconds": 6.06,
+    "listing": "https://freesound.org/people/totalaj/sounds/584367/",
+    "listingSha256": "ce6cf30325fc76dff81674363700baa2703cb992d875e32cd503c1fcbf0dafdc"
+  },
+  {
+    "midi": 68,
+    "label": "G#4",
+    "id": 584365,
+    "centsFromA440": 8,
+    "percentileSpreadCents": 4,
+    "seconds": 5.86,
+    "listing": "https://freesound.org/people/totalaj/sounds/584365/",
+    "listingSha256": "821709054f70259dacb4006bc6454b3bc24da90ed35902cd671c96d364789c14"
+  },
+  {
+    "midi": 69,
+    "label": "A4",
+    "id": 584372,
+    "centsFromA440": 13,
+    "percentileSpreadCents": 6,
+    "seconds": 4.05,
+    "listing": "https://freesound.org/people/totalaj/sounds/584372/",
+    "listingSha256": "b1860f023f2c1537e37f06e467a136854f566765b7d030fc8bdfae10b3e48e8a"
+  },
+  {
+    "midi": 70,
+    "label": "A#4",
+    "id": 584371,
+    "centsFromA440": 12,
+    "percentileSpreadCents": 3,
+    "seconds": 4.48,
+    "listing": "https://freesound.org/people/totalaj/sounds/584371/",
+    "listingSha256": "4d96de6aff5a1d58e45370c132b8760f7caf5c6602e14dc90266a027a3998776"
+  },
+  {
+    "midi": 71,
+    "label": "B4",
+    "id": 584375,
+    "centsFromA440": 17,
+    "percentileSpreadCents": 5,
+    "seconds": 4.89,
+    "listing": "https://freesound.org/people/totalaj/sounds/584375/",
+    "listingSha256": "db280fbe31d300c2ce093a382c5d006866ed9f467ec3faec04489f0581dc30af"
+  },
+  {
+    "midi": 72,
+    "label": "C5",
+    "id": 584377,
+    "centsFromA440": 9,
+    "percentileSpreadCents": 7,
+    "seconds": 4.92,
+    "listing": "https://freesound.org/people/totalaj/sounds/584377/",
+    "listingSha256": "8465dd08767a0d7eeed26a11e1709d06ba85daff255deb9d7d52f45a6da3f21c"
+  },
+  {
+    "midi": 73,
+    "label": "C#5",
+    "id": 584383,
+    "centsFromA440": 99,
+    "percentileSpreadCents": 15,
+    "seconds": 4.95,
+    "listing": "https://freesound.org/people/totalaj/sounds/584383/",
+    "listingSha256": "a9dbc081cd10481d616c9ad9b16dbbe33a4dc5458aefec76c555a8861d5ec063"
+  }
+]

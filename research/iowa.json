@@ -1,0 +1,210 @@
+[
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISBbtrumpet.html",
+    "listingSha256": "30187b692b51d74796ef37f45cf8dd3a6087ade5f21e35afc1015439ff45092f",
+    "audioLinkCount": 24,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Brass/Bbtrumpet/Trumpet.vib.pp.E3B3.aiff",
+    "representativeSha256": "496358b3d5402dba92f4c9e35bc03ca34d81f5b09d1e12046d12628eb03b4b75"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISbassflute.html",
+    "listingSha256": "2c8fb60edb48732aee2bc847564ab591cf04be92378a8df5f09ac22be4edf0ea",
+    "audioLinkCount": 10,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Woodwinds/bassflute/BassFlute.pp.C3B3.aiff",
+    "representativeSha256": "0a04da34d27ebf93fac676e78a1c4ed227f4b486b9e3bd0daaa855161bc4c2fd"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISviola.html",
+    "listingSha256": "7a4027355599adcb55ee2b4932930748dbb82e1918f8e0e747d66dc870b12ece",
+    "audioLinkCount": 62,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Strings/viola/Viola.arco.sulC.pp.C3B3.aiff",
+    "representativeSha256": "8f68bead6985602b70babdb899c263489017de82da830062ddbf5ab2e3ab8490"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISViola2012.html",
+    "listingSha256": "019bc71e136a8b66e9bb81c5ff865c06c8774150f625fbee67e05d5c95b753f7",
+    "audioLinkCount": 200,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Strings/Viola/Viola.arco.ff.sulC.C3.stereo.aif",
+    "representativeSha256": "c3c3cf1433dba22757b4490a9c89c78629c81c8ef57f7f8cfe665654cc6695da"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISflute.html",
+    "listingSha256": "e41a9384603adaeed0c23c72c7ce151718db83190f481b85689851fafee60faa",
+    "audioLinkCount": 22,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Woodwinds/flute/Flute.vib.pp.B3B4.aiff",
+    "representativeSha256": "965460b174df3dca02e9b89a7ea039adbee40a7ec9bb2950eee85aecde1e6f5e"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassoon2012.html",
+    "listingSha256": "ef0f6f20f9da5587228c5c094cd43996b364f702294cff40f1d6f4ce0e9083f4",
+    "audioLinkCount": 40,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Woodwinds/Bassoon/Bassoon.ff.Bb1.stereo.aif",
+    "representativeSha256": "dac6ffa4432dee663b49662cd7d1812d5a150f0cb9d7469906b3370f2489f8e9"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISviolin2012.html",
+    "listingSha256": "f7340516b55ad3e9705aa9d7fb2fb176d8548cbe1c0541a1f86006b3ea84a873",
+    "audioLinkCount": 142,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Strings/violin2012/Violin.arco.pp.sulG.G3B3.stereo.aif",
+    "representativeSha256": "fa3dc2bf5a77aef70a880ca98a5160cf1f9e440441c480d77494221872f1b8d6"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISHorn2012.html",
+    "listingSha256": "ed55bb23e22161de89840f862e730c87e9390c1200540cbf54da84e582f17deb",
+    "audioLinkCount": 44,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Brass/Horn/Horn.ff.Bb1.stereo.aif",
+    "representativeSha256": "ee8ef3115ca7b3e3accb6eb2b07bee071f2c5a9da923eff22376b3e46e7be3eb"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISbassoon.html",
+    "listingSha256": "ae7ecb7289a76d5591d96881b44cf276237c3f79f59d60576756b74dc885ff40",
+    "audioLinkCount": 15,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Woodwinds/bassoon/Bassoon.pp.Bb1B1.aiff",
+    "representativeSha256": "59c2e4284c2ca4a068dd43f6b3c0804c7e59ab47dcc32c071ed8a13ac595dc06"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISviolin.html",
+    "listingSha256": "e000f0994149b777bdf1f2ee3879804758f6d46a89bea78d5b2e6d861d233674",
+    "audioLinkCount": 71,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Strings/violin/Violin.arco.pp.sulG.G3B3.aiff",
+    "representativeSha256": "d283c884c4143c215634739453b788fea23d4f22d777aabaabda654224baf721"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISEbAltoSaxophone2012.html",
+    "listingSha256": "2105d0510306f7c7b4e8da3a521c27823560b98a312d3c8f2e9bc6869ab85ff5",
+    "audioLinkCount": 64,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Woodwinds/Eb Alto Saxophone/AltoSax.vib.ff.Db3.stereo.aif",
+    "representativeSha256": "c453a75506ac4755807f390989ac093c3620188312cb21c3d532a55065c11bcd"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISOboe2012.html",
+    "listingSha256": "2e68d2695164128a800cbb7725fe38a9329638af9982c7eacd133807bb7cb9c0",
+    "audioLinkCount": 35,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Woodwinds/Oboe/Oboe.ff.Bb3.stereo.aif",
+    "representativeSha256": "0c6380976976d261c678cc170700052b69e008d2bc0137a8eaec47f9b3c0363a"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassFlute2012.html",
+    "listingSha256": "e0bd2ae86ae5535d1fb2b6e60bfc812075c09c60616f77874086194be3ef2951",
+    "audioLinkCount": 38,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Woodwinds/Bass Flute/BassFlute.ff.C3.stereo.aif",
+    "representativeSha256": "350ca1484527f88009a4b54bc41d0d8cf8c3885f7db63353a218c663b6e53ec5"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISaltosaxophone.html",
+    "listingSha256": "e61d18741ed564bed951cb82d73d410e7350c348ae810e3c33f5b226996c01bf",
+    "audioLinkCount": 18,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Woodwinds/altosaxophone/AltoSax.Vib.pp.Db3B3.aiff",
+    "representativeSha256": "c5de34fbecf8c2ff79b659e7c40740fc327df5a033417c3b290b82971f2102ac"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISbasstrombone.html",
+    "listingSha256": "2b2522f48cc1621f0bd96c92268a3e06f79c4d10644c6b1b19772f38d9ee6262",
+    "audioLinkCount": 12,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Brass/basstrombone/BassTrombone.pp.C1B1.aiff",
+    "representativeSha256": "64d9910002016339c3a2842691e1f189e487b767600732f8c0cd1aec14817c00"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISTenorTrombone2012.html",
+    "listingSha256": "f80e761b8f4253f9f76ca9c8ffc2a8afce13cad94ab55455f662799aa874fece",
+    "audioLinkCount": 33,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Brass/Tenor Trombone/TenorTrombone.ff.E2.stereo.aif",
+    "representativeSha256": "23a6d61c3dd85ff44efc431a93a835bed59f46cd5d99dfcb3508254ad04cdc1d"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIStenortrombone.html",
+    "listingSha256": "16c5d629a618747b0dbb95d34b1c5ec364ec571ff2a787a30a8530f3b9c421a6",
+    "audioLinkCount": 12,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Brass/tenortrombone/TenorTrombone.pp. E2B2.aiff",
+    "representativeSha256": "a43c6bdc17a47f27faad31189b76cf1b18b50cc3b62c47cd69909699bd61b339"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISViolin2012.html",
+    "listingSha256": "4c514800f10dc82954ccb4ec45d550134e3e78877a21040ea32bdb53407c603a",
+    "audioLinkCount": 181,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Strings/Violin/Violin.arco.ff.sulG.G3.stereo.aif",
+    "representativeSha256": "57e40d4b85e9d9b57956a991e8a99eb769a6a1bbf160780819464e30e044186f"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISFlute2012.html",
+    "listingSha256": "0c9878ae68e8d3330f91b82853af8c98d5d2295656479d06e88635ebe3a53f0e",
+    "audioLinkCount": 77,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Woodwinds/Flute/Flute.vib.ff.B3.stereo.aif",
+    "representativeSha256": "93ce10bde757c978f01ed2f64df3e8e3d3d208ba9aa47f3be1d5f712a5cbfda1"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISaltoflute.html",
+    "listingSha256": "553985e8b75467c46cbf93c628e3ac7abb43a111f7dda7965456d3a064364ae9",
+    "audioLinkCount": 11,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Woodwinds/altoflute/AltoFlute.pp.G3B3.aiff",
+    "representativeSha256": "23a21e54bf10a04817c85b676f258c09264e83794ae199c96d6bb891cca69d9d"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISaltoflute2012.html",
+    "listingSha256": "dad4c72b8b3bc382a5f50d03458ff4a9996acc19cd19de96438d388b8c670139",
+    "audioLinkCount": 37,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Woodwinds/Alto Flute/AltoFlute.vib.ff.G3.stereo.aif",
+    "representativeSha256": "547cbd1edb9ad153ed9bccb968e6ece06446484484d112b6d9fadc1df763c906"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISviola2012.html",
+    "listingSha256": "9c6f437ffc4b495e2c9a7691e35ec460ce8d2d329c7c6efdbff31f70b25465d6",
+    "audioLinkCount": 129,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Strings/viola2012/Viola.arco.sulC.pp.C3B3.stereo.aif",
+    "representativeSha256": "1fb498ce38f62f818ed14454ae92e085dd1d137d7a599edbdbae59ddbab8a463"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISoboe.html",
+    "listingSha256": "9626b7974d9a5739026e778e670db7b3ff984640a66e332e2767f972192ba18b",
+    "audioLinkCount": 12,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Woodwinds/oboe/Oboe.pp.Bb3B3.aiff",
+    "representativeSha256": "5a9568437383f5a4b4722a37d2518d7fa2482e2856fe5699b58dbb742c597d75"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MISFrenchhorn.html",
+    "listingSha256": "ea1956773edfe729e782e12b1a7288fb83fb5cf6d7250051cdf31f79c3d4408d",
+    "audioLinkCount": 12,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS/Brass/frenchhorn/Horn.pp.Bb1B1.aiff",
+    "representativeSha256": "97938788715a4f0e1f470028ff30b50ec27aba3e687e4151ddf77ecf952ea920"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbTrumpet2012.html",
+    "listingSha256": "e0c818d7c9bf9312d3784f843506e44142f346caccc835c8d4da78f6eaba3a09",
+    "audioLinkCount": 71,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Brass/BbTrumpet/Trumpet.vib.ff.E3.stereo.aif",
+    "representativeSha256": "6439d2f96c72e0dc87f2dc5eb7c43cb1685c2c9d51a64075d606b3e5de7e4355"
+  },
+  {
+    "listing": "https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassTrombone2012.html",
+    "listingSha256": "f7c79b677a929bd97b155ba6f2dea2199ca8b80b8375c84106aa225fede6bea9",
+    "audioLinkCount": 27,
+    "cc0Found": false,
+    "representativeFile": "https://theremin.music.uiowa.edu/sound files/MIS Pitches - 2014/Brass/Bass Trombone/BassTrombone.ff.Db1.stereo.aif",
+    "representativeSha256": "0cb80c4fe3f07ff2847f8bedb8bec1c67c720640760491c19c9b6655d5a33e4f"
+  }
+]

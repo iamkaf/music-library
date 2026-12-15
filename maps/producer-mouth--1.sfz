@@ -1,0 +1,74 @@
+// Music Library · CC0 1.0
+<global> loop_mode=one_shot pitch_keytrack=0 ampeg_attack=0.001 ampeg_release=0.005
+<region> key=24 offset=330 sample=VPFX - Ah 1.wav
+<region> key=25 offset=232 sample=VPFX - Ah 2.wav
+<region> key=26 offset=236 sample=VPFX - Ah 3.wav
+<region> key=27 offset=1227 sample=VPFX - Ah 4.wav
+<region> key=28 offset=231 sample=VPFX - Ah 5.wav
+<region> key=29 offset=233 sample=VPFX - Ah 6.wav
+<region> key=30 offset=235 sample=VPFX - Ah 7.wav
+<region> key=31 offset=241 sample=VPFX - Ah 8.wav
+<region> key=32 offset=800 sample=VPFX - Cabasa 1.wav
+<region> key=33 offset=586 sample=VPFX - Cabasa 2.wav
+<region> key=34 offset=373 sample=VPFX - Cabasa 3.wav
+<region> key=35 offset=233 sample=VPFX - Click 1.wav
+<region> key=36 offset=232 sample=VPFX - Click 2.wav
+<region> key=37 offset=233 sample=VPFX - Click 3.wav
+<region> key=38 offset=908 sample=VPFX - Click 4.wav
+<region> key=39 offset=1657 sample=VPFX - Click 5.wav
+<region> key=40 offset=2783 sample=VPFX - Click 8.wav
+<region> key=41 offset=1632 sample=VPFX - Click 9.wav
+<region> key=42 offset=257 sample=VPFX - Crash 1.wav
+<region> key=43 offset=240 sample=VPFX - Crash 2.wav
+<region> key=44 offset=542 sample=VPFX - Cuica 1.wav
+<region> key=45 offset=231 sample=VPFX - Cuica 2.wav
+<region> key=46 offset=231 sample=VPFX - Cuica 3.wav
+<region> key=47 offset=235 sample=VPFX - Cuica 4.wav
+<region> key=48 offset=235 sample=VPFX - Cuica 5.wav
+<region> key=49 offset=489 sample=VPFX - Ha 1.wav
+<region> key=50 offset=743 sample=VPFX - Ha 12.wav
+<region> key=51 offset=633 sample=VPFX - Ha 2.wav
+<region> key=52 offset=543 sample=VPFX - Ha 3.wav
+<region> key=53 offset=722 sample=VPFX - Ha 6.wav
+<region> key=54 offset=1089 sample=VPFX - High Hat 1.wav
+<region> key=55 offset=1312 sample=VPFX - High Hat 10.wav
+<region> key=56 offset=231 sample=VPFX - High Hat 11.wav
+<region> key=57 offset=809 sample=VPFX - High Hat 13.wav
+<region> key=58 offset=231 sample=VPFX - High Hat 15.wav
+<region> key=59 offset=1133 sample=VPFX - High Hat 16.wav
+<region> key=60 offset=236 sample=VPFX - High Hat 2.wav
+<region> key=61 offset=233 sample=VPFX - High Hat 20.wav
+<region> key=62 offset=260 sample=VPFX - High Hat 24.wav
+<region> key=63 offset=234 sample=VPFX - High Hat 3.wav
+<region> key=64 offset=233 sample=VPFX - High Hat 5.wav
+<region> key=65 offset=232 sample=VPFX - High Hat 7.wav
+<region> key=66 offset=234 sample=VPFX - High Hat 8.wav
+<region> key=67 offset=453 sample=VPFX - High Hat 9.wav
+<region> key=68 offset=236 sample=VPFX - Hit 1.wav
+<region> key=69 offset=233 sample=VPFX - Hit 3.wav
+<region> key=70 offset=233 sample=VPFX - Hit 4.wav
+<region> key=71 offset=230 sample=VPFX - Hit 5.wav
+<region> key=72 offset=231 sample=VPFX - Hit 6.wav
+<region> key=73 offset=231 sample=VPFX - Hit 7.wav
+<region> key=74 offset=0 sample=VPFX - Huh 1.wav
+<region> key=75 offset=619 sample=VPFX - Huh 12.wav
+<region> key=76 offset=406 sample=VPFX - Huh 13.wav
+<region> key=77 offset=0 sample=VPFX - Huh 2.wav
+<region> key=78 offset=0 sample=VPFX - Huh 4.wav
+<region> key=79 offset=823 sample=VPFX - Huh 5.wav
+<region> key=80 offset=619 sample=VPFX - Huh 6.wav
+<region> key=81 offset=595 sample=VPFX - Huh 7.wav
+<region> key=82 offset=635 sample=VPFX - Huh 8.wav
+<region> key=83 offset=233 sample=VPFX - Kick 11.wav
+<region> key=84 offset=233 sample=VPFX - Kick 12.wav
+<region> key=85 offset=265 sample=VPFX - Kick 13.wav
+<region> key=86 offset=293 sample=VPFX - Kick 14.wav
+<region> key=87 offset=246 sample=VPFX - Kick 15.wav
+<region> key=88 offset=563 sample=VPFX - Kick 2.wav
+<region> key=89 offset=1068 sample=VPFX - Kick 21.wav
+<region> key=90 offset=233 sample=VPFX - Kick 26.wav
+<region> key=91 offset=234 sample=VPFX - Kick 5.wav
+<region> key=92 offset=234 sample=VPFX - Kick 9.wav
+<region> key=93 offset=0 sample=VPFX - Pop 1.wav
+<region> key=94 offset=233 sample=VPFX - Pop 2.wav
+<region> key=95 offset=232 sample=VPFX - Pop 3.wav
