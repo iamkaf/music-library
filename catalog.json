@@ -1,0 +1,3055 @@
+[
+  {
+    "id": "amber-tines",
+    "title": "Amber Tines",
+    "creator": "Music Library Originals",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "electric piano",
+      "tines"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "LICENSE",
+    "homepage": "instruments/amber-tines/",
+    "url": null,
+    "format": "bundled",
+    "notes": "A dry electric piano with a soft hammer, beating tines and a bright pickup bark on hard strikes.",
+    "generator": "tools/keys.py",
+    "generatorSha256": "02ae151e28ea71b9a59c83e360fb23752a1de76210ff92e2691c43fdc076bf7f",
+    "recipe": "Python 3.12.16, NumPy 2.3.5 on Linux x86-64. Direct synthesis. No input recordings.",
+    "parametersSha256": "ec6a4d5acf55e01dd2dd1974c89837f323fa53b481ce2ee31971909f589d35f8",
+    "wavCount": 39,
+    "sfzCount": 1,
+    "bytes": 30053945,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "c74c179d4d533ec29cf53d293f39b6d9c6e745d52117863a013735fb9e9d27d5",
+    "flacCount": 0,
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "id": "cloud-glass",
+    "title": "Cloud Glass",
+    "creator": "Music Library Originals",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "glass",
+      "bells"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "LICENSE",
+    "homepage": "instruments/cloud-glass/",
+    "url": null,
+    "format": "bundled",
+    "notes": "Paired glass resonances with a felt attack at low velocities and a harder mallet above them.",
+    "generator": "tools/keys.py",
+    "generatorSha256": "02ae151e28ea71b9a59c83e360fb23752a1de76210ff92e2691c43fdc076bf7f",
+    "recipe": "Python 3.12.16, NumPy 2.3.5 on Linux x86-64. Direct synthesis. No input recordings.",
+    "parametersSha256": "942b1ddb1eaac2255c9f55753039ca668bd868fbacf5cadeba61a67c0682ce9b",
+    "wavCount": 26,
+    "sfzCount": 1,
+    "bytes": 17134407,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "f212690669bb8f9a61946ac7769e91a137579e7d7a22ca882eedb1e7cda30dd3",
+    "flacCount": 0,
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "id": "slow-tide",
+    "title": "Slow Tide",
+    "creator": "Music Library Originals",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "pad",
+      "synthesizer"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "LICENSE",
+    "homepage": "instruments/slow-tide/",
+    "url": null,
+    "format": "bundled",
+    "notes": "A wide, slowly breathing stereo pad with a centered core and seamless sustain loops.",
+    "generator": "tools/keys.py",
+    "generatorSha256": "02ae151e28ea71b9a59c83e360fb23752a1de76210ff92e2691c43fdc076bf7f",
+    "recipe": "Python 3.12.16, NumPy 2.3.5 on Linux x86-64. Direct synthesis. No input recordings.",
+    "parametersSha256": "c1d6b90f52c6d5c2e088cfc449652b2c933c0890946b568ff9fc36dbc115199d",
+    "wavCount": 9,
+    "sfzCount": 1,
+    "bytes": 19520931,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "86048a8c9b4b68cf04764f67ed9f64c56bf61a07adbd778569d225c56ef96fcf",
+    "flacCount": 0,
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "id": "daybreak",
+    "title": "Daybreak",
+    "creator": "Music Library Originals",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "clap",
+      "claves",
+      "closed hat",
+      "cowbell",
+      "crash",
+      "floor tom",
+      "high conga",
+      "high tom",
+      "kick",
+      "low conga",
+      "low tom",
+      "muted conga",
+      "open hat",
+      "pedal hat",
+      "ride",
+      "shaker",
+      "side stick",
+      "snap snare",
+      "snare",
+      "sub kick",
+      "tambourine",
+      "woodblock"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "LICENSE",
+    "homepage": "instruments/daybreak/",
+    "url": null,
+    "format": "bundled",
+    "notes": "22 synthesized drum voices with warm tuned skins, wire snares, a deep sub kick and bright, shimmery metals. Three velocity layers and three round robins per key.",
+    "generator": "tools/percussion.py",
+    "generatorSha256": "237d9bc9d4192b834bece778a95bf6166f94de5255d949ed45886239127cb211",
+    "recipe": "Python 3.12.16, NumPy 2.3.5 on Linux x86-64. Direct synthesis. No input recordings.",
+    "parametersSha256": "0c3f2ff6553a709a332cc024225f36d07bb80fffb0578cca12aad81ddb919f06",
+    "wavCount": 198,
+    "sfzCount": 1,
+    "bytes": 15039918,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "c9908fc222a106508c55a7289a78b5972d08a931edc256de0da64de8824f5a5f",
+    "flacCount": 0,
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "id": "vsco-2-ce",
+    "title": "VS Chamber Orchestra 2 · Community Edition",
+    "creator": "Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell), sample editing by Elan Hickler",
+    "family": [
+      "strings",
+      "brass",
+      "woodwinds",
+      "keys",
+      "percussion",
+      "fx"
+    ],
+    "instruments": [
+      "solo violin",
+      "violin section",
+      "viola section",
+      "cello section",
+      "solo contrabass",
+      "harp",
+      "French horn",
+      "tenor trombone",
+      "trumpet",
+      "tuba",
+      "bassoon",
+      "clarinet",
+      "flute",
+      "oboe",
+      "piccolo",
+      "pipe organ",
+      "upright piano",
+      "glockenspiel",
+      "marimba",
+      "xylophone",
+      "timpani",
+      "tubular bells",
+      "bass drum",
+      "snare drum",
+      "tenor drum",
+      "bongos",
+      "cymbals",
+      "gong",
+      "triangle",
+      "shaker",
+      "log drum",
+      "wind chimes",
+      "sound effects"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/LICENSE",
+    "homepage": "https://versilian-studios.com/vsco-community/",
+    "url": "https://codeload.github.com/sgossner/VSCO-2-CE/zip/6dd651d55dde97fd4028699be9d4481f26917891",
+    "format": "zip",
+    "notes": "Official SFZ edition with keyswitch patches, individual articulations and raw extras. Try SViolinVib.sfz, Harp.sfz and FluteSusVib.sfz together. File counts include duplicate recordings and alternate mappings. The creators welcome voluntary credit.",
+    "sha256": "e567710d4f526bc265b5829243e45bc6f9704597f26f2f58129fed35674db655",
+    "wavCount": 3168,
+    "sfzCount": 75,
+    "bytes": 2297836380,
+    "licenseFiles": [
+      "VSCO-2-CE-6dd651d55dde97fd4028699be9d4481f26917891/LICENSE"
+    ],
+    "quality": "44.1 kHz stereo PCM. 1,767 16-bit and 1,401 24-bit WAV files.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "2410ec9d9530861899e0c6a85facfc6eb5c8b806bc122a34b1116edc086b6b77",
+    "flacCount": 0,
+    "licenseFileSha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+  },
+  {
+    "id": "meta-piano",
+    "title": "Meta Piano",
+    "creator": "Meta Creative Audio",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "upright piano"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-piano-v1.0.0",
+    "homepage": "https://github.com/facebookincubator/Meta-open-sound/tree/main/systems/instruments/meta-piano",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/releases/download/meta-piano-v1.0.0/meta-open-sound-meta-piano-wav.zip",
+    "format": "zip",
+    "notes": "Felt-damped upright with four dynamics on every key from A0 to C8. 24-bit, 48 kHz recordings with an SFZ map.",
+    "sha256": "0536f29ea2342fe63571d3031e9c8edde2558f6abf7f31ebc866dee3a635bf60",
+    "bytes": 752311261,
+    "wavCount": 352,
+    "sfzCount": 1,
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "3d8efeab42e43efa5cc899485b9599c743a99e9208d6b5a7f3be1ef400ca7b00",
+    "flacCount": 0
+  },
+  {
+    "id": "meta-nylon-guitar",
+    "title": "Meta Nylon Guitar",
+    "creator": "Meta Creative Audio",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "classical guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-nylon-guitar-v1.0.0",
+    "homepage": "https://github.com/facebookincubator/Meta-open-sound/tree/main/systems/instruments/meta-nylon-guitar",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/releases/download/meta-nylon-guitar-v1.0.0/meta-open-sound-meta-nylon-guitar-wav.zip",
+    "format": "zip",
+    "notes": "Fingerstyle and two picked dynamics across six nylon strings, E2 to B5. 24-bit, 48 kHz recordings with an SFZ map.",
+    "sha256": "e7fa168b97a72ecc1257917f85cb524fe7c2e1f098dfdcaf8f5c0e29cabe768e",
+    "bytes": 423127309,
+    "wavCount": 348,
+    "sfzCount": 1,
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "0f07e9cf3a2032aed3c78147d28a5c1a5e86bccce05f643c22e41f2cae2f44ce",
+    "flacCount": 0
+  },
+  {
+    "id": "meta-steel-guitar",
+    "title": "Meta Steel Guitar",
+    "creator": "Meta Creative Audio",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "steel-string acoustic guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://github.com/facebookincubator/Meta-open-sound/releases/tag/meta-steel-guitar-v1.0.0",
+    "homepage": "https://github.com/facebookincubator/Meta-open-sound/tree/main/systems/instruments/meta-steel-guitar",
+    "url": "https://github.com/facebookincubator/Meta-open-sound/releases/download/meta-steel-guitar-v1.0.0/meta-open-sound-meta-steel-guitar-wav.zip",
+    "format": "zip",
+    "notes": "Chromatic recordings on six steel strings, E2 to C6, with three dynamics. 24-bit, 48 kHz recordings with an SFZ map.",
+    "sha256": "caaa8a9c07217f4a82d1dfd9f5657c286155464b66bf4dd27797811c2558a909",
+    "bytes": 663385210,
+    "wavCount": 375,
+    "sfzCount": 1,
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "2d11c496c8bbe4aa928f759d690318ba63d231d6a8c1b79195d1782a8b5efb98",
+    "flacCount": 0
+  },
+  {
+    "id": "freepats-world-percussion",
+    "title": "World Percussion",
+    "creator": "FreePats and Versilian Studios",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "cajón",
+      "bongos",
+      "egg shaker",
+      "tambourine",
+      "handclap",
+      "claves",
+      "castanets",
+      "conga",
+      "maracas",
+      "darbuka"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html",
+    "homepage": "https://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html",
+    "url": "https://github.com/freepats/world-percussion/releases/download/2020-09-05/WorldPercussion-SFZ+WAV-20200905.7z",
+    "format": "7z",
+    "notes": "Round robins across MIDI keys 48 to 71. The bank is CC0. Exclude picture.jpg, licensed separately under CC BY 4.0.",
+    "sha256": "71a17639bd1884e9a1698de6f801770931e848e41b99a35aa6763f5a876663b2",
+    "bytes": 8749854,
+    "wavCount": 240,
+    "sfzCount": 1,
+    "licenseFiles": [
+      "WorldPercussion SFZ+WAV-20200905/LICENSE.txt"
+    ],
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "20ebc492fd421662e346084f1b2d092bb70386545ba55440bd35d7d7d749ed4d",
+    "flacCount": 0
+  },
+  {
+    "id": "freepats-timpani",
+    "title": "Timpani",
+    "creator": "FreePats and Versilian Studios",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "timpani"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Percussion/orchestral-percussion.html",
+    "homepage": "https://freepats.zenvoid.org/Percussion/orchestral-percussion.html",
+    "url": "https://github.com/freepats/timpani/releases/download/2024-08-10/Timpani-SFZ+WAV-20240810.7z",
+    "format": "7z",
+    "notes": "A two-take SFZ mapping of selected Versilian Community Sample Library recordings. Covers MIDI keys 36 to 60.",
+    "sha256": "1160f299656e27867822fe6858f139bcf12c705fa61844b6fb4c9074c254e786",
+    "bytes": 15723540,
+    "wavCount": 21,
+    "sfzCount": 1,
+    "licenseFiles": [
+      "Timpani SFZ+WAV-20240810/LICENSE.txt"
+    ],
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "8eca77b8a938dba17a73204f27015ed2667854a2bf63cc0376ce3378b3bd89ab",
+    "flacCount": 0
+  },
+  {
+    "id": "freepats-synth-percussion",
+    "title": "Synthesizer Percussion",
+    "creator": "FreePats",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "kick",
+      "snare",
+      "hi-hat",
+      "cymbal",
+      "tom",
+      "clap",
+      "shaker",
+      "claves"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Percussion/electric-percussion.html",
+    "homepage": "https://freepats.zenvoid.org/Percussion/electric-percussion.html",
+    "url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SFZ-20220718.7z",
+    "format": "7z",
+    "notes": "Electronic kit made with Yoshimi and Geonkick. MIDI keys 48 to 66 include paired kicks, snares and toms.",
+    "sha256": "dbb2e5bb8268022fffa6dcc3d11a93368316038bf3ae81a965c58e9d490ed23b",
+    "bytes": 1853650,
+    "wavCount": 21,
+    "sfzCount": 1,
+    "licenseFiles": [
+      "SynthesizerPercussion-SFZ-20220718/LICENSE"
+    ],
+    "licenseFileSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "ea2e9764716abd365615b0e5ed96e19c290067d4f79e92d943071d331d7fe99c",
+    "flacCount": 0
+  },
+  {
+    "id": "osiris-piano",
+    "title": "Osiris Piano",
+    "creator": "Karoryfer Samples and Versilian Studios",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "piano"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-osiris-piano",
+    "url": "https://github.com/sfzinstruments/Osiris_Piano/releases/download/v0.925/Osiris_Piano_0925.zip",
+    "format": "zip",
+    "notes": "Soft piano attacks and long tails from several microphone positions. The full control panel requires Sforzando 1.981 or newer.",
+    "sha256": "54ef210b671ea38c4e77291714b5376af28f35803f7c1338737d0f402de02768",
+    "bytes": 458671376,
+    "wavCount": 0,
+    "sfzCount": 74,
+    "flacCount": 1242,
+    "licenseFiles": [
+      "Osiris Piano/license"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "876a18f3652d481040645b3ed66f32e5a8bc13c85d53f4c53877762c343323bc",
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "big-little-bass",
+    "title": "Big Little Bass",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "bass"
+    ],
+    "instruments": [
+      "bass guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-big-little-bass",
+    "url": "https://github.com/sfzinstruments/karoryfer.big-little-bass/releases/download/v1.000/Big_Little_Bass_1000.zip",
+    "format": "zip",
+    "notes": "Most notes come from above the 12th fret on a hollowbody bass. The short vibrating length gives each hit a rounded thump.",
+    "sha256": "f35d877f29853e027190e36cc3fdd8d59f3f54e65c8bbe320530087a10cbb4d9",
+    "bytes": 263554264,
+    "wavCount": 440,
+    "sfzCount": 18,
+    "licenseFiles": [
+      "LICENSE",
+      "readme.txt"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "a9f66069d86f2285a74cd87ee2394e2a639a8c0badfbe463dad84778a1a4af36",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "black-and-blue-basses",
+    "title": "Black And Blue Basses",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "bass"
+    ],
+    "instruments": [
+      "bass guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-black-and-blue-basses",
+    "url": "https://github.com/sfzinstruments/karoryfer.black-and-blue-basses/releases/download/v1.002/Black_And_Blue_Basses_1002.zip",
+    "format": "zip",
+    "notes": "Two five-string basses pair a hollowbody played fingerstyle with a solidbody played with a pick.",
+    "sha256": "cf77fc782abf996826fe75cfd948d356968de7c8b967c471c6a433835d2b4f55",
+    "bytes": 1008690586,
+    "wavCount": 2208,
+    "sfzCount": 64,
+    "licenseFiles": [
+      "license"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "782347bc9879743601fe00dfece82b2010d7295992301fa4ff79ad96af3a356f",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "big-rusty-drums",
+    "title": "Big Rusty Drums",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "drum kit",
+      "snare drum",
+      "floor tom",
+      "cymbals"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-big-rusty-drums",
+    "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/releases/download/v1.100/Big_Rusty_Drums_1100.zip",
+    "format": "zip",
+    "notes": "Sticks, brushes and mallets on a Polish kit. Try the snare with a tambourine or a small tom resting on the head.",
+    "sha256": "d4a9990acd19376d91ce446dae415c81428728b5adebb6a88eddbb3a6aac8744",
+    "bytes": 619600370,
+    "wavCount": 100,
+    "sfzCount": 347,
+    "flacCount": 4366,
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "8840e4be8efc2a2ae81858d2a22ee69eb50610f0b5254559d29372f3eeeda54a",
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "unruly-drums",
+    "title": "Unruly Drums",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "drum kit",
+      "snare drum",
+      "bass drum",
+      "hi-hat"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-unruly-drums",
+    "url": "https://github.com/sfzinstruments/karoryfer.unruly-drums/releases/download/v1.100/Unruly_Drums_1100.zip",
+    "format": "zip",
+    "notes": "Three snare sizes run from 13 to 22 inches. Even the kick has snare wires. Brushes include stirs and flutters.",
+    "sha256": "8d8d8075570088658cfce5de6cc6df1fa1340cac9ec808da130e19b1463b1f90",
+    "bytes": 676343466,
+    "wavCount": 241,
+    "sfzCount": 433,
+    "flacCount": 5624,
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "c5a59eaa0ea4222a367028074e7d4424b4256cd425b59643507eae7f39f73a96",
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "swirly-drums",
+    "title": "Swirly Drums",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "drum kit",
+      "cowbell",
+      "darbuka",
+      "djembe",
+      "bongos",
+      "cajon"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-swirly-drums",
+    "url": "https://github.com/sfzinstruments/karoryfer.swirly-drums/releases/download/v1.104/Swirly.Drums_1104.zip",
+    "format": "zip",
+    "notes": "All brushes. Try the changing hi-hat openings over a cajon kick, then add a snare stir.",
+    "sha256": "dbeb1ad04052da1bada490ced8cc7d9fdd3b21ea90f7c6020269968b70f836c3",
+    "bytes": 868594745,
+    "wavCount": 4796,
+    "sfzCount": 152,
+    "licenseFiles": [
+      "license"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "3a6ce5cb1f44c2ead33dc766aa61031b729f3db0b8e0a08e33e684d4f5918244",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "frankensnare",
+    "title": "Frankensnare",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "snare drum",
+      "handclaps",
+      "tambourine"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-frankensnare",
+    "url": "https://github.com/sfzinstruments/karoryfer.frankensnare/releases/download/v2.100/Frankensnare_2100.zip",
+    "format": "zip",
+    "notes": "Layer snares of different sizes and materials, or add the sympathetic buzz of six snares responding to one kick.",
+    "sha256": "03defbfbc5232a5eafa69e839e43b33f8e0746ea9a098fc2b4f411e8112a732a",
+    "bytes": 365639598,
+    "wavCount": 96,
+    "sfzCount": 309,
+    "flacCount": 3484,
+    "licenseFiles": [
+      "license"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "f8ac8cb6909a80565931b7906e40f96de62e35821bec0f17b94b2820565d31ad",
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "sneakybass",
+    "title": "Sneakybass",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "bass",
+      "strings"
+    ],
+    "instruments": [
+      "double bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-sneakybass",
+    "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/releases/download/v1.000/Sneakybass_v1.000.zip",
+    "format": "zip",
+    "notes": "Soft pizzicato on an Otto Rubner bass with ghost notes, finger movement, mutes and releases.",
+    "sha256": "df57ef935f2d006d83f898f615893cd2e9f93d00d01fb03921c54cd6dd5014dd",
+    "bytes": 340462855,
+    "wavCount": 660,
+    "sfzCount": 27,
+    "licenseFiles": [
+      "Sneakybass/readme.txt"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "6506b29e5f8b26cfb05405620e08eab5b10d8877d8a12f27a8d142b022bad231",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "black-and-green-guitars",
+    "title": "Black And Green Guitars",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "electric guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-black-and-green-guitars",
+    "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
+    "format": "zip",
+    "notes": "Two hollowbody electrics with staccato, plucks and feedback. Green adds hammer-ons and black adds notes plucked behind the bridge.",
+    "sha256": "ba95221d32fb6386c5d0a0799b93904fd55520aca017c5f121da290075c140c0",
+    "bytes": 481838512,
+    "wavCount": 1776,
+    "sfzCount": 71,
+    "licenseFiles": [
+      "LICENSE",
+      "readme.txt"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "a810612ef7df8e0180e5f53aa6d2fff11fac104e8e12298e4ec328e71d0adea7",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "horse-pulse",
+    "title": "Horse Pulse",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "strings",
+      "bass"
+    ],
+    "instruments": [
+      "bass tagelharpa"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-horse-pulse",
+    "url": "https://github.com/sfzinstruments/Karoryfer.HorsePulse/releases/download/v1.000/Karoryfer_Horse_Pulse_1000.zip",
+    "format": "zip",
+    "notes": "Five ways to pluck a low tagelharpa, from soft scrapes to nail strikes and flams. Up to six round robins for repeated pulses.",
+    "sha256": "52157e831b82e0b1c512abda701f9133b8cd415b42a696b4d9b133946fa2e458",
+    "bytes": 147505176,
+    "wavCount": 559,
+    "sfzCount": 14,
+    "licenseFiles": [
+      "readme.txt"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "93243099ed05afc09fc5bf05721d69c8dde2fe7e23b619255fb5920597d834df",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "virtuosity-drums",
+    "title": "Virtuosity Drums",
+    "creator": "Versilian Studios and Karoryfer Samples",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "drum kit",
+      "jazz drums",
+      "General MIDI percussion"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://versilian-studios.com/virtuosity-drums",
+    "url": "https://github.com/sfzinstruments/virtuosity_drums/releases/download/v0.925/Virtuosity_Drums_v0.925.zip",
+    "format": "zip",
+    "notes": "Austin McMahon plays a Boston shop's house kit with sticks. Blend six microphone positions for a live jazz sound.",
+    "sha256": "c6c5d0fe11a394e94be3146a950c3377ec102cb57d189d5a23cec26183d1963a",
+    "bytes": 1227151376,
+    "wavCount": 1468,
+    "sfzCount": 419,
+    "flacCount": 3390,
+    "licenseFiles": [
+      "LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "9d856a1ad70d4cc235f56a6821f0168e31571f60d8631116118267f70df9ca56",
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "the-hat-with-the-phat",
+    "title": "The Hat With The Phat",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "hi-hat",
+      "ride cymbal"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-the-hat-with-the-phat",
+    "url": "https://github.com/sfzinstruments/Karoryfer.TheHatWithThePhat/releases/download/v1.001/The.Hat.With.The.Phat.bank.zip",
+    "format": "zip",
+    "notes": "Two rides form a giant hi-hat. Six opening levels, bow, edge and bell hits, splashes and clutch sounds. The publisher's free library index updates the older GPL notice to CC0.",
+    "sha256": "55a64a4b96071d4cc38c8f491de6a7b6bc3673b4ecfdc4a6929502a468285fbd",
+    "bytes": 666069141,
+    "wavCount": 712,
+    "sfzCount": 53,
+    "licenseFiles": [
+      "readme.txt"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "8c5175da40ca108cb6f9c3db843582f6efc9621fd0208894d77c30697717484b",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "caveman-cosmonaut",
+    "title": "Caveman Cosmonaut",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "synth",
+      "keys"
+    ],
+    "instruments": [
+      "transistor organ",
+      "synthesizer"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-caveman-cosmonaut",
+    "url": "https://github.com/sfzinstruments/karoryfer.caveman-cosmonaut/releases/download/v1.001/Karoryfer.Caveman_Cosmonaut.v1.001.zip",
+    "format": "zip",
+    "notes": "A 1983 Unitra B 11 organ supplies buzzy lead tones and tremolo waves for pads, drones and basses.",
+    "sha256": "e494eb1656b9d637473a9782b68dacc33ea7edc535369965d333c4db5fb3fe21",
+    "bytes": 97546345,
+    "wavCount": 370,
+    "sfzCount": 29,
+    "licenseFiles": [
+      "Caveman_Cosmonaut/readme.txt",
+      "Caveman_Cosmonaut/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "6f2253d23d38a065a6b9e4a4e6ac4fa4ba18347ce708f5f468bd61dd4ab200a8",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "squidpipes",
+    "title": "Squidpipes",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "woodwinds",
+      "fx"
+    ],
+    "instruments": [
+      "bagpipes"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-squidpipes",
+    "url": "https://github.com/sfzinstruments/karoryfer.squidpipes/releases/download/v1.001/karoryfer.squidpipes-v1.001.zip",
+    "format": "zip",
+    "notes": "A deliberately unruly fantasy bagpipe with chromatic drones and separate clean and dirty notes.",
+    "sha256": "0f8406e72e673209ad92274dbd57ece869d802a420ec0535092e87f63ff2921b",
+    "bytes": 44187394,
+    "wavCount": 420,
+    "sfzCount": 15,
+    "licenseFiles": [
+      "karoryfer.squidpipes-master/readme.md",
+      "karoryfer.squidpipes-master/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "69ab034e102cba1df090bc057c671cc31ded1bb910135f4ae09b2c5e41392373",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "gogodze-phu-vol-ii",
+    "title": "Gogodze Phu Vol II",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "drum kit",
+      "hi-hat",
+      "snare drum",
+      "toms"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-gogodze-phu-vol-ii",
+    "url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-ii/releases/download/v1.001/Karoryfer_Gogodze_Phu_vol_II.v1.001.zip",
+    "format": "zip",
+    "notes": "Damped toms and a dry kit captured with seven microphones. Change the balance for a narrow vintage sound or a more open mix.",
+    "sha256": "3ff7728f82001af2144e42d94c29770cded57389018e27d4a281f1a0496f7d49",
+    "bytes": 139517148,
+    "wavCount": 1701,
+    "sfzCount": 94,
+    "licenseFiles": [
+      "Gogodze_Phu_vol_II/readme.txt",
+      "Gogodze_Phu_vol_II/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "0d5fa710b009ac694355c435e01364331c988f53579daaadfc3722759b45c7c1",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "gogodze-phu-vol-i",
+    "title": "Gogodze Phu Vol I",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "bobobo drums",
+      "cajon"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-gogodze-phu-vol-i",
+    "url": "https://github.com/sfzinstruments/karoryfer.gogodze-phu-vol-i/releases/download/v1.001/Karoryfer.Gogodze_Phu_vol_I.v1.001.zip",
+    "format": "zip",
+    "notes": "Five peg-tuned Ghanaian drums alongside a cajon recorded in Poland. The cajon has dynamic and condenser microphone signals.",
+    "sha256": "ff33fb8ba5495990a1d57a9f84031bf47158ef1b7c18b0b11307f1a8e6238be4",
+    "bytes": 31249753,
+    "wavCount": 544,
+    "sfzCount": 21,
+    "licenseFiles": [
+      "Gogodze_Phu_vol_I/readme.txt",
+      "Gogodze_Phu_vol_I/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "355f1b43a43c17789231a731464a566afab0ce4fd87483c6e6359a4db12899f0",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "bear-sax",
+    "title": "Bear Sax",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "woodwinds"
+    ],
+    "instruments": [
+      "baritone saxophone"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-bear-sax",
+    "url": "https://github.com/sfzinstruments/karoryfer.bear-sax/releases/download/v1.004/Karoryfer.Bear_Sax.v1.004.zip",
+    "format": "zip",
+    "notes": "A 1926 Conn baritone sax with subtone, growls, staccato, layered sustains and mechanical key noises.",
+    "sha256": "66c28ea361c86943b2e2bcda6ca48cf105fec4f60a8f40e7c6bbf584be45c654",
+    "bytes": 131505201,
+    "wavCount": 755,
+    "sfzCount": 48,
+    "licenseFiles": [
+      "Bear_Sax/readme - real.txt",
+      "Bear_Sax/readme.txt",
+      "Bear_Sax/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "4e48d87c01a6e336f83d6f0f36b79f15f74e62fe6eaca62531b46e86973ada30",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "war-tuba",
+    "title": "War Tuba",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "brass"
+    ],
+    "instruments": [
+      "tuba"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-war-tuba",
+    "url": "https://github.com/sfzinstruments/karoryfer.war-tuba/releases/download/v1.002/Karoryfer_War_Tuba_v1002.zip",
+    "format": "zip",
+    "notes": "B-flat tuba with short and sustained notes, valve sounds and vocal effects. Includes ensemble mappings.",
+    "sha256": "4f0b065c18b89111df4281df34c5120cd2d5b9a0c6b316835ec08d7891fd88d9",
+    "bytes": 109135588,
+    "wavCount": 1443,
+    "sfzCount": 77,
+    "licenseFiles": [
+      "War_tuba/readme.txt",
+      "War_tuba/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "a8fbdf5a080d68ffc79fc5efa1d8572ccc51c58696034471a9b0c7a3fe3cfe89",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "meatbass",
+    "title": "Meatbass",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "bass",
+      "strings"
+    ],
+    "instruments": [
+      "double bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-meatbass",
+    "url": "https://github.com/sfzinstruments/karoryfer.meatbass/releases/download/v1.001/Karoryfer.Meatbass.v1.001.zip",
+    "format": "zip",
+    "notes": "A 1958 Otto Rubner double bass, bowed and plucked, with percussive hits and looped sustain variants.",
+    "sha256": "bc053061d4f39fb76ba56bc1f323efa228d1f63757c331738812479bcf04fe96",
+    "bytes": 255425351,
+    "wavCount": 536,
+    "sfzCount": 39,
+    "licenseFiles": [
+      "Meatbass/readme.txt",
+      "Meatbass/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "23ad41a22416126bfdeba85b3178ca328715ecac0a73abcd127c490de21aedbc",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "bigcat-cello",
+    "title": "Karoryfer x bigcat cello",
+    "creator": "Karoryfer Samples and bigcat instruments",
+    "family": [
+      "strings"
+    ],
+    "instruments": [
+      "cello"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-karoryfer-x-bigcat-cello",
+    "url": "https://github.com/sfzinstruments/karoryfer-bigcat.cello/releases/download/v1.001/Karoryfer_Bigcat_cello.v1.001.zip",
+    "format": "zip",
+    "notes": "Kamila Borowiak plays without vibrato. Close-miked sustains, staccato, pizzicato, harmonics and slides. CC0 covers WAV and SFZ. Kontakt scripts have separate terms.",
+    "sha256": "f340e2afc161de70b0484cda964f2e17e5b0c1e271fc18ade6a21bd0cc3c5e22",
+    "bytes": 132605500,
+    "wavCount": 479,
+    "sfzCount": 39,
+    "licenseFiles": [
+      "Karoryfer_Bigcat_cello/readme.txt",
+      "Karoryfer_Bigcat_cello/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "d7da4db969824a6b04f07f9d9931eb38db3706b88a7a6b68b6e78073fe1c4063",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "string-cyborgs",
+    "title": "String Cyborgs",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "synth",
+      "strings"
+    ],
+    "instruments": [
+      "synthesizer",
+      "cello",
+      "double bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-string-cyborgs",
+    "url": "https://github.com/sfzinstruments/karoryfer.string-cyborgs/releases/download/v1.001/Karoryfer.String_Cyborgs.v1.001.zip",
+    "format": "zip",
+    "notes": "Bowed cello and double bass recordings supply the oscillators for three synths with detuning and filters.",
+    "sha256": "92974bfef97c7dfc0e50abb9a262d6d39b8551efa5750b5fce5a62cb532da3e2",
+    "bytes": 63765812,
+    "wavCount": 224,
+    "sfzCount": 35,
+    "licenseFiles": [
+      "String_Cyborgs/readme.txt",
+      "String_Cyborgs/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "43ce698dfd565ba32095b9de6ad86cac9bc3fb1db78ac1a4d368b609d4c27dab",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "weresax",
+    "title": "Weresax",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "woodwinds",
+      "synth"
+    ],
+    "instruments": [
+      "alto saxophone",
+      "simulated accordion"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-weresax",
+    "url": "https://github.com/sfzinstruments/karoryfer.weresax/releases/download/v1.003/Karoryfer.Weresax.v.1.003.zip",
+    "format": "zip",
+    "notes": "Chromatic alto sax with two microphone signals and adjustable vibrato. An alternate patch turns the same reeds into an accordion.",
+    "sha256": "916dcb44b2ec8f03a3578c374dd1f1fdaa43e9e0264d921f65da2a339539d2ba",
+    "bytes": 197565664,
+    "wavCount": 256,
+    "sfzCount": 13,
+    "licenseFiles": [
+      "Weresax/LICENSE",
+      "Weresax/readme.txt"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "13b65cdeb56a38196c2162c1cd1eac0a56fdd693115fa4c18862f1056eb42953",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "scarypiano",
+    "title": "Scarypiano",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "keys",
+      "fx"
+    ],
+    "instruments": [
+      "processed piano"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-scarypiano",
+    "url": "https://github.com/sfzinstruments/karoryfer.scarypiano/releases/download/v1.002/Karoryfer.Scarypiano.v1.002.zip",
+    "format": "zip",
+    "notes": "University of Iowa piano recordings processed for horror scoring. Three voices range from hollow attacks to long distorted tails.",
+    "sha256": "559170a198932aeb41d1eb255e48b920f0479efd425e01295ad449a7d6e5c625",
+    "bytes": 359098429,
+    "wavCount": 430,
+    "sfzCount": 1,
+    "licenseFiles": [
+      "Scarypiano/readme.txt",
+      "Scarypiano/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "062b996d85bb5ae99050c666d7528869420136768a325b4da19d6052c88cf185",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "shinyguitar",
+    "title": "Shinyguitar",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "archtop guitar",
+      "electric guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-shinyguitar",
+    "url": "https://github.com/sfzinstruments/karoryfer.shinyguitar/releases/download/v1.002/Karoryfer.Shinyguitar.v1.002.zip",
+    "format": "zip",
+    "notes": "Blend the pickup with a microphone on the same black archtop. Includes muted strings, releases and body percussion.",
+    "sha256": "23cf4030cbf9ce9e2c84d7cbb1c022fbca124bfff0ad118a14eda7cf6c921d7b",
+    "bytes": 368411844,
+    "wavCount": 846,
+    "sfzCount": 16,
+    "licenseFiles": [
+      "Shinyguitar/readme.txt",
+      "Shinyguitar/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "475d448fd254040f43e2583f884b53624ecdb1465e4ec65a97dcc275888fefa1",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "pastabass",
+    "title": "Pastabass",
+    "creator": "Karoryfer Samples and Space Coyote",
+    "family": [
+      "bass",
+      "guitars"
+    ],
+    "instruments": [
+      "bass guitar",
+      "baritone guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-pastabass",
+    "url": "https://github.com/sfzinstruments/karoryfer.pastabass/releases/download/v1.101/Karoryfer.Pastabass.v1.101.zip",
+    "format": "zip",
+    "notes": "A Squier Bass VI recorded by Space Coyote. Compare roundwound twang with muted, picked and fingered flatwound sounds.",
+    "sha256": "df2bf12256e24bb3407d204105365cf29f4b8d90211225ee1a9d507f0670805c",
+    "bytes": 315271331,
+    "wavCount": 766,
+    "sfzCount": 13,
+    "licenseFiles": [
+      "Pastabass/readme.txt",
+      "Pastabass/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "27bdfbeb6096631a37ea90748bda6a32c1a4b4fb3c34a45fc536c827095cb14a",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "growlybass",
+    "title": "Growlybass",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "bass"
+    ],
+    "instruments": [
+      "bass guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-growlybass",
+    "url": "https://github.com/sfzinstruments/karoryfer.growlybass/releases/download/v1.002/Karoryfer.Growlybass.v1.002.zip",
+    "format": "zip",
+    "notes": "A hard-plucked Squier Jazz Bass with audible fret rattle, extra low notes, short attacks and scrapes.",
+    "sha256": "b92dca75494fa39d6e8d8b8addaabfe70c5aaa59b5f9a0f624be6de51a2374bc",
+    "bytes": 167454256,
+    "wavCount": 380,
+    "sfzCount": 7,
+    "licenseFiles": [
+      "Growlybass/readme.txt",
+      "Growlybass/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "8fae67f350c831b18968a151dd1786d02d98ea247dcfbdef81d63f3085616e3e",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "swagbass",
+    "title": "Swagbass",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "bass"
+    ],
+    "instruments": [
+      "bass guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-swagbass",
+    "url": "https://github.com/sfzinstruments/karoryfer.swagbass/releases/download/v1.001/Karoryfer.Swagbass.v1.001.zip",
+    "format": "zip",
+    "notes": "Long-scale electric bass with old flatwounds and active electronics, tuned down to low A for hip-hop and R&B.",
+    "sha256": "4b4db964413be99a597da246651961e1c4dbb0004db49daccd11387c5f9a535a",
+    "bytes": 144579232,
+    "wavCount": 341,
+    "sfzCount": 5,
+    "licenseFiles": [
+      "Swagbass/readme.txt",
+      "Swagbass/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "24c45becdd49775e5d8402fee2bad9136e7d061927be6fdd91be505c6c8c989a",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "fashionbass",
+    "title": "Fashionbass",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "bass"
+    ],
+    "instruments": [
+      "bass guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-fashionbass",
+    "url": "https://github.com/sfzinstruments/karoryfer.fashionbass/releases/download/v1.001/Karoryfer.Fashionbass.v1.001.zip",
+    "format": "zip",
+    "notes": "Direct neck pickup with roundwounds in fifths tuning. Five velocity layers, three round robins and separate release noises.",
+    "sha256": "3beaa956b8ff97d9f0e7f31d263453fe113a2d07d4be99146b3590c8f5dd5442",
+    "bytes": 316328061,
+    "wavCount": 426,
+    "sfzCount": 4,
+    "licenseFiles": [
+      "Fashionbass/readme.txt",
+      "Fashionbass/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "9facc119b9b7078a6e05e74cb724fe5a701d68462a3452628a63f8ba3d375f87",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "emilyguitar",
+    "title": "Emilyguitar",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "electric guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-emilyguitar",
+    "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/releases/download/v1.001/Karoryfer.Emilyguitar.v1.001.zip",
+    "format": "zip",
+    "notes": "An Epiphone with heavy flatwounds. Alternate mappings spread barre chords and unison voices across the stereo field.",
+    "sha256": "ffef3b28972763820bee73660a25cf47ea6e13b184342fd5d325a5631598cacb",
+    "bytes": 103484350,
+    "wavCount": 323,
+    "sfzCount": 6,
+    "licenseFiles": [
+      "Emilyguitar/readme.txt",
+      "Emilyguitar/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "faf83664751214e1ac0ffd31f096ea80ea0d72a2154f17469f27f832545383e5",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "ergo-eub",
+    "title": "Ergo EUB",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "bass",
+      "strings"
+    ],
+    "instruments": [
+      "electric upright bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-ergo-eub",
+    "url": "https://github.com/sfzinstruments/karoryfer.ergo/releases/download/v1.001/Karoryfer.Ergo_EUB.v1.001.zip",
+    "format": "zip",
+    "notes": "An electric upright played with bow and fingers, tuned down to the E below a standard bass. Includes tuned kicks made from the low notes.",
+    "sha256": "21202ec315d0f2cffabc7453dafed24451d27657929d4d90860c85f55e42e049",
+    "bytes": 200612492,
+    "wavCount": 398,
+    "sfzCount": 2,
+    "licenseFiles": [
+      "Ergo_EUB/ergo/readme.txt",
+      "Ergo_EUB/LICENSE",
+      "Ergo_EUB/readme.txt"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "ed9aa4f8e7dec853844d2ed3d83a165a2fe7c2bc2c33a9642311b703df526f46",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "cowsynth",
+    "title": "Cowsynth",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "synth",
+      "woodwinds"
+    ],
+    "instruments": [
+      "bagpipes",
+      "synthesizer"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-cowsynth",
+    "url": "https://github.com/sfzinstruments/karoryfer.cowsynth/releases/download/v1.001/Karoryfer.Cowsynth.v1.001.zip",
+    "format": "zip",
+    "notes": "Medieval-style bagpipes supply natural and retuned oscillators. Try the drones, organ patches and layered unisons.",
+    "sha256": "2c80a928db69280d3f8f4d066383c9f6adc0d8ba086c6f1a1abe2c5eaa5fc239",
+    "bytes": 14072509,
+    "wavCount": 40,
+    "sfzCount": 17,
+    "licenseFiles": [
+      "Cowsynth/readme.txt",
+      "Cowsynth/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "8bd712ee9ce2cc558ea1be37870dc9dabadae2960d4d136409909f23d5e788a7",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "zamenhof-error",
+    "title": "Zamenhof Stickmusterstuch Error",
+    "creator": "Ludwik Zamenhof and Karoryfer Samples",
+    "family": [
+      "fx",
+      "percussion"
+    ],
+    "instruments": [
+      "glitch",
+      "electronic percussion"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/zamenhof-stickmusterstuch-error",
+    "url": "https://github.com/sfzinstruments/zamenhof_stickmusterstuch_error/releases/download/v1.000/Zamenhof_Stickmusterstuch_Error.Eins_and_Zwei.v1.000.zip",
+    "format": "zip",
+    "notes": "Two sets of digital clicks, loops, noise and one-shots processed with pitch shifts, stretching and a Kaoss Pad. Use the WAV and SFZ files.",
+    "sha256": "2aa67969c57eec81b4af43773686dbb4db32423a2fa4e5146a5dc6e276948ea7",
+    "bytes": 79010316,
+    "wavCount": 170,
+    "sfzCount": 2,
+    "licenseFiles": [
+      "Zamenhof_Stickmusterstuch_Error/LICENSE.txt"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "67407105803534ca9d90f3e6adc74b48e32b4eb777d90d9afacfd3c5660b5cf9",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "272-merry-orks",
+    "title": "272 Merry Orks",
+    "creator": "Karoryfer Samples",
+    "family": [
+      "vocals"
+    ],
+    "instruments": [
+      "death metal vocals",
+      "growls"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/free-272-merry-orks",
+    "url": "https://github.com/sfzinstruments/karoryfer.272-merry-orks/releases/download/v1.001/Karoryfer.272_Merry_Orks.v1.001.zip",
+    "format": "zip",
+    "notes": "Growled vowels, consonants, diphthongs, exclamations and phrases. This standalone sample set is separate from the excluded Marie Ork voice bank.",
+    "sha256": "c5151c24a57fddfc3997d52df3506bbfceaf4ed897fc587ee4190ba79886c427",
+    "bytes": 40439723,
+    "wavCount": 272,
+    "sfzCount": 3,
+    "licenseFiles": [
+      "272_Merry_Orks/readme.txt",
+      "272_Merry_Orks/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "53752006eef2838168bca0888da255a190147c95c71a5328de0d87b1e1e50bad",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "smolken-double-bass",
+    "title": "D. Smolken's first double bass library",
+    "creator": "D. Smolken",
+    "family": [
+      "bass",
+      "strings"
+    ],
+    "instruments": [
+      "double bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://shop.karoryfer.com/pages/free-samples",
+    "homepage": "https://shop.karoryfer.com/pages/d-smolkens-double-bass",
+    "url": "https://github.com/sfzinstruments/dsmolken.double-bass/releases/download/v1.001/DSmolken.double_bass.v1.001.zip",
+    "format": "zip",
+    "notes": "An early sampling session on the same double bass later featured in Meatbass. Includes SFZ mappings.",
+    "sha256": "380986bb52ee6b6469d28e9089792a3ed37cbd163fe5a19160bf4f98785e7ccb",
+    "bytes": 265232156,
+    "wavCount": 401,
+    "sfzCount": 3,
+    "licenseFiles": [
+      "dsmolken_double_bass/readme.txt",
+      "dsmolken_double_bass/LICENSE"
+    ],
+    "rightsNote": "The publisher explicitly supersedes older notices for its free libraries. Marie Ork and non-SFZ software are excluded.",
+    "reviewed": "2026-12-15",
+    "inventorySha256": "58ac43763e708dd81d4b0197fdb2deed369c0e4c650fd79e419e645fdfc9300b",
+    "flacCount": 0,
+    "evidencePageSha256": "c43331b10ba794328276c6c6e37777a0cc5a691b93539eb097ac5be39410b60a"
+  },
+  {
+    "id": "freepats-water-glasses",
+    "title": "Glasses of water",
+    "creator": "FreePats",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "water glasses"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ChromaticPercussion/glass.html#Glass1",
+    "homepage": "https://freepats.zenvoid.org/ChromaticPercussion/glass.html",
+    "url": "https://freepats.zenvoid.org/ChromaticPercussion/Glass/Glass-SFZ+FLAC-20191227.7z",
+    "format": "7z",
+    "notes": "Tuned glasses recorded with a condenser microphone. Try repeated strikes around A4 to G6.",
+    "licenseFiles": [
+      "Glass-SFZ+FLAC-20191227/cc0.txt",
+      "Glass-SFZ+FLAC-20191227/readme.txt"
+    ],
+    "bytes": 11024052,
+    "sha256": "09e79458e42a435df93a554c90f61082270bb3baf5df7051f4dcaf09aaac9b9a",
+    "wavCount": 0,
+    "flacCount": 152,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "3607bb98c2c8654efca735b7a37d4f18ad0c957d84931de5b1a8efb7453b0872",
+    "evidencePageSha256": "99754cc9fc5658827aa6d3feaf4b904c1101be8a73507a7ec095179ac4d6d0f3",
+    "noticeHashes": {
+      "Glass-SFZ+FLAC-20191227/cc0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "Glass-SFZ+FLAC-20191227/readme.txt": "3cb830ac7515269f1e8190b21ce90cc2c986a1f2b6afa80948a3e6f3d1567e85"
+    }
+  },
+  {
+    "id": "freepats-hang",
+    "title": "Hang tuned in D minor",
+    "creator": "Mar, Gonzalo & Roberto (FreePats)",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "hang",
+      "handpan"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ChromaticPercussion/hang.html#HangDminor",
+    "homepage": "https://freepats.zenvoid.org/ChromaticPercussion/hang.html",
+    "url": "https://github.com/freepats/hang-D-minor/releases/download/2022-03-30/Hang-D-minor-SFZ+FLAC-20220330.7z",
+    "format": "7z",
+    "notes": "D minor handpan recorded in an auditorium. Only the notes of the physical instrument sound.",
+    "licenseFiles": [
+      "Hang-D-minor SFZ+FLAC-20220330/LICENSE.txt",
+      "Hang-D-minor SFZ+FLAC-20220330/README.txt"
+    ],
+    "bytes": 13478020,
+    "sha256": "dea56a898c88b838e37f92967fe0edfe41b1bd2aa16ed9a240e3f44efb525a5c",
+    "wavCount": 0,
+    "flacCount": 51,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "bbf219bf9d855b910de19b54afb07210471e4973dd6b7cf1b34dc5d018a8b71a",
+    "evidencePageSha256": "3abc9e69742efd9257ce1233ba31c30e71f867562c3f71ba31d054c66ee6df59",
+    "noticeHashes": {
+      "Hang-D-minor SFZ+FLAC-20220330/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "Hang-D-minor SFZ+FLAC-20220330/README.txt": "a16b2943cc2e21aca4f835f6c694b026439fbaf445d32962c4a3d148247e87b8"
+    }
+  },
+  {
+    "id": "freepats-tubular-bells",
+    "title": "Tubular Bells",
+    "creator": "Versilian Studios & FreePats",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "tubular bells",
+      "chimes"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ChromaticPercussion/tubular-bells.html#TB1",
+    "homepage": "https://freepats.zenvoid.org/ChromaticPercussion/tubular-bells.html",
+    "url": "https://github.com/freepats/tubular-bells1/releases/download/2024-11-30/TubularBells-SFZ+FLAC-20241130.7z",
+    "format": "7z",
+    "notes": "FreePats edit of the VCSL orchestral chimes with SFZ mapping.",
+    "licenseFiles": [
+      "TubularBells SFZ+FLAC-20241130/LICENSE.txt",
+      "TubularBells SFZ+FLAC-20241130/README.txt"
+    ],
+    "bytes": 14042014,
+    "sha256": "222d0cd92320525d4e3baafccfb37aa194ff71d8501b7fb878d6910abb8a25ec",
+    "wavCount": 0,
+    "flacCount": 19,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "43aff5e1ef4ed688e1034c4377ce2dc27ae012d88ac9a5f968b81fc3b973472b",
+    "evidencePageSha256": "4e58d2d60aa8c464d2a7d142c969ae4874a37a5a04bb8295b935635daeed3c23",
+    "noticeHashes": {
+      "TubularBells SFZ+FLAC-20241130/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "TubularBells SFZ+FLAC-20241130/README.txt": "05cf8773c5e3cdfd71fc963c27c47714e3c4e654c79202ad5950b97f0edb4b8e"
+    }
+  },
+  {
+    "id": "freepats-xylophone",
+    "title": "Xylophone",
+    "creator": "Versilian Studios & FreePats",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "xylophone"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ChromaticPercussion/xylophone.html#Xylophone1",
+    "homepage": "https://freepats.zenvoid.org/ChromaticPercussion/xylophone.html",
+    "url": "https://freepats.zenvoid.org/ChromaticPercussion/Xylophone1/Xylophone-MediumMallets-SFZ+FLAC-20200706.tar.gz",
+    "format": "tar.gz",
+    "notes": "Medium mallets in two dynamics, edited from VCSL recordings.",
+    "licenseFiles": [
+      "Xylophone-MediumMallets-SFZ+FLAC-20200706/readme.txt"
+    ],
+    "bytes": 2450859,
+    "sha256": "a64f674a460cf8119c177626f41ee72f762e9314e082381601e13c2eada4acc0",
+    "wavCount": 0,
+    "flacCount": 18,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "d6feee6236311d342de476754b9984829ff1bf9c3a35eebcbdc67a07f0f84909",
+    "evidencePageSha256": "7ef7f04799046bbc3d4734c059770d839971c5339eba0022fcbc60e29afb4bfb",
+    "noticeHashes": {
+      "Xylophone-MediumMallets-SFZ+FLAC-20200706/readme.txt": "957aa4a7b3f4f01d5f9e085f629234d89a1606db4e6e069b3640c65834b05ee3"
+    }
+  },
+  {
+    "id": "freepats-rbx-picked",
+    "title": "Bass Guitar YR (Pick)",
+    "creator": "Andrea Biasior & FreePats",
+    "family": [
+      "bass"
+    ],
+    "instruments": [
+      "electric bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR",
+    "homepage": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+    "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+    "format": "7z",
+    "notes": "Picked Yamaha RBX electric bass.",
+    "licenseFiles": [
+      "PickedBassYR SFZ+FLAC-20190930/LICENSE.txt",
+      "PickedBassYR SFZ+FLAC-20190930/README.txt"
+    ],
+    "bytes": 2819607,
+    "sha256": "aa7650fc206a7ed83ecafa36a24572e1f4ea041938182b981bf111b99e1b8e85",
+    "wavCount": 0,
+    "flacCount": 13,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "dcf5fcf9b23e5748e9154ad4dfc9c5fa66ae66c5401d90ed0d44555bf6829802",
+    "evidencePageSha256": "9d014dc6ab6164cbda7f8683e34794cf4a8ecaaeb46a0e44e76240d29cf4b47f",
+    "noticeHashes": {
+      "PickedBassYR SFZ+FLAC-20190930/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "PickedBassYR SFZ+FLAC-20190930/README.txt": "5a5cba6c7c44bdebd3ca195e4e3077c477bbfbee7947a6a37da52b2249649c2f"
+    }
+  },
+  {
+    "id": "freepats-rbx-finger",
+    "title": "Bass Guitar YR (Fingerstyle)",
+    "creator": "Andrea Biasior & FreePats",
+    "family": [
+      "bass"
+    ],
+    "instruments": [
+      "electric bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR",
+    "homepage": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+    "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+    "format": "7z",
+    "notes": "Fingerstyle Yamaha RBX electric bass.",
+    "licenseFiles": [
+      "FingerBassYR SFZ+FLAC-20190930/LICENSE.txt",
+      "FingerBassYR SFZ+FLAC-20190930/README.txt"
+    ],
+    "bytes": 3252347,
+    "sha256": "36f87ec9eb086ef25050312522aacf71213c582f46989e0c5a12681304596587",
+    "wavCount": 0,
+    "flacCount": 12,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "9cbce6e8bbdd2bfc428b7474984fc031b4a5920b320bd52a6c9d7b7d3bc7f1ae",
+    "evidencePageSha256": "9d014dc6ab6164cbda7f8683e34794cf4a8ecaaeb46a0e44e76240d29cf4b47f",
+    "noticeHashes": {
+      "FingerBassYR SFZ+FLAC-20190930/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "FingerBassYR SFZ+FLAC-20190930/README.txt": "5a5cba6c7c44bdebd3ca195e4e3077c477bbfbee7947a6a37da52b2249649c2f"
+    }
+  },
+  {
+    "id": "freepats-fsbs-clean",
+    "title": "FSBS Electric Guitar Clean #1",
+    "creator": "FreePats",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "electric guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html#FSBS_Clean",
+    "homepage": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-clean/releases/download/2026-08-07/EGuitarFSBS-clean-SFZ+FLAC-20260807.7z",
+    "format": "7z",
+    "notes": "Clean amp processing on a Fender bridge pickup. Shares performances with the FSBS Direct bank.",
+    "licenseFiles": [
+      "EGuitarFSBS-clean SFZ+FLAC-20260807/LICENSE.txt",
+      "EGuitarFSBS-clean SFZ+FLAC-20260807/README.txt"
+    ],
+    "bytes": 123736791,
+    "sha256": "a929a3cbfc8289e325be56dab49f5fd560bbc3995c40b69f8f05caee380e8be3",
+    "wavCount": 0,
+    "flacCount": 122,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "452eac20eb3784f02a71152ce3ad968595dbefa0eb343d1e5bc4b3614f653e00",
+    "evidencePageSha256": "efc1defc6da588db952e6c3422791485e563e1fcfda255a63e0b8e741b8d391e",
+    "noticeHashes": {
+      "EGuitarFSBS-clean SFZ+FLAC-20260807/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "EGuitarFSBS-clean SFZ+FLAC-20260807/README.txt": "9d0f723bf48f9e0aae245360aed45eb4328f3f881cd6f34afe4eeabf66f09e43"
+    }
+  },
+  {
+    "id": "freepats-fsbs-jazz",
+    "title": "FSBS Electric Guitar Clean #2 (Jazz)",
+    "creator": "FreePats",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "electric guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html#FSBS_Jazz",
+    "homepage": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-jazz/releases/download/2026-08-07/EGuitarFSBS-jazz-SFZ+FLAC-20260807.7z",
+    "format": "7z",
+    "notes": "Jazz amp setting on the FSBS Direct takes. Alternate pick attacks at two dynamics.",
+    "licenseFiles": [
+      "EGuitarFSBS-jazz SFZ+FLAC-20260807/LICENSE.txt",
+      "EGuitarFSBS-jazz SFZ+FLAC-20260807/README.txt"
+    ],
+    "bytes": 65919794,
+    "sha256": "c584f2e176575ba78c2ae8f45e04309badd0c912e654582880dba3146715c688",
+    "wavCount": 0,
+    "flacCount": 122,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "e7e7d9703edc80c34b93bfce889448d794174bfb754ff4b7a29e668028bba7c4",
+    "evidencePageSha256": "efc1defc6da588db952e6c3422791485e563e1fcfda255a63e0b8e741b8d391e",
+    "noticeHashes": {
+      "EGuitarFSBS-jazz SFZ+FLAC-20260807/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "EGuitarFSBS-jazz SFZ+FLAC-20260807/README.txt": "5fd257f9e05c583419eccb0f33c3e9dc21f871ab79c7309142eddb98862d3f21"
+    }
+  },
+  {
+    "id": "freepats-fsbs-direct",
+    "title": "FSBS Electric Guitar Direct",
+    "creator": "FreePats",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "electric guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html#FSBS_Direct",
+    "homepage": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-direct/releases/download/2022-09-11/EGuitarFSBS-direct-SFZ+FLAC-20220911.7z",
+    "format": "7z",
+    "notes": "Dry Fender bridge pickup with alternate takes. Feed it through your own amp or pedal chain.",
+    "licenseFiles": [
+      "EGuitarFSBS-direct SFZ+FLAC-20220911/LICENSE.txt",
+      "EGuitarFSBS-direct SFZ+FLAC-20220911/README.txt"
+    ],
+    "bytes": 77076723,
+    "sha256": "7ab2a4551bb8847342d6fd10cc56e0642fcaf43f3be8d665269c4dc9bfbbd599",
+    "wavCount": 0,
+    "flacCount": 122,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "2c69a9da2c9b2feabfa7343c0ec88db77495c63e239b24248c613b782cbe6f34",
+    "evidencePageSha256": "efc1defc6da588db952e6c3422791485e563e1fcfda255a63e0b8e741b8d391e",
+    "noticeHashes": {
+      "EGuitarFSBS-direct SFZ+FLAC-20220911/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "EGuitarFSBS-direct SFZ+FLAC-20220911/README.txt": "21f6df0420418df89b7c8824b52ee62e65554e9e7561d99fef3c2a5b48e3230d"
+    }
+  },
+  {
+    "id": "freepats-fsbs-dist-1",
+    "title": "FSBS Electric Guitar Distorted #1",
+    "creator": "FreePats",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "electric guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html#FSBS_Dist1",
+    "homepage": "https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-dist1/releases/download/2022-09-11/EGuitarFSBS-dist1-SFZ+FLAC-20220911.7z",
+    "format": "7z",
+    "notes": "First overdriven amp treatment of the FSBS Direct recordings.",
+    "licenseFiles": [
+      "EGuitarFSBS-dist1 SFZ+FLAC-20220911/LICENSE.txt",
+      "EGuitarFSBS-dist1 SFZ+FLAC-20220911/README.txt"
+    ],
+    "bytes": 314238934,
+    "sha256": "86715a19fc8da8e9145203be9457d99476c0fe896a64f2adf21e184519302b14",
+    "wavCount": 0,
+    "flacCount": 122,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "866255fd4a54f1112cbd11348828588c0d84f48d7038178982c0d1f722e8935e",
+    "evidencePageSha256": "657f52c04ab125ffd69721634d4d7059fe2c67086f0d85d635988b3ed1da0efe",
+    "noticeHashes": {
+      "EGuitarFSBS-dist1 SFZ+FLAC-20220911/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "EGuitarFSBS-dist1 SFZ+FLAC-20220911/README.txt": "6000119d1a1d243167c0707c1c9bfb11e6f45d35a2bb76f0db0609f070be9bbf"
+    }
+  },
+  {
+    "id": "freepats-fsbs-dist-2",
+    "title": "FSBS Electric Guitar Distorted #2",
+    "creator": "FreePats",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "electric guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html#FSBS_Dist2",
+    "homepage": "https://freepats.zenvoid.org/ElectricGuitar/distorted-electric-guitar.html",
+    "url": "https://github.com/freepats/electric-guitar-FSBS-dist2/releases/download/2022-09-11/EGuitarFSBS-dist2-SFZ+FLAC-20220911.7z",
+    "format": "7z",
+    "notes": "Second overdriven amp treatment of the FSBS Direct recordings.",
+    "licenseFiles": [
+      "EGuitarFSBS-dist2 SFZ+FLAC-20220911/LICENSE.txt",
+      "EGuitarFSBS-dist2 SFZ+FLAC-20220911/README.txt"
+    ],
+    "bytes": 135646700,
+    "sha256": "fee513712e10b31c78e45c7263c2860882c8e462d1733a7876a0d97d14303f4c",
+    "wavCount": 0,
+    "flacCount": 122,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "863406e5f83163916a98a4ecba3ea85a73b324667e79aa9166ceea39f486449b",
+    "evidencePageSha256": "657f52c04ab125ffd69721634d4d7059fe2c67086f0d85d635988b3ed1da0efe",
+    "noticeHashes": {
+      "EGuitarFSBS-dist2 SFZ+FLAC-20220911/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "EGuitarFSBS-dist2 SFZ+FLAC-20220911/README.txt": "89015bb865e54f65b80a90081995101d3d12d571401de886186b83c53d351e3a"
+    }
+  },
+  {
+    "id": "freepats-fm-piano-1",
+    "title": "FM Synthesized Piano #1",
+    "creator": "FreePats",
+    "family": [
+      "keys",
+      "synth"
+    ],
+    "instruments": [
+      "electric piano"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html#FM_Piano1",
+    "homepage": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html",
+    "url": "https://github.com/freepats/fm-piano1/releases/download/2019-09-16/FM-Piano1-SFZ+FLAC-20190916.7z",
+    "format": "7z",
+    "notes": "Three velocity layers of a DX7-style FM piano sampled from Hexter.",
+    "licenseFiles": [
+      "FM-Piano1 SFZ+FLAC-20190916/LICENSE.txt",
+      "FM-Piano1 SFZ+FLAC-20190916/README.txt"
+    ],
+    "bytes": 24932509,
+    "sha256": "fa308cead617211b29f500db2f962f34e18c9cd55a94ae9176e1d63babeab083",
+    "wavCount": 0,
+    "flacCount": 36,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "5f0120ca3648f220646b5abbaf907168fd7e30394f0314fd3bf0f2ee395bb06c",
+    "evidencePageSha256": "4955b35dc93f15964357d66ef42251dafd2c383bc35bef8caa14306ea3c0c7e3",
+    "noticeHashes": {
+      "FM-Piano1 SFZ+FLAC-20190916/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "FM-Piano1 SFZ+FLAC-20190916/README.txt": "0ebeccbadc1ad4b7556e9002a82da53b91cd39f84df52bcdb68009d0008c192d"
+    }
+  },
+  {
+    "id": "freepats-fm-piano-2",
+    "title": "FM Synthesized Piano #2",
+    "creator": "FreePats",
+    "family": [
+      "keys",
+      "synth"
+    ],
+    "instruments": [
+      "electric piano"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html#FM_Piano2",
+    "homepage": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html",
+    "url": "https://github.com/freepats/fm-piano2/releases/download/2016-11-12/FM-Piano2-SFZ+FLAC-20161112.7z",
+    "format": "7z",
+    "notes": "A brighter FM electric piano sampled from Hexter.",
+    "licenseFiles": [
+      "FM-Piano2 SFZ+FLAC-20161112/LICENSE.txt",
+      "FM-Piano2 SFZ+FLAC-20161112/README.txt"
+    ],
+    "bytes": 9080973,
+    "sha256": "4e11a442fa9b6b5322e5dfa4eb24abdfc8713bb9a7ec33c99baab1f92967aaaa",
+    "wavCount": 0,
+    "flacCount": 12,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "08be3672b55e1b2ff5db677698500505a748cc7079d09e6269f159cf934ac56b",
+    "evidencePageSha256": "4955b35dc93f15964357d66ef42251dafd2c383bc35bef8caa14306ea3c0c7e3",
+    "noticeHashes": {
+      "FM-Piano2 SFZ+FLAC-20161112/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "FM-Piano2 SFZ+FLAC-20161112/README.txt": "1cb818e28b6f4372ef2f3000bec7b28a08d44e8d335bc25e2dd36a4da7b513f1"
+    }
+  },
+  {
+    "id": "freepats-bagpipe",
+    "title": "Bagpipe",
+    "creator": "Gilles Sadowski & FreePats",
+    "family": [
+      "woodwinds"
+    ],
+    "instruments": [
+      "bagpipe"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Ethnic/bagpipe.html#Bagpipe1",
+    "homepage": "https://freepats.zenvoid.org/Ethnic/bagpipe.html",
+    "url": "https://github.com/freepats/bagpipe/releases/download/2026-08-06/Bagpipe-SFZ+FLAC-20260806.7z",
+    "format": "7z",
+    "notes": "Bagpipe in G. Play the chanter from F4 to G6 and the two separate drones at G2 and G3.",
+    "licenseFiles": [
+      "Bagpipe SFZ+FLAC-20260806/LICENSE.txt",
+      "Bagpipe SFZ+FLAC-20260806/README.txt"
+    ],
+    "bytes": 16201625,
+    "sha256": "0cd9771ba6f2d48603b9163d94b0bcb4ca718950e6eab76cd9142e6f9a14e378",
+    "wavCount": 0,
+    "flacCount": 26,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "64b00efeda0095c51b71b1a80ae33ea2241c0e9da85c0e763337bc56806ee2ed",
+    "evidencePageSha256": "1f22e7550c84504c6801f65647e80e69186883ed4bde38680bd4e068de3bcbef",
+    "noticeHashes": {
+      "Bagpipe SFZ+FLAC-20260806/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "Bagpipe SFZ+FLAC-20260806/README.txt": "c2f97afd45331aee70f120746aa4c0c0e017b03731a0e8196c60c53cddd317dc"
+    }
+  },
+  {
+    "id": "freepats-jaw-harp",
+    "title": "Jaw Harp",
+    "creator": "Michail Chayka, Eugene Vlaskin & FreePats",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "jaw harp"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Ethnic/jaw-harp.html#JawHarp1",
+    "homepage": "https://freepats.zenvoid.org/Ethnic/jaw-harp.html",
+    "url": "https://freepats.zenvoid.org/Ethnic/JawHarp/JawHarp-SFZ-20200606.tar.bz2",
+    "format": "tar.bz2",
+    "notes": "Field recordings from Nekrasovka, Sakhalin. Each key selects a different gesture.",
+    "licenseFiles": [
+      "JawHarp-SFZ-20200606/readme.txt"
+    ],
+    "bytes": 1913467,
+    "sha256": "8f635c9bf279774cd34dd5a336b63a6e652015f3514253f7be53467d67e5b90c",
+    "wavCount": 48,
+    "flacCount": 0,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "db61946a063bc7ee2595851bc89d374d3b23a4abd7e554e6c5156429d5df981d",
+    "evidencePageSha256": "a615ff70c19a87fb8a0413ed0301ca2f25c44c6754ada6e3d1ae12ed3f8e6a5f",
+    "noticeHashes": {
+      "JawHarp-SFZ-20200606/readme.txt": "a9ce1feca04477b9e2c51ed9e22cf251758604a63f04f65a12cb1556875394d5"
+    }
+  },
+  {
+    "id": "freepats-kalimba",
+    "title": "Kalimba",
+    "creator": "Xavimart, Gonzalo & Roberto (FreePats)",
+    "family": [
+      "percussion"
+    ],
+    "instruments": [
+      "kalimba",
+      "thumb piano"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Ethnic/kalimba.html#Kalimba1",
+    "homepage": "https://freepats.zenvoid.org/Ethnic/kalimba.html",
+    "url": "https://freepats.zenvoid.org/Ethnic/Kalimba/Kalimba-SFZ-20190723.tar.xz",
+    "format": "tar.xz",
+    "notes": "Plucked metal tines captured with a pair of portable recorders.",
+    "licenseFiles": [
+      "Kalimba-SFZ-20190723/readme.txt"
+    ],
+    "bytes": 10772472,
+    "sha256": "e26a7346c37849f571d28cb97ece8e1e32b8bcddf93866294d1d41fa55014782",
+    "wavCount": 45,
+    "flacCount": 0,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "e2bc05ec8533d8eb76ce6f61b51e1ea4b4036d43a84645e107b3aa3f90eed7c1",
+    "evidencePageSha256": "721a1bfd205b61ca27192d0fd1368b470abb78b4984aa706990ff9ea71565e78",
+    "noticeHashes": {
+      "Kalimba-SFZ-20190723/readme.txt": "a5b051559321db3528038aa171b22b10043569bc5861a777c594993d34332c49"
+    }
+  },
+  {
+    "id": "freepats-classical-guitar",
+    "title": "Spanish classical guitar",
+    "creator": "Roberto (FreePats)",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "classical guitar",
+      "nylon guitar"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html#SpanishClassicalGuitar",
+    "homepage": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
+    "url": "https://freepats.zenvoid.org/Guitar/SpanishClassicalGuitar/SpanishClassicalGuitar-SFZ+FLAC-20190618.7z",
+    "format": "7z",
+    "notes": "Spanish nylon strings recorded through an AKG Perception 120 and filtered to reduce room noise.",
+    "licenseFiles": [
+      "SpanishClassicalGuitar-SFZ+FLAC-20190618/cc0.txt",
+      "SpanishClassicalGuitar-SFZ+FLAC-20190618/readme.txt"
+    ],
+    "bytes": 4713892,
+    "sha256": "903916921a21662d2237ade7f0e98e55de93cb7b86da219e4e10f4ad385b8f5e",
+    "wavCount": 0,
+    "flacCount": 48,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "2fea877c674332ed5d99e088efe692e27131ebc343213ae8bce67a5918190fd9",
+    "evidencePageSha256": "283c8f66347e415d11c9a2ace7ec96e2f1b7ed03205baed05698b53a9f72903f",
+    "noticeHashes": {
+      "SpanishClassicalGuitar-SFZ+FLAC-20190618/cc0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SpanishClassicalGuitar-SFZ+FLAC-20190618/readme.txt": "4791887358f865119705b0c2dd9b604be626a06462d37d287edd1b2607d80efb"
+    }
+  },
+  {
+    "id": "freepats-tenor-ukulele",
+    "title": "Ukulele",
+    "creator": "Mateusz Dąbrowski & FreePats",
+    "family": [
+      "guitars"
+    ],
+    "instruments": [
+      "ukulele"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/GuitarFamily/ukulele.html#Ukulele1",
+    "homepage": "https://freepats.zenvoid.org/GuitarFamily/ukulele.html",
+    "url": "https://github.com/freepats/ukulele1/releases/download/2026-08-11/Ukulele-SFZ+WAV-20260811.7z",
+    "format": "7z",
+    "notes": "Tenor ukulele from C4 to C6. Body tap and damped strum on B2 and C3.",
+    "licenseFiles": [
+      "Ukulele SFZ+WAV-20260811/LICENSE.txt",
+      "Ukulele SFZ+WAV-20260811/README.txt"
+    ],
+    "bytes": 2908740,
+    "sha256": "cb857464cc847c261d954a4bfe3610380f96ff4d2603d94573ab3529aa574775",
+    "wavCount": 15,
+    "flacCount": 0,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "a9ef5eeffcce144328ca8febecd20f23168dc8c351c42c410ab176be5d2d3ac6",
+    "evidencePageSha256": "4434057f1bc4e4cb7a22c3d188dded7dfe43723c08dc67a38683557dbbf0cb8c",
+    "noticeHashes": {
+      "Ukulele SFZ+WAV-20260811/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "Ukulele SFZ+WAV-20260811/README.txt": "5f3286dee9c8d0dc2dd943298f5f85b0a1feff5d37dc7192b992724509ece2d4"
+    }
+  },
+  {
+    "id": "freepats-concert-harp",
+    "title": "Concert Harp",
+    "creator": "K. Smith, Versilian Studios & FreePats",
+    "family": [
+      "strings"
+    ],
+    "instruments": [
+      "harp"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/OrchestralStrings/harp.html#ConcertHarp",
+    "homepage": "https://freepats.zenvoid.org/OrchestralStrings/harp.html",
+    "url": "https://freepats.zenvoid.org/OrchestralStrings/ConcertHarp/ConcertHarp-SFZ+FLAC-20200702.tar.gz",
+    "format": "tar.gz",
+    "notes": "Concert harp recorded in Boston with spaced and close microphone pairs. FreePats edit of VCSL.",
+    "licenseFiles": [
+      "ConcertHarp-SFZ+FLAC-20200702/readme.txt"
+    ],
+    "bytes": 5039283,
+    "sha256": "7d3a77e4e9501d733a032cb7d93bc7567f47e4078325328efe7b45fb03ac48ad",
+    "wavCount": 0,
+    "flacCount": 36,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "e50944db548b7fb6ff614954e0bdc933c69bf8365c2f464dc7ecea72f7ffe368",
+    "evidencePageSha256": "bb2b566c99423e0bf8f6d55799315bf6bf98826b87b086c32c57a531f2b537cd",
+    "noticeHashes": {
+      "ConcertHarp-SFZ+FLAC-20200702/readme.txt": "9fbe9eac9b1568423644cddb3aef1d7951cb4af74bbecafed07d09aac4644d07"
+    }
+  },
+  {
+    "id": "freepats-accordion",
+    "title": "Button Accordion HN",
+    "creator": "Jeff Stauffer, michael02022 & FreePats",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "button accordion"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Organ/accordion.html#ButtonAccordionHN",
+    "homepage": "https://freepats.zenvoid.org/Organ/accordion.html",
+    "url": "https://github.com/freepats/button-accordion-HN/releases/download/2024-03-29/ButtonAccordionHN-SFZ+FLAC-20240329.7z",
+    "format": "7z",
+    "notes": "Hohner button accordion recorded in 2023.",
+    "licenseFiles": [
+      "Button Accordion HN SFZ+FLAC-20240329/LICENSE.txt",
+      "Button Accordion HN SFZ+FLAC-20240329/README.txt"
+    ],
+    "bytes": 5018321,
+    "sha256": "e5326a8830f0358faa195609fd21d0c1dbab899e39bd7f44b1590ebf2ce5035e",
+    "wavCount": 0,
+    "flacCount": 34,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "1efe705e4f23ae8b54670a566e8809c6a1d830441ab05634e80f47661e3ad589",
+    "evidencePageSha256": "6e75ddbddaeefae011b5b7b7e0a24070b0a96714652246e01a849b34226fca74",
+    "noticeHashes": {
+      "Button Accordion HN SFZ+FLAC-20240329/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "Button Accordion HN SFZ+FLAC-20240329/README.txt": "e1c60cd66b0d6167eb29f581b43a141fd39dd6abe90e68b69fed7fd625e66957"
+    }
+  },
+  {
+    "id": "freepats-drawbar-organ",
+    "title": "Drawbar organ emulation",
+    "creator": "Roberto (FreePats)",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "organ"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Organ/electric-organ.html#DrawbarOrganEmulation",
+    "homepage": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+    "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+    "format": "tar.xz",
+    "notes": "Classic tonewheel organ modeled in setBfree.",
+    "licenseFiles": [
+      "DrawbarOrganEmulation-SFZ-20190712/readme.txt"
+    ],
+    "bytes": 6042972,
+    "sha256": "e2da18b0a4d13be7020037e18e4a719387433357e7603d0773990e794dcf5d0f",
+    "wavCount": 16,
+    "flacCount": 0,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "14b5e3aa7e508f197dd1494329eb1fd59df8d70e6e9f47b0d3ad6fa001dde0f5",
+    "evidencePageSha256": "3be172ece8b8da266128c7dff39ef5cbafd96d8f5392ca94470faff1de4fdabb",
+    "noticeHashes": {
+      "DrawbarOrganEmulation-SFZ-20190712/readme.txt": "0cbbed3637ca38b9839674c238af09c17a115c30c2110adc7f50979c96efce8f"
+    }
+  },
+  {
+    "id": "freepats-percussive-organ",
+    "title": "Percussive organ emulation",
+    "creator": "Strix SoundFont Team & FreePats",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "organ"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Organ/electric-organ.html#PercussiveOrganEmulation",
+    "homepage": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+    "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+    "format": "tar.xz",
+    "notes": "Percussive tonewheel setting sampled from setBfree.",
+    "licenseFiles": [
+      "PercussiveOrganEmulation-SFZ-20190715/readme.txt"
+    ],
+    "bytes": 12423412,
+    "sha256": "c4841f2e7f352692cf14a85a96bd1f40a9ea7a9e2a9ce3512606885d000978c8",
+    "wavCount": 32,
+    "flacCount": 0,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "2bb4690de293615fe2153dd8855eebdaac179206d17e284d2f6cacb48c318062",
+    "evidencePageSha256": "3be172ece8b8da266128c7dff39ef5cbafd96d8f5392ca94470faff1de4fdabb",
+    "noticeHashes": {
+      "PercussiveOrganEmulation-SFZ-20190715/readme.txt": "f40720935c1b2619191502fae923e8230d7dd1bb6ed92e2f08f0ab3dfcc42250"
+    }
+  },
+  {
+    "id": "freepats-rock-organ",
+    "title": "Rock organ emulation",
+    "creator": "Strix SoundFont Team & FreePats",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "organ"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Organ/electric-organ.html#RockOrganEmulation",
+    "homepage": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+    "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+    "format": "tar.xz",
+    "notes": "Rock drawbar setting sampled from setBfree.",
+    "licenseFiles": [
+      "RockOrganEmulation-SFZ-20190715/readme.txt"
+    ],
+    "bytes": 12576272,
+    "sha256": "07321d9498dc31982c44ea9483919df3f426e3d392a15bb2947b0e3fe247f718",
+    "wavCount": 32,
+    "flacCount": 0,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "1a5273ecd20f84e2a67aa9a2ca01befb50704e476f7ee84a648afb332ebc8187",
+    "evidencePageSha256": "3be172ece8b8da266128c7dff39ef5cbafd96d8f5392ca94470faff1de4fdabb",
+    "noticeHashes": {
+      "RockOrganEmulation-SFZ-20190715/readme.txt": "e2881ab65af6c53d14ebf4fa1fa04e1789570854740da8cec0ea9aee3ce6ea45"
+    }
+  },
+  {
+    "id": "freepats-church-organ",
+    "title": "Church Organ Emulation",
+    "creator": "Roberto (FreePats)",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "pipe organ"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Organ/pipe-organ.html#ChurchOrganEmulation",
+    "homepage": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+    "url": "https://freepats.zenvoid.org/Organ/ChurchOrganEmulation/ChurchOrganEmulation-SFZ-20190924.tar.xz",
+    "format": "tar.xz",
+    "notes": "Pipe organ synthesized with Aeolus.",
+    "licenseFiles": [
+      "ChurchOrganEmulation-SFZ-20190924/readme.txt"
+    ],
+    "bytes": 13033856,
+    "sha256": "1f0b70a2c2af14cdf051ef2d256b3bb652e7d64c0fdc8bed06642ad2af916db9",
+    "wavCount": 11,
+    "flacCount": 0,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "f5bd8420c1cd3ea24e938df461339ad9383886e59c46335537a7ba1f391b9017",
+    "evidencePageSha256": "80dc2f2ac2816d71f5d6a7e4bf219fdf934c0436304f0b9388534448c6d4b55c",
+    "noticeHashes": {
+      "ChurchOrganEmulation-SFZ-20190924/readme.txt": "bb1f4e4dbd29a1c7bc8695ead55c77722e1f880c7cbb9dd95fecc82f61b2b23b"
+    }
+  },
+  {
+    "id": "freepats-upright-kw",
+    "title": "Upright Piano KW",
+    "creator": "Gonzalo & Roberto (FreePats)",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "upright piano",
+      "piano"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW",
+    "homepage": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+    "url": "https://freepats.zenvoid.org/Piano/UprightPianoKW/UprightPianoKW-SFZ+FLAC-20220221.7z",
+    "format": "7z",
+    "notes": "Stereo Kawai upright at player height in a living room. Two velocity layers with looped bass notes.",
+    "licenseFiles": [
+      "UprightPianoKW-SFZ+FLAC-20220221/cc0.txt",
+      "UprightPianoKW-SFZ+FLAC-20220221/readme.txt"
+    ],
+    "bytes": 33294287,
+    "sha256": "3a66da3b25a2fd9499d90bcf09f1aee4431825796e249361b48af59b1201e703",
+    "wavCount": 0,
+    "flacCount": 66,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "0ace351804528743d5b6b754799ea26ffbcdcf20f83d172a37dd0dfc7abb9a30",
+    "evidencePageSha256": "b46621c9ed55008986c10a050531de2a3a2631a991e0333117f767365c847fdc",
+    "noticeHashes": {
+      "UprightPianoKW-SFZ+FLAC-20220221/cc0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "UprightPianoKW-SFZ+FLAC-20220221/readme.txt": "a052efa44607e7f1f35e0959f8b837cfa1ebe204428f350073b5f80ffcf73190"
+    }
+  },
+  {
+    "id": "freepats-old-piano",
+    "title": "Old Piano FB",
+    "creator": "Piotr Barcz & FreePats",
+    "family": [
+      "keys"
+    ],
+    "instruments": [
+      "honky-tonk piano",
+      "piano"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Piano/honky-tonk-piano.html#PianoFB",
+    "homepage": "https://freepats.zenvoid.org/Piano/honky-tonk-piano.html",
+    "url": "https://github.com/freepats/old-piano-FB/releases/download/2020-04-01/PianoFB-SFZ+FLAC-20200401.7z",
+    "format": "7z",
+    "notes": "Francis Bacon player piano recorded in stereo from the pianist’s seat.",
+    "licenseFiles": [
+      "PianoFB SFZ+FLAC-20200401/LICENSE.txt",
+      "PianoFB SFZ+FLAC-20200401/README.txt"
+    ],
+    "bytes": 35745634,
+    "sha256": "da35c93967c421b17f7219c12a37830ffd2b19f54f8a0a71203fc6161b079b45",
+    "wavCount": 0,
+    "flacCount": 78,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "72c61827a8eb8088e42353090934f4155b420d5e46debb6c24dea557c0f908b6",
+    "evidencePageSha256": "f003f6948c9cacf1d2fb3831fec80692baa91c25abd235468a43dcc9ae6985da",
+    "noticeHashes": {
+      "PianoFB SFZ+FLAC-20200401/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "PianoFB SFZ+FLAC-20200401/README.txt": "2eee02e7b7b92a0701dd9059382c335d48a9390d73a210b939d732eb6c9b3de6"
+    }
+  },
+  {
+    "id": "freepats-clarinet",
+    "title": "Clarinet",
+    "creator": "Kaili Dence, Tyler Dence & FreePats",
+    "family": [
+      "woodwinds"
+    ],
+    "instruments": [
+      "clarinet"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Reed/clarinet.html#Clarinet1",
+    "homepage": "https://freepats.zenvoid.org/Reed/clarinet.html",
+    "url": "https://freepats.zenvoid.org/Reed/Clarinet1/Clarinet-SFZ-20190818.tar.xz",
+    "format": "tar.xz",
+    "notes": "An AT873R microphone angled toward the middle of the clarinet from 18 inches off the bell.",
+    "licenseFiles": [
+      "Clarinet-SFZ-20190818/readme.txt"
+    ],
+    "bytes": 6963336,
+    "sha256": "481fd688f003fc4930e49123199fd88e7430376cb80f3ecfa685d7f610d20a98",
+    "wavCount": 9,
+    "flacCount": 0,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "c59d0b708f3be8e733e5bfd2da32600eb3d833dda965d112ee8b49dd294cd30c",
+    "evidencePageSha256": "4c60e0125fed03b48940f9a12f1c91d54b800be5ffbbdcc0632c214e9cc30ba0",
+    "noticeHashes": {
+      "Clarinet-SFZ-20190818/readme.txt": "55c480fcc890cac42ff442e3f171d5535ab74f583167d8f19c0851a02278b0e8"
+    }
+  },
+  {
+    "id": "freepats-tenor-sax",
+    "title": "Tenor Saxophone",
+    "creator": "Versilian Studios & FreePats",
+    "family": [
+      "woodwinds"
+    ],
+    "instruments": [
+      "tenor saxophone"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Reed/saxophone.html#TenorSax",
+    "homepage": "https://freepats.zenvoid.org/Reed/saxophone.html",
+    "url": "https://freepats.zenvoid.org/Reed/TenorSaxophone/TenorSaxophone-SFZ+FLAC-20200717.tar.gz",
+    "format": "tar.gz",
+    "notes": "FreePats adaptation of the VCSL tenor saxophone recordings.",
+    "licenseFiles": [
+      "TenorSaxophone-SFZ+FLAC-20200717/readme.txt"
+    ],
+    "bytes": 32204648,
+    "sha256": "ce3bac2d54ac964fc4b4d54cd20cc62135c9ccbedcf5954cd7e1046ad2a31066",
+    "wavCount": 0,
+    "flacCount": 46,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "0682c8046c5d5dbb86362bf268a54b0c59c6bdf27470c3857c1977badde01e9c",
+    "evidencePageSha256": "401f5d8b7f64ee6452bb7c802fc3fc9cd02339178367c0b24cd36f41e9e2c320",
+    "noticeHashes": {
+      "TenorSaxophone-SFZ+FLAC-20200717/readme.txt": "a9c318498d413e30558de7baf6e0763ec501f004f54cae372dd22f7e8cae4d3e"
+    }
+  },
+  {
+    "id": "freepats-lately-bass",
+    "title": "Lately Bass",
+    "creator": "Yingchun Soul & FreePats",
+    "family": [
+      "synth",
+      "bass"
+    ],
+    "instruments": [
+      "synth bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html#LatelyBass",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+    "url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SFZ+FLAC-20240409.7z",
+    "format": "7z",
+    "notes": "FM bass modeled on the TX81Z Lately Bass patch using Dexed.",
+    "licenseFiles": [
+      "LatelyBass SFZ+FLAC-20240409/LICENSE.txt",
+      "LatelyBass SFZ+FLAC-20240409/README.txt"
+    ],
+    "bytes": 1181315,
+    "sha256": "3cb6d4081b39cea265011a21f05a424fc72845abfd17d7409ac16acc7122a3e0",
+    "wavCount": 0,
+    "flacCount": 11,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "acf99ef28844a13ed311b4d7fba4983ca9e49881c777dc4b336ecdebe1992ca3",
+    "evidencePageSha256": "4344533b7378c01cc5b0e7be56739bc10aef7dacd9ac2daa20ff97a069b7e55a",
+    "noticeHashes": {
+      "LatelyBass SFZ+FLAC-20240409/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LatelyBass SFZ+FLAC-20240409/README.txt": "e79e251ef8eddf0b0639e05d9b593b4cc35408babf576df8a54d2831086100bc"
+    }
+  },
+  {
+    "id": "freepats-synth-bass-1",
+    "title": "Synth Bass #1",
+    "creator": "FreePats",
+    "family": [
+      "synth",
+      "bass"
+    ],
+    "instruments": [
+      "synth bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html#SynthBass1",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+    "url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SFZ+FLAC-20190723.7z",
+    "format": "7z",
+    "notes": "Synth bass sampled from the ZynAddSubFX and Yoshimi family.",
+    "licenseFiles": [
+      "SynthBass1 SFZ+FLAC-20190723/LICENSE.txt",
+      "SynthBass1 SFZ+FLAC-20190723/README.txt"
+    ],
+    "bytes": 748547,
+    "sha256": "b3988a78286292200d7fa8d2bbe708a80bb02b28d519f8a7d0c66df7e894f07b",
+    "wavCount": 0,
+    "flacCount": 15,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "01c79d34c96d4d1b6c80209de0f3e2e64792d6e9a6d4e85d109ed6385ecdfd30",
+    "evidencePageSha256": "4344533b7378c01cc5b0e7be56739bc10aef7dacd9ac2daa20ff97a069b7e55a",
+    "noticeHashes": {
+      "SynthBass1 SFZ+FLAC-20190723/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthBass1 SFZ+FLAC-20190723/README.txt": "12c05afae3be6ed680fa1c4bd6284fcadbf91cd3b86dccdde37e42cbca1a3fba"
+    }
+  },
+  {
+    "id": "freepats-synth-bass-2",
+    "title": "Synth Bass #2",
+    "creator": "FreePats",
+    "family": [
+      "synth",
+      "bass"
+    ],
+    "instruments": [
+      "synth bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html#SynthBass2",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+    "url": "https://github.com/freepats/synth-bass-2/releases/download/2021-04-05/SynthBass2-SFZ+FLAC-20210405.7z",
+    "format": "7z",
+    "notes": "FM bass modeled on the DX7 Bass 1 patch in Hexter.",
+    "licenseFiles": [
+      "SynthBass2 SFZ+FLAC-20210405/LICENSE.txt",
+      "SynthBass2 SFZ+FLAC-20210405/README.txt"
+    ],
+    "bytes": 2682779,
+    "sha256": "3a04fc728197b746d5e82a5ced27bddc57f52db5e5bb5426a07ef14771b2ee4f",
+    "wavCount": 0,
+    "flacCount": 9,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "5c2d91b3f9b753781de29d700d276f3c1c56cba077d54dc4e9a145ced1ee8dfe",
+    "evidencePageSha256": "4344533b7378c01cc5b0e7be56739bc10aef7dacd9ac2daa20ff97a069b7e55a",
+    "noticeHashes": {
+      "SynthBass2 SFZ+FLAC-20210405/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthBass2 SFZ+FLAC-20210405/README.txt": "918cc85aba07878fc4d4c42526e3b7416f9ee16ba28f195f71e4d37eb6fb10e7"
+    }
+  },
+  {
+    "id": "freepats-synth-brass-1",
+    "title": "Synth Brass #1",
+    "creator": "FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth brass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-brass.html#SynthBrass1",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-brass.html",
+    "url": "https://github.com/freepats/synth-brass-1/releases/download/2021-04-26/SynthBrass1-SFZ+FLAC-20210426.7z",
+    "format": "7z",
+    "notes": "Synthetic brass sampled from the ZynAddSubFX and Yoshimi family.",
+    "licenseFiles": [
+      "SynthBrass1 SFZ+FLAC-20210426/LICENSE.txt",
+      "SynthBrass1 SFZ+FLAC-20210426/README.txt"
+    ],
+    "bytes": 2727423,
+    "sha256": "68f89ea24a67e0ce4db50549741cf723ff4fa8f8f8b41834e04b174e357124e1",
+    "wavCount": 0,
+    "flacCount": 12,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "2124cec9da380007c3d27b3f2f33e9f169452991ba4479ae4ef22b1a352c5fd0",
+    "evidencePageSha256": "0acbded40441e14bb1f1f81949ee00fcfba078d0b768a1922c65361d35386bb8",
+    "noticeHashes": {
+      "SynthBrass1 SFZ+FLAC-20210426/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthBrass1 SFZ+FLAC-20210426/README.txt": "5a0066b57f88e19a953d04800185dd155950ee3e96ffc6e3206aa56f226f227a"
+    }
+  },
+  {
+    "id": "freepats-synth-brass-2",
+    "title": "Synth Brass #2",
+    "creator": "Strix SoundFont Team & FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth brass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-brass.html#SynthBrass2",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-brass.html",
+    "url": "https://github.com/freepats/synth-brass-2/releases/download/2024-06-10/SynthBrass2-SFZ+FLAC-20240610.7z",
+    "format": "7z",
+    "notes": "Dexed rendition of the DX7 Brass 7 sound.",
+    "licenseFiles": [
+      "SynthBrass2 SFZ+FLAC-20240610/LICENSE.txt",
+      "SynthBrass2 SFZ+FLAC-20240610/README.txt"
+    ],
+    "bytes": 1981856,
+    "sha256": "abea7d1510f46001349ebec81b5a323ce12022d1f49604d0074597ba55d47878",
+    "wavCount": 0,
+    "flacCount": 10,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "404e6e1b8951c89b03bc291626d98eaa1b495a0619652fd783a12a3e93988eee",
+    "evidencePageSha256": "0acbded40441e14bb1f1f81949ee00fcfba078d0b768a1922c65361d35386bb8",
+    "noticeHashes": {
+      "SynthBrass2 SFZ+FLAC-20240610/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthBrass2 SFZ+FLAC-20240610/README.txt": "6dab0e885f4f6445437801f3d30665c1f785cd532dd00f4343668a46be82edeb"
+    }
+  },
+  {
+    "id": "freepats-goblins",
+    "title": "Synth Goblins",
+    "creator": "快乐爱的小精灵 & FreePats",
+    "family": [
+      "synth",
+      "fx"
+    ],
+    "instruments": [
+      "synth effects"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html#Goblins",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html",
+    "url": "https://github.com/freepats/synth-goblins/releases/download/2020-06-12/SynthGoblins-SFZ+FLAC-20200612.7z",
+    "format": "7z",
+    "notes": "ZynAddSubFX texture for the General MIDI Goblins patch.",
+    "licenseFiles": [
+      "SynthGoblins SFZ+FLAC-20200612/LICENSE.txt",
+      "SynthGoblins SFZ+FLAC-20200612/README.txt"
+    ],
+    "bytes": 10995026,
+    "sha256": "f55a2b1a33d5646e3b641d43cb2438239556ae15d793ebc0ca9aa0a1c19b7598",
+    "wavCount": 0,
+    "flacCount": 18,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "67d7b853e20736ce7601d481c9954ad82a46e4523e90d021b3c857a419216b8d",
+    "evidencePageSha256": "0e171ed213ffc53b8dbb0bc033a5dd6171ad54937e572123cb9319edb4db688c",
+    "noticeHashes": {
+      "SynthGoblins SFZ+FLAC-20200612/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthGoblins SFZ+FLAC-20200612/README.txt": "e52de93c6b83c2462a416c6626d409bdd7943028acc28d7bafa4d220e693b9a2"
+    }
+  },
+  {
+    "id": "freepats-soundtrack",
+    "title": "Synth Soundtrack",
+    "creator": "快乐爱的小精灵 & FreePats",
+    "family": [
+      "synth",
+      "fx"
+    ],
+    "instruments": [
+      "synth effects"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html#Soundtrack",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html",
+    "url": "https://github.com/freepats/synth-soundtrack/releases/download/20200521/SynthSoundtrack-SFZ+FLAC-20200521.7z",
+    "format": "7z",
+    "notes": "ZynAddSubFX texture for the General MIDI Soundtrack patch.",
+    "licenseFiles": [
+      "SynthSoundtrack SFZ+FLAC-20200521/LICENSE.txt",
+      "SynthSoundtrack SFZ+FLAC-20200521/README.txt"
+    ],
+    "bytes": 10328277,
+    "sha256": "5eee6843c3f83aab55d24476df087dc92c6d23ef23a4570d0af90371e07d18fe",
+    "wavCount": 0,
+    "flacCount": 15,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "3dd84cc92b65ad164dc9cb64fae6914b9f4e88cbc81531bef9fe52c851604b0e",
+    "evidencePageSha256": "0e171ed213ffc53b8dbb0bc033a5dd6171ad54937e572123cb9319edb4db688c",
+    "noticeHashes": {
+      "SynthSoundtrack SFZ+FLAC-20200521/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthSoundtrack SFZ+FLAC-20200521/README.txt": "7052b9b9e13c3447a9ae306831b4914c9669be6114d573bc42e1d710022880e0"
+    }
+  },
+  {
+    "id": "freepats-sci-fi",
+    "title": "Synth Sci-Fi",
+    "creator": "快乐爱的小精灵 & FreePats",
+    "family": [
+      "synth",
+      "fx"
+    ],
+    "instruments": [
+      "synth effects"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html#SciFi",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html",
+    "url": "https://github.com/freepats/synth-scifi/releases/download/2020-05-17/SynthSciFi-SFZ+FLAC-20200517.7z",
+    "format": "7z",
+    "notes": "Sci-fi effects patch built in Surge.",
+    "licenseFiles": [
+      "SynthSciFi SFZ+FLAC-20200517/LICENSE.txt",
+      "SynthSciFi SFZ+FLAC-20200517/README.txt"
+    ],
+    "bytes": 13906830,
+    "sha256": "81e2924c21eca7802b007f58b49258b9645d9ec3d42dfc48152282063b1ab76c",
+    "wavCount": 0,
+    "flacCount": 21,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "a1f808149cbd37ce31954eba6332e9013323661b5111ddaa3e97547c536fffee",
+    "evidencePageSha256": "0e171ed213ffc53b8dbb0bc033a5dd6171ad54937e572123cb9319edb4db688c",
+    "noticeHashes": {
+      "SynthSciFi SFZ+FLAC-20200517/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthSciFi SFZ+FLAC-20200517/README.txt": "6be43dc05d845eacc5918953d79057d1a49d870e54058f9f65b273133c88bec7"
+    }
+  },
+  {
+    "id": "freepats-crystal",
+    "title": "Synth Crystal",
+    "creator": "Strix SoundFont Team & FreePats",
+    "family": [
+      "synth",
+      "fx"
+    ],
+    "instruments": [
+      "synth effects"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html#Crystal",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-effects.html",
+    "url": "https://github.com/freepats/synth-crystal/releases/download/2019-08-12/SynthCrystal-SFZ+FLAC-20190812.7z",
+    "format": "7z",
+    "notes": "A crystalline FM timbre sampled from Dexed.",
+    "licenseFiles": [
+      "SynthCrystal SFZ+FLAC-20190812/LICENSE.txt",
+      "SynthCrystal SFZ+FLAC-20190812/README.txt"
+    ],
+    "bytes": 2637086,
+    "sha256": "f38a1025931bbe8cbc64d2ccfb6d1342790cc24fce0f5634115ec308a0f90b8b",
+    "wavCount": 0,
+    "flacCount": 11,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "3beec918a4df791f7a649fc4a31cc0c32e90993e790a8041ded2a32ee0b0fa27",
+    "evidencePageSha256": "0e171ed213ffc53b8dbb0bc033a5dd6171ad54937e572123cb9319edb4db688c",
+    "noticeHashes": {
+      "SynthCrystal SFZ+FLAC-20190812/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthCrystal SFZ+FLAC-20190812/README.txt": "31b643e9daebda3c657c496fc2183f52bbd7e77ec68db8f35744e64ce28715ad"
+    }
+  },
+  {
+    "id": "freepats-bass-lead",
+    "title": "Synth Bass & Lead",
+    "creator": "快乐爱的小精灵 & FreePats",
+    "family": [
+      "synth",
+      "bass"
+    ],
+    "instruments": [
+      "synth lead",
+      "synth bass"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html#BassLead",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+    "url": "https://github.com/freepats/synth-bass-lead/releases/download/2020-05-22/SynthBassLead-SFZ+FLAC-20200522.7z",
+    "format": "7z",
+    "notes": "Bass and lead in a single Surge patch.",
+    "licenseFiles": [
+      "SynthBassLead SFZ+FLAC-20200522/LICENSE.txt",
+      "SynthBassLead SFZ+FLAC-20200522/README.txt"
+    ],
+    "bytes": 3996491,
+    "sha256": "9fd3c113a49902d644167193f421e10fb0c4a35d20cdaa7d8d8d1aebdfd00e8d",
+    "wavCount": 0,
+    "flacCount": 18,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "658a5163f521959d589a48c9c50d858602f3a76d6aaefc0ee8175f501ef4209d",
+    "evidencePageSha256": "4716667d5aba278f75a99f3e63741fc81e0ee55deba65068bdb66de99a3f525e",
+    "noticeHashes": {
+      "SynthBassLead SFZ+FLAC-20200522/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthBassLead SFZ+FLAC-20200522/README.txt": "e4bf1203013404a6db07f0815a31707111acc48574682b71a1a0e468dc594c80"
+    }
+  },
+  {
+    "id": "freepats-fifths",
+    "title": "Synth Fifths",
+    "creator": "快乐爱的小精灵 & FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth lead"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html#Fifths",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+    "url": "https://github.com/freepats/synth-fifths/releases/download/2020-05-19/SynthFifths-SFZ+FLAC-20200519.7z",
+    "format": "7z",
+    "notes": "Lead patch with stacked fifths, made in Surge.",
+    "licenseFiles": [
+      "SynthFifths SFZ+FLAC-20200519/LICENSE.txt",
+      "SynthFifths SFZ+FLAC-20200519/README.txt"
+    ],
+    "bytes": 7928831,
+    "sha256": "891660964a4450d32d54b1b96af8004b2a64627cb96598fd9e17d2152be53b10",
+    "wavCount": 0,
+    "flacCount": 15,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "e73a20b8549ad7b65721524ee18de179fbcfbd666581aa9440cccac435fc0dbe",
+    "evidencePageSha256": "4716667d5aba278f75a99f3e63741fc81e0ee55deba65068bdb66de99a3f525e",
+    "noticeHashes": {
+      "SynthFifths SFZ+FLAC-20200519/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthFifths SFZ+FLAC-20200519/README.txt": "171c1141e15d956067879a2dd84ca6c10213b7765256d2f66ba1a3093394a824"
+    }
+  },
+  {
+    "id": "freepats-square",
+    "title": "Synth Lead Square",
+    "creator": "FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth lead"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html#SynthSquare",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+    "url": "https://github.com/freepats/synth-square/releases/download/2020-05-12/SynthSquare-SFZ+FLAC-20200512.7z",
+    "format": "7z",
+    "notes": "Square-wave lead from the ZynAddSubFX and Yoshimi family.",
+    "licenseFiles": [
+      "SynthSquare SFZ+FLAC-20200512/LICENSE.txt",
+      "SynthSquare SFZ+FLAC-20200512/README.txt"
+    ],
+    "bytes": 7276902,
+    "sha256": "0d9fba485b3f542d3730a242f213174febc791598fd62ddad144c05d5bb8aa4c",
+    "wavCount": 0,
+    "flacCount": 19,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "47e7ad534758620e2d428e519167bde9433d1d70372cf6c39a14dbd4561ca36e",
+    "evidencePageSha256": "4716667d5aba278f75a99f3e63741fc81e0ee55deba65068bdb66de99a3f525e",
+    "noticeHashes": {
+      "SynthSquare SFZ+FLAC-20200512/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthSquare SFZ+FLAC-20200512/README.txt": "573eb37b9842d73a3a77f4465e52a5f2d6e57f0f74cd5eb85f82c55ba4e6dfa2"
+    }
+  },
+  {
+    "id": "freepats-calliope",
+    "title": "Synth Lead Calliope",
+    "creator": "FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth lead"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html#SynthCalliope",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+    "url": "https://github.com/freepats/synth-calliope/releases/download/2020-05-12/SynthCalliope-SFZ+FLAC-20200512.7z",
+    "format": "7z",
+    "notes": "Synth calliope combining Hexter and ZynAddSubFX or Yoshimi.",
+    "licenseFiles": [
+      "SynthCalliope SFZ+FLAC-20200512/LICENSE.txt",
+      "SynthCalliope SFZ+FLAC-20200512/README.txt"
+    ],
+    "bytes": 3673604,
+    "sha256": "d2fcdee900cf0e19379180e70a1c86c670fdf406d8b4f099c601e3ace2938246",
+    "wavCount": 0,
+    "flacCount": 16,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "d563d15d659766f7b36ba374a1d0ae82caf9ca6f647d27c5a348aec49ce26845",
+    "evidencePageSha256": "4716667d5aba278f75a99f3e63741fc81e0ee55deba65068bdb66de99a3f525e",
+    "noticeHashes": {
+      "SynthCalliope SFZ+FLAC-20200512/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthCalliope SFZ+FLAC-20200512/README.txt": "2f99221a751dabd753bf50ec1cb4dbcebcc56b18ab6b25617267f1b13e0c00d0"
+    }
+  },
+  {
+    "id": "freepats-choir",
+    "title": "Synth Pad Choir",
+    "creator": "快乐爱的小精灵 & FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "choir pad"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html#Choir",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+    "url": "https://github.com/freepats/synth-pad-choir/releases/download/2020-05-16/SynthPadChoir-SFZ+FLAC-20200516.7z",
+    "format": "7z",
+    "notes": "A synthesized choir pad from ZynAddSubFX.",
+    "licenseFiles": [
+      "SynthPadChoir SFZ+FLAC-20200516/LICENSE.txt",
+      "SynthPadChoir SFZ+FLAC-20200516/README.txt"
+    ],
+    "bytes": 6815491,
+    "sha256": "703ef30fad4861f85b319f8d549fbeeb0af0860929165c7066410dcbb03da0a3",
+    "wavCount": 0,
+    "flacCount": 12,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "0e1d35c4d201582e7a1d8a73c16d3ce83b78a998c5019a88fc875de6511e024e",
+    "evidencePageSha256": "26e1546888fbbb1975c45704aed87e06ce8fff715cba9d457aa970b5561686f1",
+    "noticeHashes": {
+      "SynthPadChoir SFZ+FLAC-20200516/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthPadChoir SFZ+FLAC-20200516/README.txt": "9e5aebda933e7070535508af071060a3a4ea35263bcaa71446f12269cc19eaec"
+    }
+  },
+  {
+    "id": "freepats-sweep",
+    "title": "Sweep Pad",
+    "creator": "FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth pad"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html#SweepPad",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+    "url": "https://github.com/freepats/sweep-pad/releases/download/2019-08-13/SweepPad-SFZ+FLAC-20190813.7z",
+    "format": "7z",
+    "notes": "Sweeping pad from the ZynAddSubFX and Yoshimi family.",
+    "licenseFiles": [
+      "SweepPad SFZ+FLAC-20190813/LICENSE.txt",
+      "SweepPad SFZ+FLAC-20190813/README.txt"
+    ],
+    "bytes": 2990559,
+    "sha256": "b0b3f334dd89d90507142da76f129a6e43369dda92c1a02f4fcdf7af13b05d49",
+    "wavCount": 0,
+    "flacCount": 13,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "3d9a543f36dd7751abd9521ed6c5e4b7a5f26fe3f34d38bf2131974c11f2c1f0",
+    "evidencePageSha256": "26e1546888fbbb1975c45704aed87e06ce8fff715cba9d457aa970b5561686f1",
+    "noticeHashes": {
+      "SweepPad SFZ+FLAC-20190813/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SweepPad SFZ+FLAC-20190813/README.txt": "ecd8bccd21b81b860bdb0cbaf5b057901eeba4cd98d34c012948ca7a040c7213"
+    }
+  },
+  {
+    "id": "freepats-new-age",
+    "title": "New Age",
+    "creator": "FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth pad"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html#NewAge",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+    "url": "https://github.com/freepats/new-age/releases/download/2019-07-30/NewAge-SFZ+FLAC-20190730.7z",
+    "format": "7z",
+    "notes": "New Age pad from the ZynAddSubFX and Yoshimi family.",
+    "licenseFiles": [
+      "NewAge SFZ+FLAC-20190730/LICENSE.txt",
+      "NewAge SFZ+FLAC-20190730/README.txt"
+    ],
+    "bytes": 4480005,
+    "sha256": "355c686eecaac4d9857a8aecf9962eee7bb6d69bd48c55608f47185da63f5d9e",
+    "wavCount": 0,
+    "flacCount": 16,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "357fd0e75c4954e90b36911c124bebae12bc7d7128812b50a6daa3b78a272ade",
+    "evidencePageSha256": "26e1546888fbbb1975c45704aed87e06ce8fff715cba9d457aa970b5561686f1",
+    "noticeHashes": {
+      "NewAge SFZ+FLAC-20190730/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "NewAge SFZ+FLAC-20190730/README.txt": "1ebb21bf7286b1404e7686675934c8fcc200865f914e5e3dc3bbae8ccc4ee794"
+    }
+  },
+  {
+    "id": "freepats-bowed",
+    "title": "Synth Pad Bowed",
+    "creator": "Strix SoundFont Team & FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth pad"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html#Bowed",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+    "url": "https://github.com/freepats/synth-pad-bowed/releases/download/2019-07-19/SynthPadBowed-SFZ+FLAC-20190719.7z",
+    "format": "7z",
+    "notes": "Bowed pad from the ZynAddSubFX and Yoshimi family.",
+    "licenseFiles": [
+      "SynthPadBowed SFZ+FLAC-20190719/LICENSE.txt",
+      "SynthPadBowed SFZ+FLAC-20190719/README.txt"
+    ],
+    "bytes": 11906083,
+    "sha256": "6e746986d3dbdcddd2f4ce711882fde1fa16de5a59902b3aec530302281b328c",
+    "wavCount": 0,
+    "flacCount": 32,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "f8e7dd01fbffb50092e20d86d42bcbe1bc159a9dc66a32322c329b5e80342fe1",
+    "evidencePageSha256": "26e1546888fbbb1975c45704aed87e06ce8fff715cba9d457aa970b5561686f1",
+    "noticeHashes": {
+      "SynthPadBowed SFZ+FLAC-20190719/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthPadBowed SFZ+FLAC-20190719/README.txt": "3825eb947029041fcccde9ff7f1532379f65fc1e75308a7d211c2484eae1374c"
+    }
+  },
+  {
+    "id": "freepats-synth-strings-1",
+    "title": "Synth Strings #1",
+    "creator": "FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth strings"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-strings.html#SynthStrings1",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-strings.html",
+    "url": "https://github.com/freepats/synth-strings-1/releases/download/2020-05-28/SynthStrings1-SFZ+FLAC-20200528.7z",
+    "format": "7z",
+    "notes": "First string ensemble patch from the ZynAddSubFX and Yoshimi family.",
+    "licenseFiles": [
+      "SynthStrings1 SFZ+FLAC-20200528/LICENSE.txt",
+      "SynthStrings1 SFZ+FLAC-20200528/README.txt"
+    ],
+    "bytes": 3716857,
+    "sha256": "0497a60183a86daed65c273dc1e5648f297b06714108a6aa63111f9790599418",
+    "wavCount": 0,
+    "flacCount": 12,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "65e5364664b40cf3a529536fa034251160325ea18a4a45d62cc1b957e97216db",
+    "evidencePageSha256": "8a43ee7d95434a11524e71e4ca60e9e33945b123f1345a6a97ad8015a142c1c2",
+    "noticeHashes": {
+      "SynthStrings1 SFZ+FLAC-20200528/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthStrings1 SFZ+FLAC-20200528/README.txt": "f94fd9e2cfc32dca2349d570d07c3a1446ded21a007616f66f4eefaca1d17762"
+    }
+  },
+  {
+    "id": "freepats-synth-strings-2",
+    "title": "Synth Strings #2",
+    "creator": "FreePats",
+    "family": [
+      "synth"
+    ],
+    "instruments": [
+      "synth strings"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Synthesizer/synth-strings.html#SynthStrings2",
+    "homepage": "https://freepats.zenvoid.org/Synthesizer/synth-strings.html",
+    "url": "https://github.com/freepats/synth-strings-2/releases/download/2020-05-28/SynthStrings2-SFZ+FLAC-20200528.7z",
+    "format": "7z",
+    "notes": "Second string ensemble patch from the ZynAddSubFX and Yoshimi family.",
+    "licenseFiles": [
+      "SynthStrings2 SFZ+FLAC-20200528/LICENSE.txt",
+      "SynthStrings2 SFZ+FLAC-20200528/README.txt"
+    ],
+    "bytes": 5703244,
+    "sha256": "ceec5966314d9ed7dbd0ba83850d5537096c8eab127422880dc8815766ded7c2",
+    "wavCount": 0,
+    "flacCount": 18,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "c253c7eb0e169e8fea3ae8607c49136db0e7664df516fdea43b5aabeddc8de22",
+    "evidencePageSha256": "8a43ee7d95434a11524e71e4ca60e9e33945b123f1345a6a97ad8015a142c1c2",
+    "noticeHashes": {
+      "SynthStrings2 SFZ+FLAC-20200528/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "SynthStrings2 SFZ+FLAC-20200528/README.txt": "859c3a8670818277f61614e035950931c618f4086c163108642213c65b766581"
+    }
+  },
+  {
+    "id": "freepats-ocarina",
+    "title": "Ocarina",
+    "creator": "Xavimart, Gonzalo & Roberto (FreePats)",
+    "family": [
+      "woodwinds"
+    ],
+    "instruments": [
+      "ocarina"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Wind/ocarina.html#Ocarina1",
+    "homepage": "https://freepats.zenvoid.org/Wind/ocarina.html",
+    "url": "https://github.com/freepats/ocarina1/releases/download/2024-10-02/Ocarina-SFZ+FLAC-20241002.7z",
+    "format": "7z",
+    "notes": "Ocarina recorded with a pair of portable recorders in 2019.",
+    "licenseFiles": [
+      "Ocarina SFZ+FLAC-20241002/LICENSE.txt",
+      "Ocarina SFZ+FLAC-20241002/README.txt"
+    ],
+    "bytes": 4363065,
+    "sha256": "e70ff0904b605a39c8d620bdbb5497a988d7d7b36338d0fb796e5a242fb33521",
+    "wavCount": 0,
+    "flacCount": 13,
+    "sfzCount": 1,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "e330918e3390b75e64d44d6c0ec0cd6a59251fbc08c4d5a5d28365da86d8aa16",
+    "evidencePageSha256": "c64eec2be98db4b93c666dbf2a98a494ef015144f3dd528e8eae9e6a5e8e7b82",
+    "noticeHashes": {
+      "Ocarina SFZ+FLAC-20241002/LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "Ocarina SFZ+FLAC-20241002/README.txt": "9c7a08d62f8a65dccaa933371876b5391ee1d13428f422050c97b8437ff874fe"
+    }
+  },
+  {
+    "id": "freepats-recorder",
+    "title": "Wooden Recorder",
+    "creator": "Eugene Vlaskin & FreePats",
+    "family": [
+      "woodwinds"
+    ],
+    "instruments": [
+      "recorder"
+    ],
+    "license": "CC0-1.0",
+    "evidence": "https://freepats.zenvoid.org/Wind/recorder.html#Recorder1",
+    "homepage": "https://freepats.zenvoid.org/Wind/recorder.html",
+    "url": "https://freepats.zenvoid.org/Wind/Recorder1/Recorder-SFZ+FLAC-20201205.7z",
+    "format": "7z",
+    "notes": "Wooden Venus recorder captured with an AKG wireless microphone.",
+    "licenseFiles": [
+      "Recorder-SFZ+FLAC-20201205/cc0.txt",
+      "Recorder-SFZ+FLAC-20201205/readme.txt"
+    ],
+    "bytes": 9323066,
+    "sha256": "871910afe843f90b604acb6acca99697afd0113d4cb0871a93c7660cebab30f1",
+    "wavCount": 0,
+    "flacCount": 34,
+    "sfzCount": 3,
+    "reviewed": "2026-12-15",
+    "inventorySha256": "bb7d4c00f41b9d00dad4ebe8860eb77b759c5ac2b31fce3f0da0c900cd1945c0",
+    "evidencePageSha256": "9320552da61f158cee9c798cb9650c9b2ad66b33a553ad3acef8ff058e011e83",
+    "noticeHashes": {
+      "Recorder-SFZ+FLAC-20201205/cc0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "Recorder-SFZ+FLAC-20201205/readme.txt": "28f65e722479a42975824d8c9a6149c61c6b1ef7d14b3d6b5f42897646eb3d5a"
+    }
+  }
+]

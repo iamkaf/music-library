@@ -1,0 +1,12 @@
+{
+  "samples/slow-tide-C2-v100.wav": "403063b4a73b97f2cf7f45d3a0c52c56f747e898154b6f1414dec31af8f49494",
+  "samples/slow-tide-C3-v100.wav": "7147d3a761c1c953807d8a473ebebc7256c5152158087a71ad228ecdb1f1eef6",
+  "samples/slow-tide-C4-v100.wav": "de7b35474ef38ccb821093350c87ce1d97095604a02ebc03c7e76294d7b179f6",
+  "samples/slow-tide-C5-v100.wav": "25d1043350e93e130cbc2b0f72c00684442bad0743f03076fea02102cd6fb318",
+  "samples/slow-tide-C6-v100.wav": "fb6b0fd95b0775c905513f4c04d7eb1737b4a256cc690d6345b3107e2b4b2a36",
+  "samples/slow-tide-Fs2-v100.wav": "bad3b20f1d7caef4aecb372e20a7e5a3cf096a60a29208353c1cf54b55d4ed0d",
+  "samples/slow-tide-Fs3-v100.wav": "a321aa1f95e243386bcc944c561d791324f0c215955994a8996488e6a66a2868",
+  "samples/slow-tide-Fs4-v100.wav": "8325f8cc2c314a94fe8e30ec010c5ced2eebceeca32063594032fde0ca107381",
+  "samples/slow-tide-Fs5-v100.wav": "5d1cec282fa5de3586ee0a8daae14f4fff86b405715814bd11cf0aec3db2beb1",
+  "slow-tide.sfz": "8754558fb28bba3ac6db8a4826aa1f67f86edfc6cc9637c57ee039ec17f17398"
+}

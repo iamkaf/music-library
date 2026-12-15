@@ -1,0 +1,89 @@
+{
+  "id": "slow-tide",
+  "title": "Slow Tide",
+  "family": "synth",
+  "description": "A wide, slowly breathing stereo pad with a centered core and seamless sustain loops.",
+  "samples": [
+    {
+      "file": "samples/slow-tide-C2-v100.wav",
+      "note": 36,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325566
+    },
+    {
+      "file": "samples/slow-tide-Fs2-v100.wav",
+      "note": 42,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325263
+    },
+    {
+      "file": "samples/slow-tide-C3-v100.wav",
+      "note": 48,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325566
+    },
+    {
+      "file": "samples/slow-tide-Fs3-v100.wav",
+      "note": 54,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325522
+    },
+    {
+      "file": "samples/slow-tide-C4-v100.wav",
+      "note": 60,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325383
+    },
+    {
+      "file": "samples/slow-tide-Fs4-v100.wav",
+      "note": 66,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325393
+    },
+    {
+      "file": "samples/slow-tide-C5-v100.wav",
+      "note": 72,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325475
+    },
+    {
+      "file": "samples/slow-tide-Fs5-v100.wav",
+      "note": 78,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325457
+    },
+    {
+      "file": "samples/slow-tide-C6-v100.wav",
+      "note": 84,
+      "velocity": 100,
+      "rr": 1,
+      "name": "Slow Tide",
+      "loopStart": 26880,
+      "loopEnd": 325429
+    }
+  ]
+}

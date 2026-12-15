@@ -1,0 +1,281 @@
+{
+  "id": "amber-tines",
+  "title": "Amber Tines",
+  "family": "keys",
+  "description": "A dry electric piano with a soft hammer, beating tines and a bright pickup bark on hard strikes.",
+  "samples": [
+    {
+      "file": "samples/amber-tines-C2-v036.wav",
+      "note": 36,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C2-v080.wav",
+      "note": 36,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C2-v118.wav",
+      "note": 36,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E2-v036.wav",
+      "note": 40,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E2-v080.wav",
+      "note": 40,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E2-v118.wav",
+      "note": 40,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs2-v036.wav",
+      "note": 44,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs2-v080.wav",
+      "note": 44,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs2-v118.wav",
+      "note": 44,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C3-v036.wav",
+      "note": 48,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C3-v080.wav",
+      "note": 48,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C3-v118.wav",
+      "note": 48,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E3-v036.wav",
+      "note": 52,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E3-v080.wav",
+      "note": 52,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E3-v118.wav",
+      "note": 52,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs3-v036.wav",
+      "note": 56,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs3-v080.wav",
+      "note": 56,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs3-v118.wav",
+      "note": 56,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C4-v036.wav",
+      "note": 60,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C4-v080.wav",
+      "note": 60,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C4-v118.wav",
+      "note": 60,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E4-v036.wav",
+      "note": 64,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E4-v080.wav",
+      "note": 64,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E4-v118.wav",
+      "note": 64,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs4-v036.wav",
+      "note": 68,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs4-v080.wav",
+      "note": 68,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs4-v118.wav",
+      "note": 68,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C5-v036.wav",
+      "note": 72,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C5-v080.wav",
+      "note": 72,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C5-v118.wav",
+      "note": 72,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E5-v036.wav",
+      "note": 76,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E5-v080.wav",
+      "note": 76,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-E5-v118.wav",
+      "note": 76,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs5-v036.wav",
+      "note": 80,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs5-v080.wav",
+      "note": 80,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-Gs5-v118.wav",
+      "note": 80,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C6-v036.wav",
+      "note": 84,
+      "velocity": 36,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C6-v080.wav",
+      "note": 84,
+      "velocity": 80,
+      "rr": 1,
+      "name": "Amber Tines"
+    },
+    {
+      "file": "samples/amber-tines-C6-v118.wav",
+      "note": 84,
+      "velocity": 118,
+      "rr": 1,
+      "name": "Amber Tines"
+    }
+  ]
+}

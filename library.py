@@ -1,0 +1,339 @@
+"""Offline sample finder, provenance lookup and verified instrument installer."""
+
+import argparse
+import hashlib
+import json
+import re
+import shutil
+import sys
+import tarfile
+import tempfile
+import zipfile
+from pathlib import Path, PurePosixPath
+from urllib.request import Request, urlopen
+
+BASE = Path(__file__).resolve().parent
+CHUNK = 1024 * 1024
+
+
+def load(path):
+    return (BASE / path).read_bytes()
+
+
+def read(path):
+    return json.loads(load(path))
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for block in iter(lambda: f.read(CHUNK), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def catalog():
+    data = read("catalog.json")
+    return {p["id"]: p for p in data}
+
+
+def member(name):
+    parts = name.split("/")
+    if (
+        any(part in ("", ".", "..") for part in parts)
+        or any(c in name for c in "\\:\x00")
+        or PurePosixPath(name).suffix.lower() not in {".wav", ".flac", ".sfz"}
+    ):
+        raise ValueError(f"Unexpected member {name!r}")
+    return Path(*parts)
+
+
+def inventory(pack):
+    path = BASE / "origins" / (pack["id"] + ".json")
+    if digest(path) != pack["inventorySha256"]:
+        raise ValueError(f"Inventory changed for {pack['id']}")
+    entries = read(path)
+    for name in entries:
+        member(name)
+    return entries
+
+
+def check_files(folder, entries):
+    for name, sha in entries.items():
+        path = folder / member(name)
+        if not path.is_file() or path.is_symlink() or digest(path) != sha:
+            raise ValueError(f"Missing or changed file: {path}")
+
+
+def download(pack, path):
+    print(
+        f"Downloading {pack['title']} ({pack['bytes'] / 1e6:.1f} MB)", file=sys.stderr
+    )
+    req = Request(pack["url"], headers={"User-Agent": "iamkaf-music-library/1"})
+    with urlopen(req, timeout=120) as response, path.open("xb") as f:
+        if not response.geturl().startswith("https://"):
+            raise ValueError("Expected an HTTPS download")
+        for block in iter(lambda: response.read(CHUNK), b""):
+            f.write(block)
+            if f.tell() > pack["bytes"]:
+                raise ValueError("Download larger than expected")
+            if sys.stderr.isatty():
+                print(f"\r{f.tell() / pack['bytes']:.0%}", end="", file=sys.stderr)
+    if sys.stderr.isatty():
+        print(file=sys.stderr)
+
+
+def copy_member(src, target):
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with src, target.open("xb") as out:
+        shutil.copyfileobj(src, out, CHUNK)
+
+
+def sevenzip():
+    try:
+        import py7zr
+    except ImportError:
+        raise ValueError(
+            "This pack needs py7zr. Run python3 -m pip install -r requirements.txt"
+        ) from None
+    return py7zr
+
+
+def unpack(archive, fmt, entries, dest):
+    # Even verified archives can contain photos, installers and proprietary extras.
+    paths = {name: dest / member(name) for name in entries}
+    if fmt == "zip":
+        with zipfile.ZipFile(archive) as z:
+            for name, path in paths.items():
+                copy_member(z.open(name), path)
+    elif fmt.startswith("tar."):
+        with tarfile.open(archive, "r|*") as t:
+            for info in t:
+                if info.name in paths and info.isfile():
+                    copy_member(t.extractfile(info), paths[info.name])
+    elif fmt == "7z":
+        with sevenzip().SevenZipFile(archive, mode="r") as z:
+            if any(i.is_symlink for i in z.list()):
+                raise ValueError("Unexpected links in 7z archive")
+            z.extract(path=dest, targets=list(paths))
+    else:
+        raise ValueError("Unknown archive format")
+    actual = {p.relative_to(dest).as_posix() for p in dest.rglob("*") if not p.is_dir()}
+    if actual != set(paths):
+        raise ValueError(f"Archive mismatch: {sorted(actual ^ set(paths))[:3]}")
+    check_files(dest, entries)
+
+
+def location(pack, root):
+    return (BASE / "instruments" if pack["format"] == "bundled" else root) / pack["id"]
+
+
+def install(pack, root, archive=None):
+    dest = location(pack, root)
+    entries = inventory(pack)
+    if dest.exists() or pack["format"] == "bundled":
+        check_files(dest, entries)
+        return dest
+    if pack["format"] == "7z":
+        sevenzip()
+    root.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=root) as tmp:
+        out = Path(tmp) / "instrument"
+        out.mkdir()
+        if archive is None:
+            archive = Path(tmp) / "download"
+            download(pack, archive)
+        if archive.stat().st_size != pack["bytes"] or digest(archive) != pack["sha256"]:
+            raise ValueError(
+                "Archive differs from the pinned release. No files installed."
+            )
+        unpack(archive, pack["format"], entries, out)
+        record = {"source": pack, "files": entries, "transformation": "verbatim"}
+        (out / "provenance.json").write_text(
+            json.dumps(record, indent=2) + "\n", encoding="utf8"
+        )
+        out.rename(dest)
+    return dest
+
+
+def trace(files, packs):
+    """Return every matching source, including byte-identical duplicates."""
+    by_hash = {}
+    for pack in packs.values():
+        for name, sha in inventory(pack).items():
+            by_hash.setdefault(sha, []).append({"pack": pack["id"], "path": name})
+    clips = read("previews.json")
+    previews = {v["sha256"]: v for v in clips.values()}
+    sources, records, missing = {}, [], False
+    for path in files:
+        sha = digest(path)
+        row = {"file": str(path), "sha256": sha, "matches": by_hash.get(sha, [])}
+        if sha in previews:
+            row["preview"] = previews[sha]
+        for match in row["matches"] + row.get("preview", {}).get("inputs", []):
+            sources[match["pack"]] = packs[match["pack"]]
+        if not row["matches"] and "preview" not in row:
+            missing = True
+        records.append(row)
+    return {
+        "catalogSha256": digest(BASE / "catalog.json"),
+        "sources": sources,
+        "files": records,
+    }, missing
+
+
+def audit(packs, root, selected):
+    clips = read("previews.json")
+    indexes = {p["id"]: inventory(p) for p in packs.values()}
+    if set(clips) != set(packs) | {"afterglow"}:
+        raise ValueError("Preview list differs from catalog")
+    for key, clip in clips.items():
+        if (
+            not clip["inputs"]
+            or not clip["process"]
+            or digest(BASE / clip["file"]) != clip["sha256"]
+        ):
+            raise ValueError(f"Preview failed: {key}")
+        for src in clip["inputs"]:
+            if indexes[src["pack"]].get(src["path"]) != src["sha256"]:
+                raise ValueError(f"Preview input differs: {src}")
+    count = 0
+    for key, pack in packs.items():
+        if selected and key not in selected:
+            continue
+        if (
+            "generator" in pack
+            and digest(BASE / pack["generator"]) != pack["generatorSha256"]
+        ):
+            raise ValueError("Generator changed: " + key)
+        if pack["format"] == "bundled":
+            if (
+                digest(BASE / "instruments" / key / "pack.json")
+                != pack["parametersSha256"]
+                or digest(BASE / "LICENSE") != pack["licenseFileSha256"]
+            ):
+                raise ValueError("Instrument metadata changed: " + key)
+        folder = location(pack, root)
+        if selected or folder.exists() or pack["format"] == "bundled":
+            check_files(folder, indexes[key])
+            if pack["format"] != "bundled":
+                receipt = read(folder.resolve() / "provenance.json")
+                if receipt["source"] != pack or receipt["files"] != indexes[key]:
+                    raise ValueError(f"Local receipt changed: {key}")
+            count += 1
+    print(f"OK · {len(packs)} inventories, {len(clips)} previews, {count} local packs")
+
+
+def browse():
+    import http.server
+    import webbrowser
+
+    class Handler(http.server.SimpleHTTPRequestHandler):
+        def __init__(self, *args, **kwargs):
+            super().__init__(*args, directory=str(BASE), **kwargs)
+
+        def send_head(self):
+            if not re.fullmatch(
+                r"/(index\.html|catalog\.json|previews\.json|previews/[a-z0-9-]+\.mp3|origins/[a-z0-9-]+\.json|art/[a-z0-9-]+\.svg|LICENSE)?",
+                self.path,
+            ):
+                self.send_error(404)
+                return
+            return super().send_head()
+
+    with http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
+        url = f"http://127.0.0.1:{server.server_port}/"
+        print(url, flush=True)
+        webbrowser.open(url)
+        server.serve_forever()
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument(
+        "--root", type=Path, default=BASE / "Library", help="external instrument folder"
+    )
+    actions = cli.add_subparsers(dest="action", required=True)
+    actions.add_parser("browse", help="open the offline audio browser")
+    actions.add_parser(
+        "list", help="search by name, artist or instrument"
+    ).add_argument("terms", nargs="*")
+    get = actions.add_parser("get", help="verify and install named packs")
+    get.add_argument("ids", nargs="+", help="pack IDs or all")
+    get.add_argument(
+        "--archive", type=Path, help="use an existing archive for one pack"
+    )
+    tr = actions.add_parser(
+        "trace", help="look up files by content and print a JSON receipt"
+    )
+    tr.add_argument("files", type=Path, nargs="+")
+    tr.add_argument("--render", type=Path, help="finished song or other derived output")
+    tr.add_argument(
+        "--process", help="describe the transformation applied to these inputs"
+    )
+    actions.add_parser(
+        "verify", help="check catalog, previews and local files"
+    ).add_argument("ids", nargs="*")
+    args = cli.parse_args()
+    packs = catalog()
+    if args.action == "browse":
+        browse()
+    elif args.action == "list":
+        for key, p in packs.items():
+            label = (
+                "included"
+                if p["format"] == "bundled"
+                else f"{p['bytes'] / 1e6:7.1f} MB"
+            )
+            hay = " ".join(
+                [
+                    key,
+                    p["title"],
+                    p["creator"],
+                    *p["family"],
+                    *p["instruments"],
+                    p["notes"],
+                ]
+            )
+            if all(term.casefold() in hay.casefold() for term in args.terms):
+                print(f"{key:32} {label:>11}   {p['title']}")
+    elif args.action == "trace":
+        result, missing = trace(args.files, packs)
+        if (args.render is None) != (not args.process):
+            cli.error("Provide --render and --process together")
+        if args.render:
+            result["render"] = {
+                "file": str(args.render),
+                "sha256": digest(args.render),
+                "process": args.process,
+            }
+        result["complete"] = not missing
+        print(json.dumps(result, indent=2))
+        return int(missing)
+    else:
+        ids = list(packs) if args.ids == ["all"] else args.ids
+        unknown = set(ids) - packs.keys()
+        if unknown:
+            cli.error("Unknown packs: " + ", ".join(sorted(unknown)))
+        if args.action == "verify":
+            audit(packs, args.root, ids)
+        else:
+            if args.archive and len(ids) != 1:
+                cli.error("--archive takes a single pack")
+            failures = 0
+            for key in ids:
+                try:
+                    print(install(packs[key], args.root, args.archive))
+                except Exception as exc:
+                    failures += 1
+                    print(f"{key}: {exc}", file=sys.stderr)
+            return int(bool(failures))
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except KeyboardInterrupt:
+        sys.exit(130)
+    except (OSError, ValueError, KeyError) as exc:
+        sys.exit(str(exc))

@@ -1,0 +1,13 @@
+// Slow Tide
+// A wide, slowly breathing stereo pad with a centered core and seamless sustain loops.
+
+<group> volume=-7 amp_veltrack=77 ampeg_release=1.38
+<region> sample=samples/slow-tide-C2-v100.wav pitch_keycenter=36 lokey=33 hikey=38 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325565
+<region> sample=samples/slow-tide-Fs2-v100.wav pitch_keycenter=42 lokey=39 hikey=44 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325262
+<region> sample=samples/slow-tide-C3-v100.wav pitch_keycenter=48 lokey=45 hikey=50 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325565
+<region> sample=samples/slow-tide-Fs3-v100.wav pitch_keycenter=54 lokey=51 hikey=56 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325521
+<region> sample=samples/slow-tide-C4-v100.wav pitch_keycenter=60 lokey=57 hikey=62 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325382
+<region> sample=samples/slow-tide-Fs4-v100.wav pitch_keycenter=66 lokey=63 hikey=68 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325392
+<region> sample=samples/slow-tide-C5-v100.wav pitch_keycenter=72 lokey=69 hikey=74 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325474
+<region> sample=samples/slow-tide-Fs5-v100.wav pitch_keycenter=78 lokey=75 hikey=80 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325456
+<region> sample=samples/slow-tide-C6-v100.wav pitch_keycenter=84 lokey=81 hikey=87 lovel=1 hivel=127 loop_mode=loop_continuous loop_start=26880 loop_end=325428

@@ -1,0 +1,1394 @@
+{
+  "id": "daybreak",
+  "title": "Daybreak",
+  "family": "percussion",
+  "description": "22 synthesized drum voices with warm tuned skins, wire snares, a deep sub kick and bright, shimmery metals. Three velocity layers and three round robins per key.",
+  "samples": [
+    {
+      "file": "samples/35-sub-kick-v032-r1.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/35-sub-kick-v032-r2.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/35-sub-kick-v032-r3.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/35-sub-kick-v080-r1.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/35-sub-kick-v080-r2.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/35-sub-kick-v080-r3.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/35-sub-kick-v115-r1.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/35-sub-kick-v115-r2.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/35-sub-kick-v115-r3.wav",
+      "name": "Sub Kick",
+      "note": 35,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/36-kick-v032-r1.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/36-kick-v032-r2.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/36-kick-v032-r3.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/36-kick-v080-r1.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/36-kick-v080-r2.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/36-kick-v080-r3.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/36-kick-v115-r1.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/36-kick-v115-r2.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/36-kick-v115-r3.wav",
+      "name": "Kick",
+      "note": 36,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/37-side-stick-v032-r1.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/37-side-stick-v032-r2.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/37-side-stick-v032-r3.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/37-side-stick-v080-r1.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/37-side-stick-v080-r2.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/37-side-stick-v080-r3.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/37-side-stick-v115-r1.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/37-side-stick-v115-r2.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/37-side-stick-v115-r3.wav",
+      "name": "Side Stick",
+      "note": 37,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/38-snare-v032-r1.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/38-snare-v032-r2.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/38-snare-v032-r3.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/38-snare-v080-r1.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/38-snare-v080-r2.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/38-snare-v080-r3.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/38-snare-v115-r1.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/38-snare-v115-r2.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/38-snare-v115-r3.wav",
+      "name": "Snare",
+      "note": 38,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/39-clap-v032-r1.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/39-clap-v032-r2.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/39-clap-v032-r3.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/39-clap-v080-r1.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/39-clap-v080-r2.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/39-clap-v080-r3.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/39-clap-v115-r1.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/39-clap-v115-r2.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/39-clap-v115-r3.wav",
+      "name": "Clap",
+      "note": 39,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/40-snap-snare-v032-r1.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/40-snap-snare-v032-r2.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/40-snap-snare-v032-r3.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/40-snap-snare-v080-r1.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/40-snap-snare-v080-r2.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/40-snap-snare-v080-r3.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/40-snap-snare-v115-r1.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/40-snap-snare-v115-r2.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/40-snap-snare-v115-r3.wav",
+      "name": "Snap Snare",
+      "note": 40,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/41-floor-tom-v032-r1.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/41-floor-tom-v032-r2.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/41-floor-tom-v032-r3.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/41-floor-tom-v080-r1.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/41-floor-tom-v080-r2.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/41-floor-tom-v080-r3.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/41-floor-tom-v115-r1.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/41-floor-tom-v115-r2.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/41-floor-tom-v115-r3.wav",
+      "name": "Floor Tom",
+      "note": 41,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/42-closed-hat-v032-r1.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/42-closed-hat-v032-r2.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/42-closed-hat-v032-r3.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/42-closed-hat-v080-r1.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/42-closed-hat-v080-r2.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/42-closed-hat-v080-r3.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/42-closed-hat-v115-r1.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/42-closed-hat-v115-r2.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/42-closed-hat-v115-r3.wav",
+      "name": "Closed Hat",
+      "note": 42,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/44-pedal-hat-v032-r1.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/44-pedal-hat-v032-r2.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/44-pedal-hat-v032-r3.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/44-pedal-hat-v080-r1.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/44-pedal-hat-v080-r2.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/44-pedal-hat-v080-r3.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/44-pedal-hat-v115-r1.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/44-pedal-hat-v115-r2.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/44-pedal-hat-v115-r3.wav",
+      "name": "Pedal Hat",
+      "note": 44,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/45-low-tom-v032-r1.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/45-low-tom-v032-r2.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/45-low-tom-v032-r3.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/45-low-tom-v080-r1.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/45-low-tom-v080-r2.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/45-low-tom-v080-r3.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/45-low-tom-v115-r1.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/45-low-tom-v115-r2.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/45-low-tom-v115-r3.wav",
+      "name": "Low Tom",
+      "note": 45,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/46-open-hat-v032-r1.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/46-open-hat-v032-r2.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/46-open-hat-v032-r3.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/46-open-hat-v080-r1.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/46-open-hat-v080-r2.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/46-open-hat-v080-r3.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/46-open-hat-v115-r1.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/46-open-hat-v115-r2.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/46-open-hat-v115-r3.wav",
+      "name": "Open Hat",
+      "note": 46,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/48-high-tom-v032-r1.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/48-high-tom-v032-r2.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/48-high-tom-v032-r3.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/48-high-tom-v080-r1.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/48-high-tom-v080-r2.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/48-high-tom-v080-r3.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/48-high-tom-v115-r1.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/48-high-tom-v115-r2.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/48-high-tom-v115-r3.wav",
+      "name": "High Tom",
+      "note": 48,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/49-crash-v032-r1.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/49-crash-v032-r2.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/49-crash-v032-r3.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/49-crash-v080-r1.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/49-crash-v080-r2.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/49-crash-v080-r3.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/49-crash-v115-r1.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/49-crash-v115-r2.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/49-crash-v115-r3.wav",
+      "name": "Crash",
+      "note": 49,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/51-ride-v032-r1.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/51-ride-v032-r2.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/51-ride-v032-r3.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/51-ride-v080-r1.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/51-ride-v080-r2.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/51-ride-v080-r3.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/51-ride-v115-r1.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/51-ride-v115-r2.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/51-ride-v115-r3.wav",
+      "name": "Ride",
+      "note": 51,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/54-tambourine-v032-r1.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/54-tambourine-v032-r2.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/54-tambourine-v032-r3.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/54-tambourine-v080-r1.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/54-tambourine-v080-r2.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/54-tambourine-v080-r3.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/54-tambourine-v115-r1.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/54-tambourine-v115-r2.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/54-tambourine-v115-r3.wav",
+      "name": "Tambourine",
+      "note": 54,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/56-cowbell-v032-r1.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/56-cowbell-v032-r2.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/56-cowbell-v032-r3.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/56-cowbell-v080-r1.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/56-cowbell-v080-r2.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/56-cowbell-v080-r3.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/56-cowbell-v115-r1.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/56-cowbell-v115-r2.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/56-cowbell-v115-r3.wav",
+      "name": "Cowbell",
+      "note": 56,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/62-muted-conga-v032-r1.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/62-muted-conga-v032-r2.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/62-muted-conga-v032-r3.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/62-muted-conga-v080-r1.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/62-muted-conga-v080-r2.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/62-muted-conga-v080-r3.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/62-muted-conga-v115-r1.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/62-muted-conga-v115-r2.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/62-muted-conga-v115-r3.wav",
+      "name": "Muted Conga",
+      "note": 62,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/63-high-conga-v032-r1.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/63-high-conga-v032-r2.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/63-high-conga-v032-r3.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/63-high-conga-v080-r1.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/63-high-conga-v080-r2.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/63-high-conga-v080-r3.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/63-high-conga-v115-r1.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/63-high-conga-v115-r2.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/63-high-conga-v115-r3.wav",
+      "name": "High Conga",
+      "note": 63,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/64-low-conga-v032-r1.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/64-low-conga-v032-r2.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/64-low-conga-v032-r3.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/64-low-conga-v080-r1.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/64-low-conga-v080-r2.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/64-low-conga-v080-r3.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/64-low-conga-v115-r1.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/64-low-conga-v115-r2.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/64-low-conga-v115-r3.wav",
+      "name": "Low Conga",
+      "note": 64,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/70-shaker-v032-r1.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/70-shaker-v032-r2.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/70-shaker-v032-r3.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/70-shaker-v080-r1.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/70-shaker-v080-r2.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/70-shaker-v080-r3.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/70-shaker-v115-r1.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/70-shaker-v115-r2.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/70-shaker-v115-r3.wav",
+      "name": "Shaker",
+      "note": 70,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/75-claves-v032-r1.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/75-claves-v032-r2.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/75-claves-v032-r3.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/75-claves-v080-r1.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/75-claves-v080-r2.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/75-claves-v080-r3.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/75-claves-v115-r1.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/75-claves-v115-r2.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/75-claves-v115-r3.wav",
+      "name": "Claves",
+      "note": 75,
+      "velocity": 115,
+      "rr": 3
+    },
+    {
+      "file": "samples/76-woodblock-v032-r1.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 32,
+      "rr": 1
+    },
+    {
+      "file": "samples/76-woodblock-v032-r2.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 32,
+      "rr": 2
+    },
+    {
+      "file": "samples/76-woodblock-v032-r3.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 32,
+      "rr": 3
+    },
+    {
+      "file": "samples/76-woodblock-v080-r1.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 80,
+      "rr": 1
+    },
+    {
+      "file": "samples/76-woodblock-v080-r2.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 80,
+      "rr": 2
+    },
+    {
+      "file": "samples/76-woodblock-v080-r3.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 80,
+      "rr": 3
+    },
+    {
+      "file": "samples/76-woodblock-v115-r1.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 115,
+      "rr": 1
+    },
+    {
+      "file": "samples/76-woodblock-v115-r2.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 115,
+      "rr": 2
+    },
+    {
+      "file": "samples/76-woodblock-v115-r3.wav",
+      "name": "Woodblock",
+      "note": 76,
+      "velocity": 115,
+      "rr": 3
+    }
+  ]
+}

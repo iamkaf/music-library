@@ -1,0 +1,30 @@
+// Cloud Glass
+// Paired glass resonances with a felt attack at low velocities and a harder mallet above them.
+
+<group> volume=-7 amp_veltrack=77 ampeg_release=0.74
+<region> sample=samples/cloud-glass-C2-v048.wav pitch_keycenter=36 lokey=33 hikey=37 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C2-v112.wav pitch_keycenter=36 lokey=33 hikey=37 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-E2-v048.wav pitch_keycenter=40 lokey=38 hikey=41 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-E2-v112.wav pitch_keycenter=40 lokey=38 hikey=41 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-Gs2-v048.wav pitch_keycenter=44 lokey=42 hikey=45 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-Gs2-v112.wav pitch_keycenter=44 lokey=42 hikey=45 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C3-v048.wav pitch_keycenter=48 lokey=46 hikey=49 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C3-v112.wav pitch_keycenter=48 lokey=46 hikey=49 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-E3-v048.wav pitch_keycenter=52 lokey=50 hikey=53 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-E3-v112.wav pitch_keycenter=52 lokey=50 hikey=53 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-Gs3-v048.wav pitch_keycenter=56 lokey=54 hikey=57 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-Gs3-v112.wav pitch_keycenter=56 lokey=54 hikey=57 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C4-v048.wav pitch_keycenter=60 lokey=58 hikey=61 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C4-v112.wav pitch_keycenter=60 lokey=58 hikey=61 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-E4-v048.wav pitch_keycenter=64 lokey=62 hikey=65 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-E4-v112.wav pitch_keycenter=64 lokey=62 hikey=65 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-Gs4-v048.wav pitch_keycenter=68 lokey=66 hikey=69 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-Gs4-v112.wav pitch_keycenter=68 lokey=66 hikey=69 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C5-v048.wav pitch_keycenter=72 lokey=70 hikey=73 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C5-v112.wav pitch_keycenter=72 lokey=70 hikey=73 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-E5-v048.wav pitch_keycenter=76 lokey=74 hikey=77 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-E5-v112.wav pitch_keycenter=76 lokey=74 hikey=77 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-Gs5-v048.wav pitch_keycenter=80 lokey=78 hikey=81 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-Gs5-v112.wav pitch_keycenter=80 lokey=78 hikey=81 lovel=81 hivel=127 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C6-v048.wav pitch_keycenter=84 lokey=82 hikey=87 lovel=1 hivel=80 loop_mode=no_loop
+<region> sample=samples/cloud-glass-C6-v112.wav pitch_keycenter=84 lokey=82 hikey=87 lovel=81 hivel=127 loop_mode=no_loop

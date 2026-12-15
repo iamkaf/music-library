@@ -1,0 +1,266 @@
+// Daybreak | CC0-1.0
+<global> loop_mode=one_shot pitch_keytrack=0 amp_veltrack=42
+
+// Sub Kick
+<group> key=35 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/35-sub-kick-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/35-sub-kick-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/35-sub-kick-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/35-sub-kick-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/35-sub-kick-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/35-sub-kick-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/35-sub-kick-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/35-sub-kick-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/35-sub-kick-v115-r3.wav
+
+// Kick
+<group> key=36 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/36-kick-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/36-kick-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/36-kick-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/36-kick-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/36-kick-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/36-kick-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/36-kick-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/36-kick-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/36-kick-v115-r3.wav
+
+// Side Stick
+<group> key=37 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/37-side-stick-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/37-side-stick-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/37-side-stick-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/37-side-stick-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/37-side-stick-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/37-side-stick-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/37-side-stick-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/37-side-stick-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/37-side-stick-v115-r3.wav
+
+// Snare
+<group> key=38 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/38-snare-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/38-snare-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/38-snare-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/38-snare-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/38-snare-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/38-snare-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/38-snare-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/38-snare-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/38-snare-v115-r3.wav
+
+// Clap
+<group> key=39 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/39-clap-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/39-clap-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/39-clap-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/39-clap-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/39-clap-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/39-clap-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/39-clap-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/39-clap-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/39-clap-v115-r3.wav
+
+// Snap Snare
+<group> key=40 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/40-snap-snare-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/40-snap-snare-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/40-snap-snare-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/40-snap-snare-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/40-snap-snare-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/40-snap-snare-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/40-snap-snare-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/40-snap-snare-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/40-snap-snare-v115-r3.wav
+
+// Floor Tom
+<group> key=41 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/41-floor-tom-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/41-floor-tom-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/41-floor-tom-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/41-floor-tom-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/41-floor-tom-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/41-floor-tom-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/41-floor-tom-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/41-floor-tom-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/41-floor-tom-v115-r3.wav
+
+// Closed Hat
+<group> key=42 seq_length=3 group=1 off_by=1 off_mode=fast
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/42-closed-hat-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/42-closed-hat-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/42-closed-hat-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/42-closed-hat-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/42-closed-hat-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/42-closed-hat-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/42-closed-hat-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/42-closed-hat-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/42-closed-hat-v115-r3.wav
+
+// Pedal Hat
+<group> key=44 seq_length=3 group=1 off_by=1 off_mode=fast
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/44-pedal-hat-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/44-pedal-hat-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/44-pedal-hat-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/44-pedal-hat-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/44-pedal-hat-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/44-pedal-hat-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/44-pedal-hat-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/44-pedal-hat-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/44-pedal-hat-v115-r3.wav
+
+// Low Tom
+<group> key=45 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/45-low-tom-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/45-low-tom-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/45-low-tom-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/45-low-tom-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/45-low-tom-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/45-low-tom-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/45-low-tom-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/45-low-tom-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/45-low-tom-v115-r3.wav
+
+// Open Hat
+<group> key=46 seq_length=3 group=1 off_by=1 off_mode=fast
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/46-open-hat-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/46-open-hat-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/46-open-hat-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/46-open-hat-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/46-open-hat-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/46-open-hat-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/46-open-hat-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/46-open-hat-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/46-open-hat-v115-r3.wav
+
+// High Tom
+<group> key=48 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/48-high-tom-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/48-high-tom-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/48-high-tom-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/48-high-tom-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/48-high-tom-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/48-high-tom-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/48-high-tom-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/48-high-tom-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/48-high-tom-v115-r3.wav
+
+// Crash
+<group> key=49 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/49-crash-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/49-crash-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/49-crash-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/49-crash-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/49-crash-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/49-crash-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/49-crash-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/49-crash-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/49-crash-v115-r3.wav
+
+// Ride
+<group> key=51 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/51-ride-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/51-ride-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/51-ride-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/51-ride-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/51-ride-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/51-ride-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/51-ride-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/51-ride-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/51-ride-v115-r3.wav
+
+// Tambourine
+<group> key=54 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/54-tambourine-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/54-tambourine-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/54-tambourine-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/54-tambourine-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/54-tambourine-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/54-tambourine-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/54-tambourine-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/54-tambourine-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/54-tambourine-v115-r3.wav
+
+// Cowbell
+<group> key=56 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/56-cowbell-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/56-cowbell-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/56-cowbell-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/56-cowbell-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/56-cowbell-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/56-cowbell-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/56-cowbell-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/56-cowbell-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/56-cowbell-v115-r3.wav
+
+// Muted Conga
+<group> key=62 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/62-muted-conga-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/62-muted-conga-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/62-muted-conga-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/62-muted-conga-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/62-muted-conga-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/62-muted-conga-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/62-muted-conga-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/62-muted-conga-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/62-muted-conga-v115-r3.wav
+
+// High Conga
+<group> key=63 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/63-high-conga-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/63-high-conga-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/63-high-conga-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/63-high-conga-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/63-high-conga-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/63-high-conga-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/63-high-conga-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/63-high-conga-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/63-high-conga-v115-r3.wav
+
+// Low Conga
+<group> key=64 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/64-low-conga-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/64-low-conga-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/64-low-conga-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/64-low-conga-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/64-low-conga-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/64-low-conga-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/64-low-conga-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/64-low-conga-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/64-low-conga-v115-r3.wav
+
+// Shaker
+<group> key=70 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/70-shaker-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/70-shaker-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/70-shaker-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/70-shaker-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/70-shaker-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/70-shaker-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/70-shaker-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/70-shaker-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/70-shaker-v115-r3.wav
+
+// Claves
+<group> key=75 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/75-claves-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/75-claves-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/75-claves-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/75-claves-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/75-claves-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/75-claves-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/75-claves-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/75-claves-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/75-claves-v115-r3.wav
+
+// Woodblock
+<group> key=76 seq_length=3
+<region> lovel=1 hivel=55 seq_position=1 sample=samples/76-woodblock-v032-r1.wav
+<region> lovel=1 hivel=55 seq_position=2 sample=samples/76-woodblock-v032-r2.wav
+<region> lovel=1 hivel=55 seq_position=3 sample=samples/76-woodblock-v032-r3.wav
+<region> lovel=56 hivel=96 seq_position=1 sample=samples/76-woodblock-v080-r1.wav
+<region> lovel=56 hivel=96 seq_position=2 sample=samples/76-woodblock-v080-r2.wav
+<region> lovel=56 hivel=96 seq_position=3 sample=samples/76-woodblock-v080-r3.wav
+<region> lovel=97 hivel=127 seq_position=1 sample=samples/76-woodblock-v115-r1.wav
+<region> lovel=97 hivel=127 seq_position=2 sample=samples/76-woodblock-v115-r2.wav
+<region> lovel=97 hivel=127 seq_position=3 sample=samples/76-woodblock-v115-r3.wav

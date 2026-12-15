@@ -1,0 +1,43 @@
+// Amber Tines
+// A dry electric piano with a soft hammer, beating tines and a bright pickup bark on hard strikes.
+
+<group> volume=-7 amp_veltrack=77 ampeg_release=0.22
+<region> sample=samples/amber-tines-C2-v036.wav pitch_keycenter=36 lokey=33 hikey=37 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-C2-v080.wav pitch_keycenter=36 lokey=33 hikey=37 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-C2-v118.wav pitch_keycenter=36 lokey=33 hikey=37 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-E2-v036.wav pitch_keycenter=40 lokey=38 hikey=41 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-E2-v080.wav pitch_keycenter=40 lokey=38 hikey=41 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-E2-v118.wav pitch_keycenter=40 lokey=38 hikey=41 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs2-v036.wav pitch_keycenter=44 lokey=42 hikey=45 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs2-v080.wav pitch_keycenter=44 lokey=42 hikey=45 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs2-v118.wav pitch_keycenter=44 lokey=42 hikey=45 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-C3-v036.wav pitch_keycenter=48 lokey=46 hikey=49 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-C3-v080.wav pitch_keycenter=48 lokey=46 hikey=49 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-C3-v118.wav pitch_keycenter=48 lokey=46 hikey=49 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-E3-v036.wav pitch_keycenter=52 lokey=50 hikey=53 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-E3-v080.wav pitch_keycenter=52 lokey=50 hikey=53 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-E3-v118.wav pitch_keycenter=52 lokey=50 hikey=53 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs3-v036.wav pitch_keycenter=56 lokey=54 hikey=57 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs3-v080.wav pitch_keycenter=56 lokey=54 hikey=57 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs3-v118.wav pitch_keycenter=56 lokey=54 hikey=57 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-C4-v036.wav pitch_keycenter=60 lokey=58 hikey=61 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-C4-v080.wav pitch_keycenter=60 lokey=58 hikey=61 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-C4-v118.wav pitch_keycenter=60 lokey=58 hikey=61 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-E4-v036.wav pitch_keycenter=64 lokey=62 hikey=65 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-E4-v080.wav pitch_keycenter=64 lokey=62 hikey=65 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-E4-v118.wav pitch_keycenter=64 lokey=62 hikey=65 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs4-v036.wav pitch_keycenter=68 lokey=66 hikey=69 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs4-v080.wav pitch_keycenter=68 lokey=66 hikey=69 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs4-v118.wav pitch_keycenter=68 lokey=66 hikey=69 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-C5-v036.wav pitch_keycenter=72 lokey=70 hikey=73 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-C5-v080.wav pitch_keycenter=72 lokey=70 hikey=73 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-C5-v118.wav pitch_keycenter=72 lokey=70 hikey=73 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-E5-v036.wav pitch_keycenter=76 lokey=74 hikey=77 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-E5-v080.wav pitch_keycenter=76 lokey=74 hikey=77 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-E5-v118.wav pitch_keycenter=76 lokey=74 hikey=77 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs5-v036.wav pitch_keycenter=80 lokey=78 hikey=81 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs5-v080.wav pitch_keycenter=80 lokey=78 hikey=81 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-Gs5-v118.wav pitch_keycenter=80 lokey=78 hikey=81 lovel=100 hivel=127 loop_mode=no_loop
+<region> sample=samples/amber-tines-C6-v036.wav pitch_keycenter=84 lokey=82 hikey=87 lovel=1 hivel=58 loop_mode=no_loop
+<region> sample=samples/amber-tines-C6-v080.wav pitch_keycenter=84 lokey=82 hikey=87 lovel=59 hivel=99 loop_mode=no_loop
+<region> sample=samples/amber-tines-C6-v118.wav pitch_keycenter=84 lokey=82 hikey=87 lovel=100 hivel=127 loop_mode=no_loop

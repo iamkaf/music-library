@@ -1,0 +1,2 @@
+# Only required to install 7z packs
+py7zr==1.1.4
