@@ -1,0 +1,890 @@
+{
+  "tag": "samples-a6e5e9f9a048",
+  "packs": {
+    "272-merry-orks": [
+      {
+        "name": "272-merry-orks--01-of-01--f1517ca0d5d36042.zip",
+        "bytes": 45720793,
+        "sha256": "f1517ca0d5d360422336d67b1755e5e02e5375f4c5969fd751152cbda41ff6f1"
+      }
+    ],
+    "a4-grit": [
+      {
+        "name": "a4-grit--01-of-01--44db98c50eb953b2.zip",
+        "bytes": 123863424,
+        "sha256": "44db98c50eb953b24207adf6355957f9c17659fab9367c887513757d1fde295f"
+      }
+    ],
+    "aliexpress-erhu": [
+      {
+        "name": "aliexpress-erhu--01-of-01--1800014fe77c04c5.zip",
+        "bytes": 92885459,
+        "sha256": "1800014fe77c04c5a6e0501fd9f135c6b0696e9afb4dc56ae5a485c1b61594f5"
+      }
+    ],
+    "amber-tines": [
+      {
+        "name": "amber-tines--01-of-01--7cdb935e5e2b4648.zip",
+        "bytes": 30073140,
+        "sha256": "7cdb935e5e2b4648de538e54edfd164b5ab093200ba4c18255d0cb6866a6fe03"
+      }
+    ],
+    "bear-sax": [
+      {
+        "name": "bear-sax--01-of-01--2ca670d6d4d4d6f9.zip",
+        "bytes": 144137801,
+        "sha256": "2ca670d6d4d4d6f929cb0f146116e967e5c33d1004b1b3411dccebb8e99ba7a0"
+      }
+    ],
+    "big-little-bass": [
+      {
+        "name": "big-little-bass--01-of-01--0991060a8d1f101b.zip",
+        "bytes": 314125928,
+        "sha256": "0991060a8d1f101b6dcaa8bdc9e0ab38af1b94c78d7254e9773acccb90310877"
+      }
+    ],
+    "big-rusty-drums": [
+      {
+        "name": "big-rusty-drums--01-of-01--cacb2a64e7eda5bd.zip",
+        "bytes": 708400949,
+        "sha256": "cacb2a64e7eda5bddaa57ccb859dc9746e354c78ff2635e1bd5eb2da09898c71"
+      }
+    ],
+    "bigcat-cello": [
+      {
+        "name": "bigcat-cello--01-of-01--6c9560f2c4519856.zip",
+        "bytes": 141981463,
+        "sha256": "6c9560f2c4519856b9c36653a6ba1a9be5f1eeea29a7581adb7da3098b6baaae"
+      }
+    ],
+    "black-and-blue-basses": [
+      {
+        "name": "black-and-blue-basses--01-of-01--5b340f36281f124a.zip",
+        "bytes": 1124976579,
+        "sha256": "5b340f36281f124a0e107bdbf5cd80c08359df8d1e09a892094a1c9683f721d6"
+      }
+    ],
+    "black-and-green-guitars": [
+      {
+        "name": "black-and-green-guitars--01-of-01--49fb1198da9d3540.zip",
+        "bytes": 580142917,
+        "sha256": "49fb1198da9d35403446c4dc5dcdac76d3057ca38e3f54ac303fb0b96014bbfa"
+      }
+    ],
+    "black-lodge-metal": [
+      {
+        "name": "black-lodge-metal--01-of-01--810b97dc46c5fbe2.zip",
+        "bytes": 6955319,
+        "sha256": "810b97dc46c5fbe2666198bb790031e337af7aa3997e7ad1baf08a42261541d4"
+      }
+    ],
+    "body-percussion": [
+      {
+        "name": "body-percussion--01-of-01--6a536f5435bc2678.zip",
+        "bytes": 61841006,
+        "sha256": "6a536f5435bc2678d3b535ffa0fee8e39412d705df340231cf072a5bbacdfa3d"
+      }
+    ],
+    "caveman-cosmonaut": [
+      {
+        "name": "caveman-cosmonaut--01-of-01--242cf41f7e3fceae.zip",
+        "bytes": 106659734,
+        "sha256": "242cf41f7e3fceae7f012e20860a2507e2bd594754a052df573395f53d0a21bb"
+      }
+    ],
+    "cherry-presses": [
+      {
+        "name": "cherry-presses--01-of-01--e978221f0ba73f2c.zip",
+        "bytes": 829807,
+        "sha256": "e978221f0ba73f2c787f0acdddf2aeb31f5a19a1f3049ce3b7c66cd49d71df7a"
+      }
+    ],
+    "clipabay-kit": [
+      {
+        "name": "clipabay-kit--01-of-01--f1355eaae0c4082a.zip",
+        "bytes": 16920810,
+        "sha256": "f1355eaae0c4082a8a3ac5dcde69680198225b0848f2b950bf452ac12a260bfc"
+      }
+    ],
+    "cloud-glass": [
+      {
+        "name": "cloud-glass--01-of-01--c2cf26bb71534f83.zip",
+        "bytes": 17150080,
+        "sha256": "c2cf26bb71534f83743c5c51b3720ed82403353488e8e8eef1dece642cd125b6"
+      }
+    ],
+    "cowsynth": [
+      {
+        "name": "cowsynth--01-of-01--57da2e476cf85c9d.zip",
+        "bytes": 14846522,
+        "sha256": "57da2e476cf85c9d395bafd89eef65c1f3e1539df5d6f5111b3a15d66b4ac865"
+      }
+    ],
+    "cs30-ominous": [
+      {
+        "name": "cs30-ominous--01-of-01--02f0991f7c0f19d0.zip",
+        "bytes": 69030126,
+        "sha256": "02f0991f7c0f19d0ca2d18f47550de2cbafa00b4e0ee969df6a4946b4c613dfb"
+      }
+    ],
+    "cs30-strings": [
+      {
+        "name": "cs30-strings--01-of-01--90e724bd852fc728.zip",
+        "bytes": 48870650,
+        "sha256": "90e724bd852fc72822d8a9535f57e92188796f0d0665cfa2d1ee44954d0477bd"
+      }
+    ],
+    "dagu": [
+      {
+        "name": "dagu--01-of-01--43293ea18fc4d7ad.zip",
+        "bytes": 3857648,
+        "sha256": "43293ea18fc4d7ad390a317bfb5f59d9d06d398b77f3bbbb5c3f794137426116"
+      }
+    ],
+    "daybreak": [
+      {
+        "name": "daybreak--01-of-01--ac13323ac7e12945.zip",
+        "bytes": 15100863,
+        "sha256": "ac13323ac7e12945879f6c38f192e309b247f4577b72379f33d61342cec70acd"
+      }
+    ],
+    "drumbrute": [
+      {
+        "name": "drumbrute--01-of-01--941311b3752d783d.zip",
+        "bytes": 3110886,
+        "sha256": "941311b3752d783d433271d002632797de820633dd42551aac748a7c98f41dc2"
+      }
+    ],
+    "emilyguitar": [
+      {
+        "name": "emilyguitar--01-of-01--42fba1590c860cda.zip",
+        "bytes": 125629576,
+        "sha256": "42fba1590c860cda563a342241583b47acb669cb6472a8a430576949378ce548"
+      }
+    ],
+    "ergo-eub": [
+      {
+        "name": "ergo-eub--01-of-01--9946a19bcf3cc06c.zip",
+        "bytes": 249168458,
+        "sha256": "9946a19bcf3cc06c16eacc931ff6de64d7eb5359aa43e7b8a6f68f1f3d31ade2"
+      }
+    ],
+    "fashionbass": [
+      {
+        "name": "fashionbass--01-of-01--7eecc884fea6f7a8.zip",
+        "bytes": 345455610,
+        "sha256": "7eecc884fea6f7a866ba4f70222b619230f734e9a099e480ab898378a773e474"
+      }
+    ],
+    "frankensnare": [
+      {
+        "name": "frankensnare--01-of-01--82dbcc9ba6251e24.zip",
+        "bytes": 360229531,
+        "sha256": "82dbcc9ba6251e2458cb9b7af085638248ac328d48cce79159dc465757937c90"
+      }
+    ],
+    "freepats-accordion": [
+      {
+        "name": "freepats-accordion--01-of-01--d1a7790aa94ab90b.zip",
+        "bytes": 4485628,
+        "sha256": "d1a7790aa94ab90b494718a8bc4b7d9ee73a379bbc1a3f2343bc5b5e9e544b47"
+      }
+    ],
+    "freepats-bagpipe": [
+      {
+        "name": "freepats-bagpipe--01-of-01--33be454d9012721b.zip",
+        "bytes": 16322930,
+        "sha256": "33be454d9012721bf3676934ead926c2c470f88f65705ab55d669c78d29275d1"
+      }
+    ],
+    "freepats-bass-lead": [
+      {
+        "name": "freepats-bass-lead--01-of-01--b03e10bbfbd059b7.zip",
+        "bytes": 4164569,
+        "sha256": "b03e10bbfbd059b769f4b7382c41e314a00ab8e16e583f2244106f503a6b9f89"
+      }
+    ],
+    "freepats-bowed": [
+      {
+        "name": "freepats-bowed--01-of-01--35cb023678a6243c.zip",
+        "bytes": 12189050,
+        "sha256": "35cb023678a6243c9306e81751f2d566b540715d5cfec82a2ce1ce16c060330c"
+      }
+    ],
+    "freepats-calliope": [
+      {
+        "name": "freepats-calliope--01-of-01--4ddb735990a72aa0.zip",
+        "bytes": 3819100,
+        "sha256": "4ddb735990a72aa0b84aa9eff98662b2f880280c4b3f5d1035f8064fe68b1694"
+      }
+    ],
+    "freepats-choir": [
+      {
+        "name": "freepats-choir--01-of-01--273b00a4803df057.zip",
+        "bytes": 6923644,
+        "sha256": "273b00a4803df057a55aeeb6aa908efdd5037f3af873217aa2bef126529f3a11"
+      }
+    ],
+    "freepats-church-organ": [
+      {
+        "name": "freepats-church-organ--01-of-01--751d7c3f873d55fb.zip",
+        "bytes": 14466157,
+        "sha256": "751d7c3f873d55fb8bd2b02e1a1114ae7050ba1f77a9faf52a7b3696821ac09b"
+      }
+    ],
+    "freepats-clarinet": [
+      {
+        "name": "freepats-clarinet--01-of-01--07f06ec125a0e9e3.zip",
+        "bytes": 7405239,
+        "sha256": "07f06ec125a0e9e3e9ae286c392e03f8cd9e0b054bf78e43e9852eac363ad61c"
+      }
+    ],
+    "freepats-classical-guitar": [
+      {
+        "name": "freepats-classical-guitar--01-of-01--8bd18357e7b30636.zip",
+        "bytes": 5317557,
+        "sha256": "8bd18357e7b30636c5216548876b9835b86ef084fb73a2ae4c7e0efdce5d1739"
+      }
+    ],
+    "freepats-concert-harp": [
+      {
+        "name": "freepats-concert-harp--01-of-01--ac2b292ea267f80e.zip",
+        "bytes": 5435966,
+        "sha256": "ac2b292ea267f80e3bf96887cc71b0344c2f7a1afb5d5e0e8332fcbb5ace5e64"
+      }
+    ],
+    "freepats-crystal": [
+      {
+        "name": "freepats-crystal--01-of-01--4fcf6d89c17882f5.zip",
+        "bytes": 2736671,
+        "sha256": "4fcf6d89c17882f53c9c3b36245bd8633d79cd60062a195fa0df5fead08e91a9"
+      }
+    ],
+    "freepats-drawbar-organ": [
+      {
+        "name": "freepats-drawbar-organ--01-of-01--a94b9927c8916afd.zip",
+        "bytes": 6519563,
+        "sha256": "a94b9927c8916afde17ba96f417d2890bba27fac029202a565c9235a0e98e176"
+      }
+    ],
+    "freepats-fifths": [
+      {
+        "name": "freepats-fifths--01-of-01--968f0cfc4d36d9fc.zip",
+        "bytes": 8067632,
+        "sha256": "968f0cfc4d36d9fce4adfbf659f17872014ba63b5766fffb8bf3901f3f8fe4d5"
+      }
+    ],
+    "freepats-fm-piano-1": [
+      {
+        "name": "freepats-fm-piano-1--01-of-01--581b1c3bc45cf732.zip",
+        "bytes": 25335607,
+        "sha256": "581b1c3bc45cf732f03fcc2ee0cbb4e07d55b21af5fcb072d035931e9452057c"
+      }
+    ],
+    "freepats-fm-piano-2": [
+      {
+        "name": "freepats-fm-piano-2--01-of-01--ac3b89e9badb656b.zip",
+        "bytes": 9227404,
+        "sha256": "ac3b89e9badb656b050167fc9396d2081eb57e24b54877b203dd2e64489e6628"
+      }
+    ],
+    "freepats-fsbs-clean": [
+      {
+        "name": "freepats-fsbs-clean--01-of-01--6dca0052af41b711.zip",
+        "bytes": 129393207,
+        "sha256": "6dca0052af41b71124004c2961ebcfd4b76701faa6aa8111f62553c3651e7e0a"
+      }
+    ],
+    "freepats-fsbs-direct": [
+      {
+        "name": "freepats-fsbs-direct--01-of-01--45e8604563eba797.zip",
+        "bytes": 78591734,
+        "sha256": "45e8604563eba79732dbd97e740d63c953db4acf064da200b2031cffc30704b6"
+      }
+    ],
+    "freepats-fsbs-dist-1": [
+      {
+        "name": "freepats-fsbs-dist-1--01-of-01--e405dcc122d6fdde.zip",
+        "bytes": 315373560,
+        "sha256": "e405dcc122d6fdde03bac14fecfae0a8f08c8dea81d6410671cf4e6789eb9571"
+      }
+    ],
+    "freepats-fsbs-dist-2": [
+      {
+        "name": "freepats-fsbs-dist-2--01-of-01--b0a6d2a6712e7c54.zip",
+        "bytes": 136970840,
+        "sha256": "b0a6d2a6712e7c548454993cddb9d6e5b88795f074c0c003c80a9de662cecae7"
+      }
+    ],
+    "freepats-fsbs-jazz": [
+      {
+        "name": "freepats-fsbs-jazz--01-of-01--d51b5e53662729aa.zip",
+        "bytes": 67646713,
+        "sha256": "d51b5e53662729aaaafaa9a7c6b5d195870ed0a3998cf8f954246fdde52aa61c"
+      }
+    ],
+    "freepats-goblins": [
+      {
+        "name": "freepats-goblins--01-of-01--b042b315d233619a.zip",
+        "bytes": 11153359,
+        "sha256": "b042b315d233619ae3d3572a7950a1b1f949b6a81ba9ba8d1806ef1f7bb27a06"
+      }
+    ],
+    "freepats-hang": [
+      {
+        "name": "freepats-hang--01-of-01--4c33c18d3fb94b66.zip",
+        "bytes": 13704738,
+        "sha256": "4c33c18d3fb94b66f5e35d021de18ded9a891d9b03818355d29e0ed0dc14d64b"
+      }
+    ],
+    "freepats-jaw-harp": [
+      {
+        "name": "freepats-jaw-harp--01-of-01--4f72d105ca6b5641.zip",
+        "bytes": 3547550,
+        "sha256": "4f72d105ca6b56411dc3f315869f09193aaf32ec65b53e9826760bac1888f35e"
+      }
+    ],
+    "freepats-kalimba": [
+      {
+        "name": "freepats-kalimba--01-of-01--dad0c44d164579d5.zip",
+        "bytes": 14824084,
+        "sha256": "dad0c44d164579d55d4bed583e71a7dc155232cd4c59e5b478426238b164c695"
+      }
+    ],
+    "freepats-lately-bass": [
+      {
+        "name": "freepats-lately-bass--01-of-01--8a1a197396810c2d.zip",
+        "bytes": 1294203,
+        "sha256": "8a1a197396810c2d7ca9963c68c6db1247eb079fb03fea4aa07535e57a96a7a8"
+      }
+    ],
+    "freepats-new-age": [
+      {
+        "name": "freepats-new-age--01-of-01--7c4ec9daea78a393.zip",
+        "bytes": 4623444,
+        "sha256": "7c4ec9daea78a393d841e100d2c57a6cbe7614c0709d4287341e0bacc7a802e4"
+      }
+    ],
+    "freepats-ocarina": [
+      {
+        "name": "freepats-ocarina--01-of-01--93d63fa07a4523f4.zip",
+        "bytes": 4354235,
+        "sha256": "93d63fa07a4523f4f068fcd3dac1a5d41885cdc108f69cddb9abe26aaff2d050"
+      }
+    ],
+    "freepats-old-piano": [
+      {
+        "name": "freepats-old-piano--01-of-01--c5dbdd87d706d44a.zip",
+        "bytes": 34579613,
+        "sha256": "c5dbdd87d706d44a12f89766dc4127978d8cf87f56a67c8737b256d8f01c4c42"
+      }
+    ],
+    "freepats-percussive-organ": [
+      {
+        "name": "freepats-percussive-organ--01-of-01--9262742a69e0e46d.zip",
+        "bytes": 14568524,
+        "sha256": "9262742a69e0e46d258281c8cd9cc87a5c5abef006bfb5f490aad4f63bc5f643"
+      }
+    ],
+    "freepats-rbx-finger": [
+      {
+        "name": "freepats-rbx-finger--01-of-01--47d7670f9439ccf6.zip",
+        "bytes": 3360340,
+        "sha256": "47d7670f9439ccf6b41055326061cdd41fce8f8dec9e7b256c80778809f7964f"
+      }
+    ],
+    "freepats-rbx-picked": [
+      {
+        "name": "freepats-rbx-picked--01-of-01--e1c9ece6a158e840.zip",
+        "bytes": 2936275,
+        "sha256": "e1c9ece6a158e840d0c2c6266994c0d3ed7ef0989920eebcadbd8e7fbbfb72d4"
+      }
+    ],
+    "freepats-recorder": [
+      {
+        "name": "freepats-recorder--01-of-01--e8d3414e442640a0.zip",
+        "bytes": 9448945,
+        "sha256": "e8d3414e442640a09a835617893a811559fd76428326f410d765dc7697401174"
+      }
+    ],
+    "freepats-rock-organ": [
+      {
+        "name": "freepats-rock-organ--01-of-01--33634f4a5ac3d012.zip",
+        "bytes": 13646712,
+        "sha256": "33634f4a5ac3d0120443e09b823852614ca05c4401eb4b6454d7d9527809102f"
+      }
+    ],
+    "freepats-sci-fi": [
+      {
+        "name": "freepats-sci-fi--01-of-01--20960f9cace80e6a.zip",
+        "bytes": 14091496,
+        "sha256": "20960f9cace80e6a635cecdcca6e9f887626ab1bcb25652f257f50fe7e05e47c"
+      }
+    ],
+    "freepats-soundtrack": [
+      {
+        "name": "freepats-soundtrack--01-of-01--1b05c1893437fae4.zip",
+        "bytes": 10462236,
+        "sha256": "1b05c1893437fae42cdad9aa14042d2a9166343b0b053d8723fe070918bdaffd"
+      }
+    ],
+    "freepats-square": [
+      {
+        "name": "freepats-square--01-of-01--102536cd36ace2ab.zip",
+        "bytes": 7444206,
+        "sha256": "102536cd36ace2abbeb6958da35151530f482ee5caa45fbed75f635542a6002f"
+      }
+    ],
+    "freepats-sweep": [
+      {
+        "name": "freepats-sweep--01-of-01--728d52b3acc43be5.zip",
+        "bytes": 3123889,
+        "sha256": "728d52b3acc43be5922bb49bd06467cf9cfe1a074ee57dc5e7990ce588565e65"
+      }
+    ],
+    "freepats-synth-bass-1": [
+      {
+        "name": "freepats-synth-bass-1--01-of-01--98593e55c1872ad1.zip",
+        "bytes": 1012353,
+        "sha256": "98593e55c1872ad15aac5d971937714293174f3653825f3b9ffb3ab03f5c18c5"
+      }
+    ],
+    "freepats-synth-bass-2": [
+      {
+        "name": "freepats-synth-bass-2--01-of-01--e52e2752014e4364.zip",
+        "bytes": 2769602,
+        "sha256": "e52e2752014e4364993da58fd65b291f73d28245f6b9f271bb81c4f95c4a474e"
+      }
+    ],
+    "freepats-synth-brass-1": [
+      {
+        "name": "freepats-synth-brass-1--01-of-01--ab0b92855653d01d.zip",
+        "bytes": 3185192,
+        "sha256": "ab0b92855653d01ddff0fd8bb571f1f21ff1b37f4df2375deeb2bd4843c7d2e9"
+      }
+    ],
+    "freepats-synth-brass-2": [
+      {
+        "name": "freepats-synth-brass-2--01-of-01--32966e20b458c928.zip",
+        "bytes": 2073324,
+        "sha256": "32966e20b458c9283ad7324251a13ad7891db2f969f07a41acb6596c4e9b1cc9"
+      }
+    ],
+    "freepats-synth-percussion": [
+      {
+        "name": "freepats-synth-percussion--01-of-01--ece6c46bdd62fd14.zip",
+        "bytes": 2466139,
+        "sha256": "ece6c46bdd62fd14068efaf02499bb2419df649bcf5c8eeedd8a3924e932a719"
+      }
+    ],
+    "freepats-synth-strings-1": [
+      {
+        "name": "freepats-synth-strings-1--01-of-01--cce09d22c6054765.zip",
+        "bytes": 3942242,
+        "sha256": "cce09d22c6054765e382656fc11718655ee947916d382916c8265977cbe124af"
+      }
+    ],
+    "freepats-synth-strings-2": [
+      {
+        "name": "freepats-synth-strings-2--01-of-01--dcd71136612238c2.zip",
+        "bytes": 5862442,
+        "sha256": "dcd71136612238c25a127c24a4ca334386a1cb6152d359d6e4cf5bda8596e6f7"
+      }
+    ],
+    "freepats-tenor-sax": [
+      {
+        "name": "freepats-tenor-sax--01-of-01--0426921f93ad33f4.zip",
+        "bytes": 32594522,
+        "sha256": "0426921f93ad33f485a7514649532f349c27cb8c11127244e52d72549c5b1a3e"
+      }
+    ],
+    "freepats-tenor-ukulele": [
+      {
+        "name": "freepats-tenor-ukulele--01-of-01--016385fd63cb9248.zip",
+        "bytes": 4000262,
+        "sha256": "016385fd63cb92485727f58c0ebae7b788353c114c7cbc1e0e228725c0d129d3"
+      }
+    ],
+    "freepats-timpani": [
+      {
+        "name": "freepats-timpani--01-of-01--7dec63ffa38ed1ae.zip",
+        "bytes": 33757779,
+        "sha256": "7dec63ffa38ed1ae8c65698eb7b7b5c9b5a187047667272bae29a739bc210d95"
+      }
+    ],
+    "freepats-tubular-bells": [
+      {
+        "name": "freepats-tubular-bells--01-of-01--dcad4c717ba49466.zip",
+        "bytes": 14209892,
+        "sha256": "dcad4c717ba49466ae67f9e41ffa9f7d88bee51221cbe2bd94e33d6e1002ea75"
+      }
+    ],
+    "freepats-upright-kw": [
+      {
+        "name": "freepats-upright-kw--01-of-01--1b9db7f9a4970a92.zip",
+        "bytes": 32838029,
+        "sha256": "1b9db7f9a4970a92ebd5585f7057cf8361532e4340cd8c22c0a68e4deac3e994"
+      }
+    ],
+    "freepats-water-glasses": [
+      {
+        "name": "freepats-water-glasses--01-of-01--cd4004fe779c2f13.zip",
+        "bytes": 11890315,
+        "sha256": "cd4004fe779c2f132c3295ffc532b4d9b8fb509d0297c609cec5bb03eec24a34"
+      }
+    ],
+    "freepats-world-percussion": [
+      {
+        "name": "freepats-world-percussion--01-of-01--7cf6ea6448021ea1.zip",
+        "bytes": 13172057,
+        "sha256": "7cf6ea6448021ea132410628ae387f0ef09c031a69d4ab5f67630be3392a29ad"
+      }
+    ],
+    "freepats-xylophone": [
+      {
+        "name": "freepats-xylophone--01-of-01--0a87d3c401168248.zip",
+        "bytes": 2610675,
+        "sha256": "0a87d3c401168248933bc61caca402b4d07fd752aa979e06f295b44a94c524f8"
+      }
+    ],
+    "ganjo": [
+      {
+        "name": "ganjo--01-of-01--9c24106283f78c61.zip",
+        "bytes": 24529879,
+        "sha256": "9c24106283f78c61a0ec444f4f358f6267d661fabb78ad3a76a4d68794446e65"
+      }
+    ],
+    "gogodze-phu-vol-i": [
+      {
+        "name": "gogodze-phu-vol-i--01-of-01--a50709b47970d5e3.zip",
+        "bytes": 89276082,
+        "sha256": "a50709b47970d5e353bb1d086f8107959f47fd3b853f487a356afb5de9b498e4"
+      }
+    ],
+    "gogodze-phu-vol-ii": [
+      {
+        "name": "gogodze-phu-vol-ii--01-of-01--2ba85365e7caf265.zip",
+        "bytes": 484630322,
+        "sha256": "2ba85365e7caf2655068773360da498197229bee0ed3c8634e98e1056d208184"
+      }
+    ],
+    "growlybass": [
+      {
+        "name": "growlybass--01-of-01--53a131f7575627ae.zip",
+        "bytes": 190872122,
+        "sha256": "53a131f7575627ae9f6e9722d0723734fe1b6a51056c457a41316f1cadc9bb9f"
+      }
+    ],
+    "horse-pulse": [
+      {
+        "name": "horse-pulse--01-of-01--3e4f9f08cd81e8bc.zip",
+        "bytes": 191567287,
+        "sha256": "3e4f9f08cd81e8bc04c6a04c78cb113f84b999696eae7361e2fcc49c0197f375"
+      }
+    ],
+    "jrhodes-gm": [
+      {
+        "name": "jrhodes-gm--01-of-01--323639661e2fe007.zip",
+        "bytes": 6215249,
+        "sha256": "323639661e2fe0072e27ba7af3fd53aa47f88d8fc813a4dae73594fdb96621e4"
+      }
+    ],
+    "jsteel": [
+      {
+        "name": "jsteel--01-of-01--3e88b1bcddb6a988.zip",
+        "bytes": 37804870,
+        "sha256": "3e88b1bcddb6a988df9f7ced37974cb914d74d626ad439bca6a6612bfa7898d3"
+      }
+    ],
+    "legato-vocal": [
+      {
+        "name": "legato-vocal--01-of-01--6466419f0e3b0a86.zip",
+        "bytes": 171195042,
+        "sha256": "6466419f0e3b0a86ed118369d52712773829595df3c9005e96691b3abfc00321"
+      }
+    ],
+    "libre-sample-pack": [
+      {
+        "name": "libre-sample-pack--01-of-01--11abd453bb93fbcb.zip",
+        "bytes": 123675317,
+        "sha256": "11abd453bb93fbcbc158205632a97c8d2cb3a31a112871eaeec5da394c294db4"
+      }
+    ],
+    "meatbass": [
+      {
+        "name": "meatbass--01-of-01--7910117aff4542f6.zip",
+        "bytes": 295671617,
+        "sha256": "7910117aff4542f6bb3d8a065704cf91373ced86769e45e70981d7db6b8f2725"
+      }
+    ],
+    "meta-nylon-guitar": [
+      {
+        "name": "meta-nylon-guitar--01-of-01--7638cd6d8aaeac9b.zip",
+        "bytes": 550091453,
+        "sha256": "7638cd6d8aaeac9b848c6d83933dafb9efe40805731003ee83fe4c2f7663fe24"
+      }
+    ],
+    "meta-piano": [
+      {
+        "name": "meta-piano--01-of-01--81116af1ad82e03e.zip",
+        "bytes": 891750226,
+        "sha256": "81116af1ad82e03ecd734f4fc09bf18aa4104ea9f80b3489eca7c9664b2dcb9f"
+      }
+    ],
+    "meta-steel-guitar": [
+      {
+        "name": "meta-steel-guitar--01-of-01--ee49a2470cbed6d7.zip",
+        "bytes": 845424924,
+        "sha256": "ee49a2470cbed6d73a8b97c80c6940b500e5f1115327a79bfbadfacfa3729d22"
+      }
+    ],
+    "mustel": [
+      {
+        "name": "mustel--01-of-01--32f7fcc090f5c877.zip",
+        "bytes": 66309656,
+        "sha256": "32f7fcc090f5c877f93cdc041a66e1f2db06dc272cd1e9c6096e4bd5cf87a058"
+      }
+    ],
+    "osiris-piano": [
+      {
+        "name": "osiris-piano--01-of-01--92a59e0b7c70c952.zip",
+        "bytes": 484102029,
+        "sha256": "92a59e0b7c70c952ba5d05c03d0eedd9520d8f8c581f5f627ff04fb3fb41518c"
+      }
+    ],
+    "panflute": [
+      {
+        "name": "panflute--01-of-01--174b1101a792eeb9.zip",
+        "bytes": 9036344,
+        "sha256": "174b1101a792eeb9e07a6821f7a109eae7d887bb438ca11674b5d39c313667c4"
+      }
+    ],
+    "pastabass": [
+      {
+        "name": "pastabass--01-of-01--f3aa6824d8471daa.zip",
+        "bytes": 487458997,
+        "sha256": "f3aa6824d8471daa574bab3d51bafbabeff2677d9e8c29cb677eeed4ae8a1367"
+      }
+    ],
+    "producer-mouth": [
+      {
+        "name": "producer-mouth--01-of-01--a4c38aa00cb9c6b7.zip",
+        "bytes": 9788178,
+        "sha256": "a4c38aa00cb9c6b7a5cad5bf6bdf789393ca93a80b4d4dc27bff069a37f1aa3e"
+      }
+    ],
+    "producer-spanish": [
+      {
+        "name": "producer-spanish--01-of-01--1d48fc1789d86670.zip",
+        "bytes": 15322484,
+        "sha256": "1d48fc1789d866702e22f86353dcdecff2abec2369940a6d0c11157022dbd42b"
+      }
+    ],
+    "producer-voices": [
+      {
+        "name": "producer-voices--01-of-01--ae64688a31ae0101.zip",
+        "bytes": 635286243,
+        "sha256": "ae64688a31ae0101a50a1861742dce9c34a6300a7a542fb89e59669ff698a1d2"
+      }
+    ],
+    "sardin-music-box": [
+      {
+        "name": "sardin-music-box--01-of-01--cdcee7b9dc4643c4.zip",
+        "bytes": 4814698,
+        "sha256": "cdcee7b9dc4643c40031f3574a48dd6355ad00718ced97cf00ef33fab8027360"
+      }
+    ],
+    "scarypiano": [
+      {
+        "name": "scarypiano--01-of-01--3098a78448f7b68c.zip",
+        "bytes": 585830805,
+        "sha256": "3098a78448f7b68ce9323f1749e62c12b5f8350f1683d7a6a9bf969fd605011f"
+      }
+    ],
+    "sh2": [
+      {
+        "name": "sh2--01-of-01--f3a4707c5cb72faf.zip",
+        "bytes": 52331892,
+        "sha256": "f3a4707c5cb72faff2f355a666e9ee0c8df32d5f19d5fe3c6df16d4a108b0514"
+      }
+    ],
+    "shinyguitar": [
+      {
+        "name": "shinyguitar--01-of-01--8fc38adf702bd19b.zip",
+        "bytes": 460311973,
+        "sha256": "8fc38adf702bd19b20804cd97dab0cbe818ac78174a43d7cea17579751e7017d"
+      }
+    ],
+    "sitar-and-strings": [
+      {
+        "name": "sitar-and-strings--01-of-01--7ea7fb8db1a3d889.zip",
+        "bytes": 25158211,
+        "sha256": "7ea7fb8db1a3d88928e713076062c82d150bdd07863c761aac2ce8787355b408"
+      }
+    ],
+    "slow-tide": [
+      {
+        "name": "slow-tide--01-of-01--fe75479ed7f71b8a.zip",
+        "bytes": 19531901,
+        "sha256": "fe75479ed7f71b8a2ebdf6d0c18135fb01e1e5cf6508659fb5fbf08e4a2191aa"
+      }
+    ],
+    "smolken-double-bass": [
+      {
+        "name": "smolken-double-bass--01-of-01--d51f05d948b5aa37.zip",
+        "bytes": 289028564,
+        "sha256": "d51f05d948b5aa37b6f7fd04008a059537207b10fd8c50de1511c02c8e240744"
+      }
+    ],
+    "sneakybass": [
+      {
+        "name": "sneakybass--01-of-01--b7a60226e7bed01c.zip",
+        "bytes": 415376524,
+        "sha256": "b7a60226e7bed01cff2aca9a5afee8627072d03165a903e705901b10dc4843eb"
+      }
+    ],
+    "spectmorph-voices": [
+      {
+        "name": "spectmorph-voices--01-of-01--cbcbd1f45a7dfdad.zip",
+        "bytes": 16540889,
+        "sha256": "cbcbd1f45a7dfdad8e181aa81cefbabeb59fb5f0d3e4a1ee32dfb01cc93c7c8b"
+      }
+    ],
+    "squidpipes": [
+      {
+        "name": "squidpipes--01-of-01--36b5db1f76fec138.zip",
+        "bytes": 52039867,
+        "sha256": "36b5db1f76fec13869c7f927e35fe3fbda9b6ecda087cca8f14146544801c36a"
+      }
+    ],
+    "stargate-originals": [
+      {
+        "name": "stargate-originals--01-of-01--df163c7831454801.zip",
+        "bytes": 83435624,
+        "sha256": "df163c7831454801951208114609601f3833388e8288f47d5c78e98f2f8d99d6"
+      }
+    ],
+    "storm-arwen": [
+      {
+        "name": "storm-arwen--01-of-01--83973455ca55e0ae.zip",
+        "bytes": 22800962,
+        "sha256": "83973455ca55e0aef988e631ed12e7f596c2b9280727e2f254cd6050fb0ed110"
+      }
+    ],
+    "string-cyborgs": [
+      {
+        "name": "string-cyborgs--01-of-01--ccffb1e2d6b76c79.zip",
+        "bytes": 74485003,
+        "sha256": "ccffb1e2d6b76c793be457086b29b3fbe2a1dab3d95f0f9cae6cd515c33cf8d3"
+      }
+    ],
+    "swagbass": [
+      {
+        "name": "swagbass--01-of-01--3a3782b2bf20986b.zip",
+        "bytes": 174338106,
+        "sha256": "3a3782b2bf20986b9236fccf9eb16f1bb04d74df5ae720159bc33fbd6a12fffa"
+      }
+    ],
+    "swirly-drums": [
+      {
+        "name": "swirly-drums--01-of-01--7c205d77fd2eaa8d.zip",
+        "bytes": 1822976642,
+        "sha256": "7c205d77fd2eaa8d7ab988265e14d15baf65197d67fd8d89c597135073e1c146"
+      }
+    ],
+    "the-hat-with-the-phat": [
+      {
+        "name": "the-hat-with-the-phat--01-of-01--83c641fa01e69de3.zip",
+        "bytes": 979245485,
+        "sha256": "83c641fa01e69de31122db80e2c203e28799adedc68d0903255bd6af645d1ef7"
+      }
+    ],
+    "the-shop": [
+      {
+        "name": "the-shop--01-of-01--f5e4e84b5ffc2d04.zip",
+        "bytes": 9254925,
+        "sha256": "f5e4e84b5ffc2d046ec3a1c1ff731b5f41bca07dc58dfa1ce97b77aa8fda6c34"
+      }
+    ],
+    "unruly-drums": [
+      {
+        "name": "unruly-drums--01-of-01--1727e37e6ba82449.zip",
+        "bytes": 798436231,
+        "sha256": "1727e37e6ba8244921dff825a1a67967e107c72c09e3c06e51ae46c412c60aba"
+      }
+    ],
+    "vcsl": [
+      {
+        "name": "vcsl--01-of-02--7bc8078fcd0d0fa7.zip",
+        "bytes": 1884374990,
+        "sha256": "7bc8078fcd0d0fa738c6ebc55b5a7ebc4baa97a476cfc4fec5f47c6168847fd4"
+      },
+      {
+        "name": "vcsl--02-of-02--18da7680dac0e926.zip",
+        "bytes": 1194332003,
+        "sha256": "18da7680dac0e926b3c2100654770fb9f2e4f57990e3c4f024590d845cc5fe36"
+      }
+    ],
+    "virtuosity-drums": [
+      {
+        "name": "virtuosity-drums--01-of-01--b0e307ce12748747.zip",
+        "bytes": 1471431185,
+        "sha256": "b0e307ce12748747f67a936135dc97422e41217367659662151a41e78615892f"
+      }
+    ],
+    "voice-oohs": [
+      {
+        "name": "voice-oohs--01-of-01--0119b4c405020d35.zip",
+        "bytes": 7505639,
+        "sha256": "0119b4c405020d35f506860f378965950db2819b25e429bacd9b58a786ad1381"
+      }
+    ],
+    "vsco-2-ce": [
+      {
+        "name": "vsco-2-ce--01-of-02--d2dc04f644566c54.zip",
+        "bytes": 1888521693,
+        "sha256": "d2dc04f644566c543192a8376b9b9bd46a6079bb2caba4151d59d6132a3d6e80"
+      },
+      {
+        "name": "vsco-2-ce--02-of-02--d19f3e194f305d7e.zip",
+        "bytes": 1291492953,
+        "sha256": "d19f3e194f305d7e1e99bd08dc8b4f2336082aa1a1b2f4e69aae18792a42d3df"
+      }
+    ],
+    "war-tuba": [
+      {
+        "name": "war-tuba--01-of-01--9f2c10017bf053e9.zip",
+        "bytes": 139173441,
+        "sha256": "9f2c10017bf053e92cb673464e0b50ec7f576b79dfa4e9a001c97c7de3fb3ff7"
+      }
+    ],
+    "weresax": [
+      {
+        "name": "weresax--01-of-01--2b2becd7b3471f4c.zip",
+        "bytes": 202606734,
+        "sha256": "2b2becd7b3471f4c44060156d31b41d0c8d381d65920ce58396993a1bd49d8b6"
+      }
+    ],
+    "window-rain": [
+      {
+        "name": "window-rain--01-of-01--ee30c902279db24f.zip",
+        "bytes": 1926319,
+        "sha256": "ee30c902279db24f7fc92d5025f5f8079f24847c74518587914431fd71784b71"
+      }
+    ],
+    "xsxb": [
+      {
+        "name": "xsxb--01-of-01--94f64bb0c5a32ab8.zip",
+        "bytes": 13034795,
+        "sha256": "94f64bb0c5a32ab831661f9d8ae14293630137dbe232f398a5b6caf7f6d38a64"
+      }
+    ],
+    "zamenhof-error": [
+      {
+        "name": "zamenhof-error--01-of-01--c98de2722c21aa55.zip",
+        "bytes": 121187565,
+        "sha256": "c98de2722c21aa55583b3ce832350578462230333523f0839dc921d8b3dd8de1"
+      }
+    ]
+  }
+}

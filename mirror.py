@@ -33,7 +33,7 @@ def package(pack, work, limit=PART_LIMIT):
     if pack["license"] != "CC0-1.0" or not re.fullmatch("[a-z0-9-]+", key):
         raise ValueError(f"Unexpected pack {key}")
     entries = library.inventory(pack)
-    folder = library.install(pack, work)
+    folder = library.install(pack, work, upstream=True)
     groups = [[]]
     size = 0
     for name in sorted(entries):
@@ -172,6 +172,19 @@ def build(rid, packs, shard):
         raise RuntimeError("Incomplete packs: " + ", ".join(failures))
 
 
+def release_index(remote, packs):
+    """Pin the published asset sizes and digests for offline lookup."""
+    index = {}
+    for key in sorted(packs):
+        if not complete(key, remote):
+            raise ValueError(f"Incomplete release for {key}")
+        index[key] = [
+            {"name": name, "bytes": asset["size"], "sha256": asset["digest"][7:]}
+            for name, asset in sorted(remote.items()) if name.startswith(key + "--")
+        ]
+    return {"tag": TAG, "packs": index}
+
+
 def publish(rid, packs):
     remote = assets(rid)
     missing = [key for key in packs if not complete(key, remote)]
@@ -207,9 +220,14 @@ Catalog SHA-256 `{FINGERPRINT}`"""
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["prepare", "build", "publish"])
+    parser.add_argument("action", choices=["prepare", "build", "publish", "index"])
     parser.add_argument("--shard", type=int, choices=range(SHARDS), default=0)
     args = parser.parse_args()
+    if args.action == "index":
+        published = api(f"{API}/tags/{TAG}")
+        index = release_index(assets(published["id"]), library.catalog())
+        (library.BASE / "release.json").write_text(json.dumps(index, indent=2) + "\n", encoding="utf8")
+        parser.exit()
     release = draft(create=args.action == "prepare")
     print(f"{TAG} / release {release}", flush=True)
     if args.action == "build":

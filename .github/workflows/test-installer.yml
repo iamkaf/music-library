@@ -1,0 +1,27 @@
+name: Test sample installer
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/test-installer.yml]
+permissions:
+  contents: read
+jobs:
+  install:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Test offline installation and integrity checks
+        run: python3 -m unittest -v test_installer test_mirror
+      - name: Compare GitHub and original files
+        run: |
+          python3 library.py get cherry-presses freepats-synth-bass-1
+          python3 library.py --root original get --upstream cherry-presses
+          diff -qr Library/cherry-presses original/cherry-presses
+      - name: Install a multipart pack and verify the result
+        run: |
+          python3 library.py get vsco-2-ce
+          python3 library.py verify cherry-presses freepats-synth-bass-1 vsco-2-ce

@@ -10,6 +10,7 @@ import tarfile
 import tempfile
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
+from functools import cache
 from pathlib import Path, PurePosixPath
 from urllib.request import Request, urlopen
 
@@ -199,7 +200,95 @@ def receipt_for(pack, entries):
     return record
 
 
-def install(pack, root, archive=None):
+@cache
+def release():
+    return read("release.json")
+
+
+def install_release(pack, entries, tmp, out):
+    key = pack["id"]
+    index = release()
+    parts = index["packs"].get(key)
+    if not parts:
+        raise ValueError(f"No release for {key}. Try get --upstream {key}")
+    base = "https://github.com/iamkaf/music-library/releases/download/" + index["tag"]
+    remaining = set(entries)
+    archive = tmp / "part.zip"
+    for number, part in enumerate(parts, 1):
+        title = f"{pack['title']} (GitHub release {number}/{len(parts)})"
+        download(
+            {"url": f"{base}/{part['name']}", "title": title, "bytes": part["bytes"]},
+            archive,
+        )
+        if (
+            archive.stat().st_size != part["bytes"]
+            or digest(archive) != part["sha256"]
+        ):
+            raise ValueError(f"Release ZIP differs from the pinned copy: {part['name']}")
+        with zipfile.ZipFile(archive) as z:
+            for info in z.infolist():
+                prefix, _, name = info.filename.partition("/")
+                if prefix != key:
+                    raise ValueError(f"Unexpected pack in ZIP: {info.filename}")
+                # Rebuild the receipt locally from the verified catalog.
+                if name in {"LICENSE", "provenance.json"}:
+                    continue
+                if name not in remaining:
+                    raise ValueError(f"Unknown or duplicate release member: {name}")
+                copy_member(z.open(info), out / member(name))
+                remaining.remove(name)
+        archive.unlink()
+    if remaining:
+        raise ValueError(f"Release missing {len(remaining)} files for {key}")
+    check_files(out, entries)
+
+
+def install_original(pack, entries, tmp, out, archive):
+    if pack["format"] == "7z":
+        sevenzip()
+    maps = pack.get("localMaps", {})
+    upstream = {name: sha for name, sha in entries.items() if name not in maps}
+    if pack["format"] == "files":
+        download_files(pack, upstream, out)
+    else:
+        if archive is None:
+            archive = tmp / "download"
+            download(pack, archive)
+        if (
+            archive.stat().st_size != pack["bytes"]
+            or digest(archive) != pack["sha256"]
+        ):
+            raise ValueError(
+                "Archive differs from the pinned release. No files installed."
+            )
+        if pack["format"] == "sf2":
+            from soundfont import render_pairs
+
+            if set(pack["stereoPairs"]) != set(upstream):
+                raise ValueError("Unexpected SoundFont inputs")
+            render_pairs(archive, pack["stereoPairs"], out)
+            check_files(out, upstream)
+        elif "fantasia" in pack:
+            from fantasia import render_samples
+
+            if set(pack["fantasia"]["samples"]) != set(upstream):
+                raise ValueError("Unexpected Dagu inputs")
+            render_samples(archive, pack["fantasia"], out)
+            check_files(out, upstream)
+        elif pack["format"] == "zip-range":
+            from zip_range import extract_range
+
+            extract_range(archive, upstream, out)
+            check_files(out, upstream)
+        else:
+            unpack(archive, pack["format"], upstream, out)
+    for name in maps:
+        copy_member((BASE / "maps" / name).open("rb"), out / name)
+    if maps:
+        check_files(out, maps)
+
+
+def install(pack, root, archive=None, *, upstream=False):
     dest = location(pack, root)
     entries = inventory(pack)
     if archive is not None and pack["format"] in ("bundled", "files"):
@@ -207,54 +296,17 @@ def install(pack, root, archive=None):
     if dest.exists() or pack["format"] == "bundled":
         check_files(dest, entries)
         return dest
-    if pack["format"] == "7z":
-        sevenzip()
+    if archive is None and pack.get("includedArchive"):
+        archive = BASE / pack["includedArchive"]
     root.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=root) as tmp:
-        out = Path(tmp) / "instrument"
+        tmp = Path(tmp)
+        out = tmp / "instrument"
         out.mkdir()
-        maps = pack.get("localMaps", {})
-        upstream = {name: sha for name, sha in entries.items() if name not in maps}
-        if pack["format"] == "files":
-            download_files(pack, upstream, out)
+        if upstream or archive is not None:
+            install_original(pack, entries, tmp, out, archive)
         else:
-            if archive is None and pack.get("includedArchive"):
-                archive = BASE / pack["includedArchive"]
-            if archive is None:
-                archive = Path(tmp) / "download"
-                download(pack, archive)
-            if (
-                archive.stat().st_size != pack["bytes"]
-                or digest(archive) != pack["sha256"]
-            ):
-                raise ValueError(
-                    "Archive differs from the pinned release. No files installed."
-                )
-            if pack["format"] == "sf2":
-                from soundfont import render_pairs
-
-                if set(pack["stereoPairs"]) != set(upstream):
-                    raise ValueError("Unexpected SoundFont inputs")
-                render_pairs(archive, pack["stereoPairs"], out)
-                check_files(out, upstream)
-            elif "fantasia" in pack:
-                from fantasia import render_samples
-
-                if set(pack["fantasia"]["samples"]) != set(upstream):
-                    raise ValueError("Unexpected Dagu inputs")
-                render_samples(archive, pack["fantasia"], out)
-                check_files(out, upstream)
-            elif pack["format"] == "zip-range":
-                from zip_range import extract_range
-
-                extract_range(archive, upstream, out)
-                check_files(out, upstream)
-            else:
-                unpack(archive, pack["format"], upstream, out)
-        for name in maps:
-            copy_member((BASE / "maps" / name).open("rb"), out / name)
-        if maps:
-            check_files(out, maps)
+            install_release(pack, entries, tmp, out)
         record = receipt_for(pack, entries)
         (out / "provenance.json").write_text(
             json.dumps(record, indent=2) + "\n", encoding="utf8"
@@ -369,7 +421,7 @@ def browse():
 
         def send_head(self):
             if not re.fullmatch(
-                r"/(index\.html|catalog\.json|previews\.json|previews/[a-z0-9-]+\.mp3|origins/[a-z0-9-]+\.json|art/[a-z0-9-]+\.svg|LICENSE)?",
+                r"/(index\.html|catalog\.json|release\.json|previews\.json|previews/[a-z0-9-]+\.mp3|origins/[a-z0-9-]+\.json|art/[a-z0-9-]+\.svg|LICENSE)?",
                 self.path,
             ):
                 self.send_error(404)
@@ -395,8 +447,13 @@ def main():
     ).add_argument("terms", nargs="*")
     get = actions.add_parser("get", help="verify and install named packs")
     get.add_argument("ids", nargs="+", help="pack IDs or all")
-    get.add_argument(
-        "--archive", type=Path, help="use an existing archive for one pack"
+    source = get.add_mutually_exclusive_group()
+    source.add_argument(
+        "--upstream", action="store_true",
+        help="download from the original publishers instead of GitHub Releases",
+    )
+    source.add_argument(
+        "--archive", type=Path, help="use an existing upstream archive for one pack"
     )
     tr = actions.add_parser(
         "trace", help="look up files by content and print a JSON receipt"
@@ -415,11 +472,13 @@ def main():
         browse()
     elif args.action == "list":
         for key, p in packs.items():
-            label = (
-                "included"
-                if p["format"] == "bundled" or p.get("includedArchive")
-                else f"{p['bytes'] / 1e6:7.1f} MB"
-            )
+            if p["format"] == "bundled" or p.get("includedArchive"):
+                label = "included"
+            elif parts := release()["packs"].get(key):
+                size = sum(part["bytes"] for part in parts)
+                label = f"{size / 1e6:7.1f} MB"
+            else:
+                label = "upstream"
             hay = " ".join(
                 [
                     key,
@@ -458,7 +517,7 @@ def main():
             failures = 0
             for key in ids:
                 try:
-                    print(install(packs[key], args.root, args.archive))
+                    print(install(packs[key], args.root, args.archive, upstream=args.upstream))
                 except Exception as exc:  # noqa: BLE001 - isolate failures across independent pack readers
                     failures += 1
                     print(f"{key}: {exc}", file=sys.stderr)
