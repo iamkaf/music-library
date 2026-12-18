@@ -1,0 +1,48 @@
+name: Publish CC0 samples
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/samples.yml]
+permissions:
+  contents: write
+concurrency: sample-release
+jobs:
+  prepare:
+    if: github.repository == 'iamkaf/music-library' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 library.py verify
+      - run: python3 mirror.py prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
+  build:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+      - run: .venv/bin/python -u mirror.py build --shard ${{ matrix.shard }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 mirror.py publish
+        env:
+          GH_TOKEN: ${{ github.token }}
