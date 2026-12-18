@@ -451,6 +451,7 @@
       seek = $('seek')
     let packs,
       clips,
+      release,
       active = 'afterglow',
       family = 'All'
     const clean = (s) =>
@@ -460,12 +461,15 @@
         .replaceAll('>', '&gt;')
         .replaceAll('"', '&quot;')
     const num = (n) => n.toLocaleString('en-US')
-    const size = (p) =>
-      p.format === 'bundled' || p.includedArchive
-        ? 'Included'
-        : p.bytes >= 1e9
-          ? (p.bytes / 1e9).toFixed(2) + ' GB'
-          : (p.bytes / 1e6).toFixed(1) + ' MB'
+    const size = (p) => {
+      if (p.format === 'bundled' || p.includedArchive) return 'Included'
+      const parts = release.packs[p.id]
+      if (!parts) return 'Upstream only'
+      const bytes = parts.reduce((total, part) => total + part.bytes, 0)
+      return bytes >= 1e9
+        ? (bytes / 1e9).toFixed(2) + ' GB'
+        : (bytes / 1e6).toFixed(1) + ' MB'
+    }
     const time = (n) =>
       Math.floor(n / 60) + ':' + String(Math.floor(n % 60)).padStart(2, '0')
     const find = (id) => packs.find((p) => p.id === id)
@@ -588,8 +592,8 @@
        '</div><br>'
      : ''
  }
- <div id="install"><code id="cmd">${local ? 'instruments/' + id + '/' + id + '.sfz' : 'python3 library.py get ' + id}</code><button id="copy">Copy</button></div>
- <p class="detail">${local ? 'Open the included SFZ in a sampler.' : p.includedArchive ? 'Unpack the included archive offline from the repository folder.' : 'Run this command from the repository folder.'}${p.format === '7z' ? ' Requires py7zr.' : ''}</p>
+ <div id="install"><code id="cmd">${local ? 'instruments/' + id + '/' + id + '.sfz' : 'python3 library.py get ' + (release.packs[id] ? '' : '--upstream ') + id}</code><button id="copy">Copy</button></div>
+ <p class="detail">${local ? 'Open the included SFZ in a sampler.' : p.includedArchive ? 'Unpack the included archive offline from the repository folder.' : release.packs[id] ? 'Downloads from GitHub Releases. Add --upstream to use the original source.' : 'Download from the original source.'}</p>
  <div class="item-actions"><a class="pill" href="${clean(asset(p.evidence))}" target="_blank" rel="noopener">License evidence</a><a class="pill" href="${asset('origins/' + id + '.json')}" download="${id}.json">File hashes</a>${local ? '' : '<a class="pill" href="' + clean(p.homepage) + '" target="_blank" rel="noopener">Publisher</a>'}</div>
  <details><summary>Source record</summary><p>Reviewed ${p.reviewed}. ${clean(p.rightsNote || p.recipe || 'Original archive paths preserved.')}</p><div class="file">${clean(p.generator || p.url || Object.values(p.downloads).join(' • '))}</div><code>SHA-256 · ${p.generatorSha256 || p.sha256 || 'inventory ' + p.inventorySha256}</code></details>${receipt}`
         : '<h2>' + clean(c.title) + '</h2><p>' +
@@ -661,8 +665,8 @@
     }
     const asset = (path) => window.libraryAssets?.[path] ?? path
     async function init() {
-      ;[packs, clips] = await Promise.all(
-        ['catalog', 'previews'].map((f) =>
+      ;[packs, clips, release] = await Promise.all(
+        ['catalog', 'previews', 'release'].map((f) =>
           fetch(asset(f + '.json')).then((r) => r.json()),
         ),
       )

@@ -73,7 +73,7 @@ sha256sum -c SHA256SUMS && for file in *.zip; do unzip -q "$file" || exit 1; don
 
 ## Expand the studio
 
-Another 120 packs use verified external downloads. The [DrumBrute archive](archives/drumbrute.zip) ships in this repository and installs offline with `python3 library.py get drumbrute`. Pick a few or install the [entire catalog](CATALOG.md). The full download is 23.54 GB before extraction. Leave extra room for the installed files and one temporary archive.
+By default, `get` downloads verified ZIPs from this project's GitHub release. Python 3.10 or newer is all you need. The four bundled instruments and [DrumBrute](archives/drumbrute.zip) work offline. The other 120 packs total 25.57 GB of downloads. The installer keeps only one temporary ZIP at a time.
 
 ```sh
 python3 library.py list cello
@@ -81,13 +81,15 @@ python3 library.py get bigcat-cello meta-piano
 python3 library.py verify
 ```
 
-ZIP, split ZIP segments, tar, direct-file and Mustel SoundFont packs work with the Python standard library. For the 42 packs in 7z archives, install the reader in a virtual environment.
+Use `--upstream` to download directly from the original publishers. For example, `python3 library.py get --upstream bigcat-cello` uses the original cello archive. The installer only switches sources when you ask it to. Both paths check every file against the same inventory.
+
+Only original 7z archives require an extra reader. To install one from its publisher, run these commands in a virtual environment.
 
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -r requirements.txt
-python3 library.py get freepats-classical-guitar freepats-upright-kw
+python3 library.py get --upstream freepats-classical-guitar freepats-upright-kw
 ```
 
 In Windows PowerShell, activate with `.\.venv\Scripts\Activate.ps1`. You can use `py` in place of `python3`.
@@ -96,10 +98,10 @@ In Windows PowerShell, activate with `.\.venv\Scripts\Activate.ps1`. You can use
 | --- | --- | --- |
 | Small hours | `meta-piano sneakybass swirly-drums` | Felt upright, quiet pizzicato and brushes leave space for a vocal. |
 | A chamber score | `vsco-2-ce` | Start with Harp.sfz, FluteSusVib.sfz and SViolinVib.sfz. |
-| A small download | `freepats-kalimba cowsynth` | Thumb piano and a decidedly unusual synth for under 25 MB. |
+| A small download | `freepats-kalimba cowsynth` | Thumb piano and a decidedly unusual synth for under 30 MB. |
 | A game town at dusk | `freepats-tenor-ukulele freepats-accordion freepats-water-glasses` | Plucked strings and reeds carry the tune. Glass doubles the last note. |
 
-`get all` installs everything. Repeating a command verifies existing packs and continues with missing ones. Use `python3 library.py --root "/path/to/Samples" get meta-piano` for a different destination. Otherwise, look under `Library/<pack-id>/`. Already have the exact download? Pass `--archive path/to/pack.zip` after a single pack ID.
+`get all` installs everything. Repeating a command verifies existing packs and continues with missing ones. Use `python3 library.py --root "/path/to/Samples" get meta-piano` for a different destination. Otherwise, look under `Library/<pack-id>/`. To use an original publisher archive on disk, pass `--archive path/to/pack.zip` after a single pack ID. This option and `--upstream` are mutually exclusive.
 
 ### New sessions
 

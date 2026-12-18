@@ -5,10 +5,11 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 packs = json.loads((root / "catalog.json").read_bytes())
+release = json.loads((root / "release.json").read_bytes())["packs"]
 rows = [
     "# Listening index",
     "",
-    "Select a title for its MP3 or a source for license evidence. Run `python3 library.py get PACK-ID` to install. The [listening room](README.md#take-a-listen) supports playback and search without leaving the page.",
+    "Select a title for its MP3 or a source for license evidence. Run `python3 library.py get PACK-ID` to install from GitHub Releases or `python3 library.py get --upstream PACK-ID` to use the original source. The [listening room](README.md#take-a-listen) supports playback and search without leaving the page.",
     "",
 ]
 for family in sorted({f for p in packs for f in p["family"]}):
@@ -26,11 +27,13 @@ for family in sorted({f for p in packs for f in p["family"]}):
         key = pack["id"]
         title = pack["title"]
         count = pack["wavCount"] + pack["flacCount"]
-        size = (
-            "Included"
-            if pack["format"] == "bundled" or pack.get("includedArchive")
-            else f"{pack['bytes'] / 1e6:,.1f} MB"
-        )
+        if pack["format"] == "bundled" or pack.get("includedArchive"):
+            size = "Included"
+        elif key in release:
+            total = sum(part["bytes"] for part in release[key])
+            size = f"{total / 1e6:,.1f} MB"
+        else:
+            size = "Upstream only"
         rows.append(
             f"| [{title}](previews/{key}.mp3) | `{key}` | {count:,} | {size} | [{pack['creator']}]({pack['evidence']}) |"
         )

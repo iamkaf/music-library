@@ -10,6 +10,7 @@ html = (root / "index.html").read_text(encoding="utf-8")
 assets = {}
 for pattern, mime in [
     ("catalog.json", "application/json"),
+    ("release.json", "application/json"),
     ("previews.json", "application/json"),
     ("origins/*.json", "application/json"),
     ("LICENSE", "text/plain"),
