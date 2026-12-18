@@ -56,6 +56,21 @@ The four instruments below ship in the repository. Open an SFZ in a sampler such
 
 **Afterglow** is twelve bars in D major at 94 BPM. The bass line and chords are both Amber Tines. Listen for Cloud Glass answering over the last beat of the bar. [Open the arrangement](tools/showcase.py) or [inspect the inputs](previews.json).
 
+## Download the samples from GitHub
+
+The [CC0 sample release](https://github.com/iamkaf/music-library/releases/tag/samples-a6e5e9f9a048) includes all 125 packs as ready-to-play ZIPs. Each pack has a license and a `provenance.json` receipt. You can use the WAV, FLAC and SFZ files offline without installing Python.
+
+1. Find a pack ID in the [catalog](CATALOG.md). For the French harpsichord, use `vcsl`.
+2. Download all ZIPs beginning with the ID followed by `--`. For example, `vcsl--01-of-02` means the first of two ZIPs.
+3. Extract the ZIPs into the same directory. Keep the SFZ files and their samples together.
+
+To fetch and verify the entire collection with GitHub CLI on Linux, start in an empty directory. Allow about 50 GiB for the ZIPs and their extracted contents together.
+
+```sh
+gh release download samples-a6e5e9f9a048 --repo iamkaf/music-library
+sha256sum -c SHA256SUMS && for file in *.zip; do unzip -q "$file" || exit 1; done
+```
+
 ## Expand the studio
 
 Another 120 packs use verified external downloads. The [DrumBrute archive](archives/drumbrute.zip) ships in this repository and installs offline with `python3 library.py get drumbrute`. Pick a few or install the [entire catalog](CATALOG.md). The full download is 23.54 GB before extraction. Leave extra room for the installed files and one temporary archive.
